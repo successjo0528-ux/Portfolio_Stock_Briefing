@@ -1,8 +1,8 @@
 window.BRIEFING_DATA = {
   "metadata": {
     "title": "보유/관심 종목 모닝 스마트 브리핑",
-    "updated_at": "2026-12-04 05:00:49",
-    "date_str": "2026년 12월 04일 (금)",
+    "updated_at": "2026-12-05 05:00:48",
+    "date_str": "2026년 12월 05일 (토)",
     "stock_count": 45,
     "ai_mode": "Gemini AI"
   },
@@ -20,27 +20,27 @@ window.BRIEFING_DATA = {
         "name": "유한양행",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 79100,
-        "change_val": -600,
-        "change_rate": -0.75,
-        "display_price": "79,100원",
-        "display_change": "▼ 600 (-0.75%)",
+        "current_price": 77500,
+        "change_val": -1500,
+        "change_rate": -1.9,
+        "display_price": "77,500원",
+        "display_change": "▼ 1,500 (-1.90%)",
         "status": "down",
-        "high_52w": 119900,
-        "low_52w": 0,
-        "volume": 276996,
-        "display_volume": "276,996주",
-        "avg_volume_20d": 234503,
+        "high_52w": 118100,
+        "low_52w": 65000,
+        "volume": 199528,
+        "display_volume": "199,528주",
+        "avg_volume_20d": 227355,
         "volume_surge": {
-          "ratio": 118.1,
+          "ratio": 87.8,
           "status": "normal",
-          "badge": "거래량 평이 (118.1%)",
+          "badge": "거래량 평이 (87.8%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-33.4억",
-          "institutional": "-81.1억",
-          "retail": "+113.5억",
+          "foreign": "-26.4억",
+          "institutional": "-18.6억",
+          "retail": "+45.0억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -54,7 +54,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 117500,
           "display_target_price": "117,500원",
-          "upside_potential": 48.5,
+          "upside_potential": 51.6,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -62,7 +62,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "600원 / 1주당",
-          "yield_rate": "0.75%",
+          "yield_rate": "0.76%",
           "desc": "2026.02. 결산 배당"
         },
         "upcoming_events": [
@@ -85,12 +85,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 'IBK증권, 유한양행 목표가↓…\"3분기 실적은 기대부합 전망\"' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '영업익 기대 이하 유한양행, 1분기 실적 숨고르기' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 600 (-0.75%) 흐름을 기록했습니다. 수급은 외국인(-33.4억), 기관(-81.1억, 연기금(장기 스마트머니)), 개인(+113.5억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 117,500원) 흐름입니다.",
-        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
-        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
-        "sentiment": "neutral",
-        "sentiment_label": "중립·관망",
-        "sentiment_score": -20,
+        "reaction": "금일 주가는 ▼ 1,500 (-1.90%) 흐름을 기록했습니다. 수급은 외국인(-26.4억), 기관(-18.6억, 연기금(장기 스마트머니)), 개인(+45.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 117,500원) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -45,
         "one_line_summary": "IBK증권, 유한양행 목표가↓…\"3분기 실적은 기대부합 전망\"",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -166,27 +166,27 @@ window.BRIEFING_DATA = {
         "name": "코스모신소재",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 35800,
-        "change_val": 1950,
-        "change_rate": 5.76,
-        "display_price": "35,800원",
-        "display_change": "▲ 1,950 (+5.76%)",
-        "status": "up",
+        "current_price": 34400,
+        "change_val": -1600,
+        "change_rate": -4.44,
+        "display_price": "34,400원",
+        "display_change": "▼ 1,600 (-4.44%)",
+        "status": "down",
         "high_52w": 66400,
-        "low_52w": 0,
-        "volume": 87381,
-        "display_volume": "87,381주",
-        "avg_volume_20d": 84395,
+        "low_52w": 26600,
+        "volume": 112920,
+        "display_volume": "112,920주",
+        "avg_volume_20d": 82036,
         "volume_surge": {
-          "ratio": 103.5,
+          "ratio": 137.6,
           "status": "normal",
-          "badge": "거래량 평이 (103.5%)",
+          "badge": "거래량 평이 (137.6%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+1.7억",
-          "institutional": "+11.0억",
-          "retail": "-12.7억",
+          "foreign": "+2.0억",
+          "institutional": "+1.7억",
+          "retail": "-3.4억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -200,7 +200,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 34000,
           "display_target_price": "34,000원",
-          "upside_potential": -5.0,
+          "upside_potential": -1.2,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -231,12 +231,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '코스모신소재, 매출 1400억원, 영업이익 47억원 /개별잠정실적' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '배터리 소재업계 3분기 한파, 코스모신소재만 웃었다' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 1,950 (+5.76%) 흐름을 기록했습니다. 수급은 외국인(+1.7억), 기관(+11.0억, 연기금(장기 스마트머니)), 개인(-12.7억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 34,000원) 흐름입니다.",
-        "upside": "코스모신소재의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 45,
+        "reaction": "금일 주가는 ▼ 1,600 (-4.44%) 흐름을 기록했습니다. 수급은 외국인(+2.0억), 기관(+1.7억, 연기금(장기 스마트머니)), 개인(-3.4억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 34,000원) 흐름입니다.",
+        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
+        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
+        "sentiment": "neutral",
+        "sentiment_label": "중립·관망",
+        "sentiment_score": -5,
         "one_line_summary": "코스모신소재, 매출 1400억원, 영업이익 47억원 /개별잠정실적",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -290,11 +290,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "[분석] 도레이·코스모신소재 'MLCC 이형필름' 韓·日 경쟁",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nUnBNTDBFaVktY01GcE5BTUhIZEozYUhuUW04TmVJRjM3bEhLdHc3UlA5dGVPN1NGcnRpcW1GVTR6eWhlbWJ5cTllc05LN0puM1dWcFhURG1FczdUZGoydEhzSE9Uekw4bFljVdIBcEFVX3lxTFBOYXdRbUhUWFpHeEJXdkgyRGFTOEp6Q0pIeVlQMU5IeWV4emMwZUQ1cUdRcjZia3V3THdpV25Ka0VEQmw5cDBadVZaUFpqeWcxLURDWXlqLWZpZEdvSklkOVFCbC1tTUlNQ09aRkRvZWc?oc=5",
-          "publisher": "데이터솜",
-          "date": "Mon, 16 Nov 2026",
-          "summary": "[분석] 도레이·코스모신소재 'MLCC 이형필름' 韓·日 경쟁",
+          "title": "코스모신소재, 2분기 영업이익 46억 달성…26분기 연속 흑자",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvQ1drNHlCNVptdDE1NkpBR1lNVUhqSVlXVVlaaVMwRTYzY3ZfTzRrVDhhQkRKS0NiekR5QWtZNktkR2xYd3RrMFVDUTRCdw?oc=5",
+          "publisher": "전자신문",
+          "date": "Wed, 22 Jul 2026",
+          "summary": "코스모신소재, 2분기 영업이익 46억 달성…26분기 연속 흑자",
           "is_report": false
         }
       ]
@@ -312,27 +312,27 @@ window.BRIEFING_DATA = {
         "name": "GS건설",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 31850,
-        "change_val": 2700,
-        "change_rate": 9.26,
-        "display_price": "31,850원",
-        "display_change": "▲ 2,700 (+9.26%)",
-        "status": "up",
+        "current_price": 31400,
+        "change_val": -350,
+        "change_rate": -1.1,
+        "display_price": "31,400원",
+        "display_change": "▼ 350 (-1.10%)",
+        "status": "down",
         "high_52w": 44850,
-        "low_52w": 0,
-        "volume": 2101586,
-        "display_volume": "2,101,586주",
-        "avg_volume_20d": 1216262,
+        "low_52w": 18220,
+        "volume": 2093133,
+        "display_volume": "2,093,133주",
+        "avg_volume_20d": 1283927,
         "volume_surge": {
-          "ratio": 172.8,
+          "ratio": 163.0,
           "status": "normal",
-          "badge": "거래량 평이 (172.8%)",
+          "badge": "거래량 평이 (163.0%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+167.5억",
-          "institutional": "+101.7억",
-          "retail": "-268.0억",
+          "foreign": "+118.2억",
+          "institutional": "+50.5억",
+          "retail": "-164.4억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -346,7 +346,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 43364,
           "display_target_price": "43,364원",
-          "upside_potential": 36.2,
+          "upside_potential": 38.1,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -354,7 +354,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "500원 / 1주당",
-          "yield_rate": "1.72%",
+          "yield_rate": "1.58%",
           "desc": "2026.02. 결산 배당"
         },
         "upcoming_events": [
@@ -376,21 +376,37 @@ window.BRIEFING_DATA = {
         "sector": "건설·인프라"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 'iM증권 \"GS건설, 본업 정상화·AIDC 건설로 실적 개선\"…목표가↑' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 'GS건설, 동해 AI 데이터센터 사업 본격화 실적・수주 모멘텀 회복 기대' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 2,700 (+9.26%) 흐름을 기록했습니다. 수급은 외국인(+167.5억), 기관(+101.7억, 연기금(장기 스마트머니)), 개인(-268.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 43,364원) 흐름입니다.",
+        "fact": "최근 주요 소식으로 '“동해 AI 데이터센터 착공… 실적 반등 기대감 커지는 GS건설”' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '현대건설·대우건설·GS건설, 연말 도시정비 수주 경쟁···실적 격차 확대' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 350 (-1.10%) 흐름을 기록했습니다. 수급은 외국인(+118.2억), 기관(+50.5억, 연기금(장기 스마트머니)), 개인(-164.4억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 43,364원) 흐름입니다.",
         "upside": "GS건설의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
         "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
         "sentiment": "bull",
         "sentiment_label": "호재 우세",
-        "sentiment_score": 85,
-        "one_line_summary": "iM증권 \"GS건설, 본업 정상화·AIDC 건설로 실적 개선\"…목표가↑",
+        "sentiment_score": 50,
+        "one_line_summary": "“동해 AI 데이터센터 착공… 실적 반등 기대감 커지는 GS건설”",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
         {
+          "title": "“동해 AI 데이터센터 착공… 실적 반등 기대감 커지는 GS건설”",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00ZnJfTGdQNHBlWXpPM1J6c3ZKdDFWemlmbmpTZmtFamFVdnVYTWJNUUc4R2p6eHh4UVVHTFhYeXE2UFY3QlVJdmtPT2pzMjhReVd1c0w5RmZzajhtRllNM3ZXS1oydjc2?oc=5",
+          "publisher": "주간동아",
+          "date": "Fri, 04 Dec 2026",
+          "summary": "“동해 AI 데이터센터 착공… 실적 반등 기대감 커지는 GS건설”",
+          "is_report": true
+        },
+        {
+          "title": "현대건설·대우건설·GS건설, 연말 도시정비 수주 경쟁···실적 격차 확대",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNlVScG1Gc1k5QWpKMDZpd1prQmdsRFlab0d0MUpxcHEyVFo1SGtwcDQybjFUT18well4dWdPS0JNNXdwbEtrellQN3lROWdjYXVNT0FhNUs1QzUyNTZKUUhTQ3g3Zk9nYkJuTXVB?oc=5",
+          "publisher": "폴리뉴스 Polinews",
+          "date": "Fri, 04 Dec 2026",
+          "summary": "현대건설·대우건설·GS건설, 연말 도시정비 수주 경쟁···실적 격차 확대",
+          "is_report": true
+        },
+        {
           "title": "iM증권 \"GS건설, 본업 정상화·AIDC 건설로 실적 개선\"…목표가↑",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmUmNZTS1Ob1paZHVGRERUNFk3aVduQUhSQXZFZ3JVSVFQQkpVbG1uZ3NBMzA3a2FtU2x3UTdpRWs1ZDZVV1V5YTZIMDZDaXNwblk2OVcwUW9PclFiQVNjUtIBYEFVX3lxTFBmUmNZTS1Ob1paZHVGRERUNFk3aVduQUhSQXZFZ3JVSVFQQkpVbG1uZ3NBMzA3a2FtU2x3UTdpRWs1ZDZVV1V5YTZIMDZDaXNwblk2OVcwUW9PclFiQVNjUg?oc=5",
-          "publisher": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mSEFFRjgxQmRvLVBJQ3N6Qlp6WW1jXzBVMkVkZzdCUWpXWkdSejN5Z1Y4a094ZmZ0QTd6dGd5cUpFaWdxdlA4Q2o4eTgxcHJvVkE?oc=5",
+          "publisher": "매일경제 마켓",
           "date": "Tue, 01 Dec 2026",
           "summary": "iM증권 \"GS건설, 본업 정상화·AIDC 건설로 실적 개선\"…목표가↑",
           "is_report": true
@@ -404,28 +420,20 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "iM증권 “GS건설, 본업은 정상화 구간, AI ADC로 커지는 성장 기대감”…목표가 상향",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rWTE2NndvMVo4eWs3WjJJcXhiS3N1N1VWVjdkcXMyWnNOZ1Nhb19EckI4Z1pIVV9vU2I5Qnp1VWVMY0M3eG44QmpyMzBXNjZDZUhPcFRPcjk5d1U?oc=5",
-          "publisher": "에너지경제신문",
-          "date": "Wed, 02 Dec 2026",
-          "summary": "iM증권 “GS건설, 본업은 정상화 구간, AI ADC로 커지는 성장 기대감”…목표가 상향",
+          "title": "GS건설, 해외 원가 반영에 실적 '주춤'....자회사 갈등도 변수",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iV2E5LXFnaFhlbEZGNGdsRHJVWXRYY2plRlhPYzZLQndNZzJRZGhZc0lCbG5FMk5aeWVtVzJpX1NRN3M1TXN6WjM5VW90SklXdXBnUUk5eUMzWnh4M0duUml6R2J3YlhPVkE?oc=5",
+          "publisher": "금융소비자뉴스",
+          "date": "Mon, 23 Nov 2026",
+          "summary": "GS건설, 해외 원가 반영에 실적 '주춤'....자회사 갈등도 변수",
           "is_report": true
         },
         {
-          "title": "허윤홍 GS건설 대표, 11년 만에 도시정비 수주 신기록 갈아 치운다",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pS01VRjVJb0s4dUhVSUdRbjlQQVZiWnpaRHpoNGZmUE1DNVZtRDlRVFd5d0NNTXU2YTJTbVhvcng5RmhIa3ZRQ0tidDF4SnZucWJOemxBbXp3eXRxWTI4RGhLeHI4bmdqeklJYmZKek03ZjTSAXdBVV95cUxQTDFMcHFxMmpiT2EweU5Da21tNTBmS3lWUFJ6ZG5FeUV6c3Fac0JGTldGY0lsWjVUSGJGUkFZUDZjRWVGdjU2OFFnbzQtcnZkalBhMmNXakRYdy0yMGpBTW01dUE5YmVFME9DT1ZmOEI2aWhrTXZNSQ?oc=5",
-          "publisher": "인사이트코리아",
-          "date": "Thu, 03 Dec 2026",
-          "summary": "허윤홍 GS건설 대표, 11년 만에 도시정비 수주 신기록 갈아 치운다",
-          "is_report": true
-        },
-        {
-          "title": "[KMEC 증권 레이더 ㉞] 동해 AI데이터센터 착공…GS건설·계룡건설 수혜 주목",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1R2pKbFpTRVVEcWhUOFFKejdITWlyWHJmTXQ1WmstQjNqeWVjSGEzeDBua19KR2NNYnlqa2U1aE1sNUJ4Mkl6YllrOWwwUzNjaFhuMGwydXR5eVJwV1dYeDJTTnBacTl4d0xfMw?oc=5",
-          "publisher": "기계설비신문",
+          "title": "삼성전기, 실적 전망 올려도 목표가 33%↓…GS건설, 본업 정상화에 AI 데이터센터 기대 [株토피아]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iYmo5M2szeTVRUVJLWlN0VHJwU0laeldjWEI0c01GYklPX2paaTdsUERIWndkTW93QmxacGJMbkVyX2ZGT3JRX3BHZ25zQ1c0WVd6SHVNUHpWQQ?oc=5",
+          "publisher": "파이낸셜뉴스",
           "date": "Wed, 02 Dec 2026",
-          "summary": "[KMEC 증권 레이더 ㉞] 동해 AI데이터센터 착공…GS건설·계룡건설 수혜 주목",
-          "is_report": false
+          "summary": "삼성전기, 실적 전망 올려도 목표가 33%↓…GS건설, 본업 정상화에 AI 데이터센터 기대 [株토피아]",
+          "is_report": true
         },
         {
           "title": "동해 AI 센터 착공한 GS건설, 앤트로픽과 입주 협의",
@@ -433,14 +441,6 @@ window.BRIEFING_DATA = {
           "publisher": "경제타임스",
           "date": "Wed, 02 Dec 2026",
           "summary": "동해 AI 센터 착공한 GS건설, 앤트로픽과 입주 협의",
-          "is_report": false
-        },
-        {
-          "title": "[헬로스톡] 12/2 주목할 종목 : 매드업·GS건설·SK텔레콤·한화에어로스페이스",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wak9WdzliZ0tQcmlYdEhtcTE2QW9kR2ZjRjZHQThDX1VocHNtRGFiektGYWk2X0gxV1Y4dUpvNnUyRkNURzI0UTdJQWcydkp6dDV0YUNfcGpmLUIzZmxZ?oc=5",
-          "publisher": "헬로티",
-          "date": "Wed, 02 Dec 2026",
-          "summary": "[헬로스톡] 12/2 주목할 종목 : 매드업·GS건설·SK텔레콤·한화에어로스페이스",
           "is_report": false
         }
       ]
@@ -458,27 +458,27 @@ window.BRIEFING_DATA = {
         "name": "GS리테일",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 20700,
-        "change_val": 400,
-        "change_rate": 1.97,
-        "display_price": "20,700원",
-        "display_change": "▲ 400 (+1.97%)",
+        "current_price": 20850,
+        "change_val": 50,
+        "change_rate": 0.24,
+        "display_price": "20,850원",
+        "display_change": "▲ 50 (+0.24%)",
         "status": "up",
         "high_52w": 29950,
-        "low_52w": 0,
-        "volume": 61786,
-        "display_volume": "61,786주",
-        "avg_volume_20d": 117600,
+        "low_52w": 17800,
+        "volume": 183081,
+        "display_volume": "183,081주",
+        "avg_volume_20d": 106941,
         "volume_surge": {
-          "ratio": 52.5,
+          "ratio": 171.2,
           "status": "normal",
-          "badge": "거래량 평이 (52.5%)",
+          "badge": "거래량 평이 (171.2%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+2.5억",
-          "institutional": "-7,518만",
-          "retail": "-1.7억",
+          "foreign": "-9,870만",
+          "institutional": "+9.6억",
+          "retail": "-9.0억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -492,7 +492,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 33714,
           "display_target_price": "33,714원",
-          "upside_potential": 62.9,
+          "upside_potential": 61.7,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -500,7 +500,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "600원 / 1주당",
-          "yield_rate": "2.96%",
+          "yield_rate": "2.89%",
           "desc": "2026.02. 결산 배당"
         },
         "upcoming_events": [
@@ -522,13 +522,13 @@ window.BRIEFING_DATA = {
         "sector": "유통·편의점"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 ''실적 반등' 이끌더니…허서홍 GS리테일 대표, 사장 승진' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 'GS리테일 실적 반등 이끈 허서홍…2년간 체질개선 통했다' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 400 (+1.97%) 흐름을 기록했습니다. 수급은 외국인(+2.5억), 기관(-7,518만, 연기금(장기 스마트머니)), 개인(-1.7억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 33,714원) 흐름입니다.",
-        "upside": "GS리테일의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 35,
+        "fact": "최근 주요 소식으로 ''실적 반등' 이끌더니…허서홍 GS리테일 대표, 사장 승진' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 'GS리테일 허서홍, 실적 개선 앞세워 사장 승진' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▲ 50 (+0.24%) 흐름을 기록했습니다. 수급은 외국인(-9,870만), 기관(+9.6억, 연기금(장기 스마트머니)), 개인(-9.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 33,714원) 흐름입니다.",
+        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
+        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
+        "sentiment": "neutral",
+        "sentiment_label": "중립·관망",
+        "sentiment_score": 0,
         "one_line_summary": "'실적 반등' 이끌더니…허서홍 GS리테일 대표, 사장 승진",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -539,14 +539,6 @@ window.BRIEFING_DATA = {
           "publisher": "비즈워치",
           "date": "Wed, 25 Nov 2026",
           "summary": "'실적 반등' 이끌더니…허서홍 GS리테일 대표, 사장 승진",
-          "is_report": true
-        },
-        {
-          "title": "GS리테일 실적 반등 이끈 허서홍…2년간 체질개선 통했다",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sRzNHcjByY0ZBOGpPMmVQeGVpcEhldTNyT0kwNzV4bUxqQzhxcnZ0STROdHdNN0tzR2duZWhfZ1FIX21ERzl5QkM3VG9YYjdFeUx3Slp0YktQVnZ6WWlxZm9NV3BaNzNaUDZJZlk3WmE?oc=5",
-          "publisher": "연합인포맥스",
-          "date": "Wed, 25 Nov 2026",
-          "summary": "GS리테일 실적 반등 이끈 허서홍…2년간 체질개선 통했다",
           "is_report": true
         },
         {
@@ -566,6 +558,22 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
+          "title": "허서홍 GS리테일 대표, 사장 승진…본업 강화·실적 개선 성과",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvNElhS0ZVd2lSNm5WRjJ1VnlTZXV0V0YzakJFdHhMSXBrY1pWQ2VCT0dSd3I0ajdZeS02Z29XNUJXV2tRUEwtencwcExFWXp3UEpWeDVPblI?oc=5",
+          "publisher": "바이라인네트워크",
+          "date": "Wed, 25 Nov 2026",
+          "summary": "허서홍 GS리테일 대표, 사장 승진…본업 강화·실적 개선 성과",
+          "is_report": true
+        },
+        {
+          "title": "[오늘Who] 허서홍 GS리테일 사장으로 승진, 역대 최대 실적 발판으로 오너4세 보폭 넓힌다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TTGJBbUpXemlhMDBYMTdqTjB5WThKNjQyRURwZGVFOVBKTFJhclI0QklqVnNlS2FtcFBvQ3JmNnhWQ3pHZVNxdkxZMXA4ZG9Oam9tQ1o4Y1FHTDRxc01OMXEyc1pldjNRN1A3b1h5N2JfM0E?oc=5",
+          "publisher": "비즈니스포스트",
+          "date": "Wed, 25 Nov 2026",
+          "summary": "[오늘Who] 허서홍 GS리테일 사장으로 승진, 역대 최대 실적 발판으로 오너4세 보폭 넓힌다",
+          "is_report": true
+        },
+        {
           "title": "허서홍 GS리테일 대표이사·이태형 GS 부사장 나란히 사장 승진",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hRTVmM0lRajMyUzA2ZU5ON3V4Q2gwX01BXzVCc2doZnhvMy1INnllSnduNGIzX3VPcjNpMGMxOVo4RTNUMG1VXzZtTlN5WXFRV2txOGxRbEtCUkV4ZGNwVzhDbjlqNm9vNlpB?oc=5",
           "publisher": "물류신문",
@@ -579,14 +587,6 @@ window.BRIEFING_DATA = {
           "publisher": "스트레이트뉴스",
           "date": "Mon, 30 Nov 2026",
           "summary": "편의점 부진·슈퍼 호조에 희비 교차…GS 오너 4세 경영 시험대",
-          "is_report": false
-        },
-        {
-          "title": "\"GS리테일 영업익 역대 최대에도\"…GS25, CU와 이익률 격차 '확대'",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SVTQ2aVR6SFhjUjAxZUlERnU1M0hwLTRjMVNQWEsxZVp5cGdnS3RNa09HZDZUZk9yRF9xN3VBamVjQXE3YmtpcmQ4dVZacjNzSVJ3ajNNXzEzUFhVSW5JMmtRc3JBSXc?oc=5",
-          "publisher": "청년일보",
-          "date": "Sun, 29 Nov 2026",
-          "summary": "\"GS리테일 영업익 역대 최대에도\"…GS25, CU와 이익률 격차 '확대'",
           "is_report": false
         }
       ]
@@ -604,27 +604,27 @@ window.BRIEFING_DATA = {
         "name": "명신산업",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 6640,
-        "change_val": 240,
-        "change_rate": 3.75,
-        "display_price": "6,640원",
-        "display_change": "▲ 240 (+3.75%)",
-        "status": "up",
+        "current_price": 6450,
+        "change_val": -110,
+        "change_rate": -1.68,
+        "display_price": "6,450원",
+        "display_change": "▼ 110 (-1.68%)",
+        "status": "down",
         "high_52w": 14940,
-        "low_52w": 0,
-        "volume": 216628,
-        "display_volume": "216,628주",
-        "avg_volume_20d": 223104,
+        "low_52w": 5390,
+        "volume": 256017,
+        "display_volume": "256,017주",
+        "avg_volume_20d": 216768,
         "volume_surge": {
-          "ratio": 97.1,
+          "ratio": 118.1,
           "status": "normal",
-          "badge": "거래량 평이 (97.1%)",
+          "badge": "거래량 평이 (118.1%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+1.7억",
-          "institutional": "-1.1억",
-          "retail": "-6,412만",
+          "foreign": "-3.4억",
+          "institutional": "-704만",
+          "retail": "+3.4억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -638,7 +638,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 11700,
           "display_target_price": "11,700원",
-          "upside_potential": 76.2,
+          "upside_potential": 81.4,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -646,7 +646,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "100원 / 1주당",
-          "yield_rate": "1.56%",
+          "yield_rate": "1.52%",
           "desc": "2026.04. 결산 배당"
         },
         "upcoming_events": [
@@ -669,12 +669,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '[모닝 리포트] 하나증권 \"명신산업, 싸지만 지배구조 할인…주주환원이 관건\"' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '하나證 \"명신산업, 3년 만에 실적 반등했지만 지배구조가 발목…주주환원 구조 확립해야\"' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 240 (+3.75%) 흐름을 기록했습니다. 수급은 외국인(+1.7억), 기관(-1.1억, 연기금(장기 스마트머니)), 개인(-6,412만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 11,700원) 흐름입니다.",
-        "upside": "명신산업의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 35,
+        "reaction": "금일 주가는 ▼ 110 (-1.68%) 흐름을 기록했습니다. 수급은 외국인(-3.4억), 기관(-704만, 연기금(장기 스마트머니)), 개인(+3.4억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 11,700원) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -45,
         "one_line_summary": "[모닝 리포트] 하나증권 \"명신산업, 싸지만 지배구조 할인…주주환원이 관건\"",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -728,11 +728,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "하나증권 “명신산업, PBR 0.4배…저평가 해소 열쇠는 배당·자사주 소각”",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zMWRGeDRCRm96ai1OalBwSHRkc3ZKZXhDWUtnVXpZT0w2RjNKYXdBVDdpbk5pLVdHelUzVFhWOUw5MG5tMzlNdDN0bzVpVDRPSTBiem1TeThDLXFwWGVERlBsaTF5S1RDTlhQNHFB0gFyQVVfeXFMTjMyejgxOGVUQlFKV3lpazZJNTdfb0Z4TVRmc2wyYzVzUmZwQXJnWG4wUkJsRW1KY29za3ZWZXR6dFc1dWk5YWk5VlFqRkVFQ3VJams4c1h0TnpxQXNnc2puNURJRmUtbW5SY241dWl5a3BR?oc=5",
-          "publisher": "팝콘뉴스",
-          "date": "Mon, 30 Nov 2026",
-          "summary": "하나증권 “명신산업, PBR 0.4배…저평가 해소 열쇠는 배당·자사주 소각”",
+          "title": "명신산업 손자회사 美 상장 추진···‘3중 중복상장’ 논란 불가피",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41NUZlWUpfdmZXMTVuNlNidEVCNzg3UHlxNkpfUUxqUHR5R0YwaExkbzV6ZVpaaEdUcmt5dHJrZXF2N2p5ZFY2Ulc0a2RoSGpyYndxaFY5RFJkMkRUdWktUWg4U0tGQnMtZmowdlBZcW5wQdIBdkFVX3lxTE5UN3pvbjJSa2tEcW9qWWdESlhXbk11X3lHbnBhdmRPRjd1RmFNdXdTYnNtYm9WR2tvMEFpYWVXNEhsa1RFWUpxMVZqbDgyX1VKbE1ZZW5feFBRa2pUUkJtTUc5Yko1cnJxT1cwSHFlZnp6WG1OUkE?oc=5",
+          "publisher": "시사저널e",
+          "date": "Tue, 13 Oct 2026",
+          "summary": "명신산업 손자회사 美 상장 추진···‘3중 중복상장’ 논란 불가피",
           "is_report": false
         }
       ]
@@ -750,27 +750,27 @@ window.BRIEFING_DATA = {
         "name": "포스코DX",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 23350,
-        "change_val": 1300,
-        "change_rate": 5.9,
-        "display_price": "23,350원",
-        "display_change": "▲ 1,300 (+5.90%)",
-        "status": "up",
+        "current_price": 23000,
+        "change_val": -550,
+        "change_rate": -2.34,
+        "display_price": "23,000원",
+        "display_change": "▼ 550 (-2.34%)",
+        "status": "down",
         "high_52w": 45600,
-        "low_52w": 0,
-        "volume": 334843,
-        "display_volume": "334,843주",
-        "avg_volume_20d": 262105,
+        "low_52w": 16510,
+        "volume": 448431,
+        "display_volume": "448,431주",
+        "avg_volume_20d": 272171,
         "volume_surge": {
-          "ratio": 127.8,
+          "ratio": 164.8,
           "status": "normal",
-          "badge": "거래량 평이 (127.8%)",
+          "badge": "거래량 평이 (164.8%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+31.0억",
-          "institutional": "+12.0억",
-          "retail": "-43.0억",
+          "foreign": "+26.9억",
+          "institutional": "+3.2억",
+          "retail": "-29.5억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -784,7 +784,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 27000,
           "display_target_price": "27,000원",
-          "upside_potential": 15.6,
+          "upside_potential": 17.4,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -792,7 +792,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "185원 / 1주당",
-          "yield_rate": "0.84%",
+          "yield_rate": "0.79%",
           "desc": "2026.03. 결산 배당"
         },
         "upcoming_events": [
@@ -815,12 +815,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '신한투자증권 \"포스코DX, 자동화 수주.. 내년 영업익 72% 급증\"' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '포스코DX, 실적 누르는 신사업…수익성 '안갯속'' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 1,300 (+5.90%) 흐름을 기록했습니다. 수급은 외국인(+31.0억), 기관(+12.0억, 연기금(장기 스마트머니)), 개인(-43.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 27,000원) 흐름입니다.",
+        "reaction": "금일 주가는 ▼ 550 (-2.34%) 흐름을 기록했습니다. 수급은 외국인(+26.9억), 기관(+3.2억, 연기금(장기 스마트머니)), 개인(-29.5억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 27,000원) 흐름입니다.",
         "upside": "포스코DX의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
         "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
         "sentiment": "bull",
         "sentiment_label": "호재 우세",
-        "sentiment_score": 75,
+        "sentiment_score": 25,
         "one_line_summary": "신한투자증권 \"포스코DX, 자동화 수주.. 내년 영업익 72% 급증\"",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -896,27 +896,27 @@ window.BRIEFING_DATA = {
         "name": "한국단자",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 47200,
-        "change_val": 1850,
-        "change_rate": 4.08,
-        "display_price": "47,200원",
-        "display_change": "▲ 1,850 (+4.08%)",
-        "status": "up",
+        "current_price": 46100,
+        "change_val": -1150,
+        "change_rate": -2.43,
+        "display_price": "46,100원",
+        "display_change": "▼ 1,150 (-2.43%)",
+        "status": "down",
         "high_52w": 94000,
-        "low_52w": 0,
-        "volume": 12962,
-        "display_volume": "12,962주",
-        "avg_volume_20d": 21167,
+        "low_52w": 40400,
+        "volume": 16924,
+        "display_volume": "16,924주",
+        "avg_volume_20d": 20262,
         "volume_surge": {
-          "ratio": 61.2,
+          "ratio": 83.5,
           "status": "normal",
-          "badge": "거래량 평이 (61.2%)",
+          "badge": "거래량 평이 (83.5%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-8,170만",
-          "institutional": "+2.0억",
-          "retail": "-1.2억",
+          "foreign": "-7,012만",
+          "institutional": "+2,314만",
+          "retail": "+4,711만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -938,7 +938,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "3,500원 / 1주당",
-          "yield_rate": "7.72%",
+          "yield_rate": "7.41%",
           "desc": "2025.12. 결산 배당"
         },
         "upcoming_events": [
@@ -961,12 +961,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '한국단자, 로봇·반도체·ESS 등 신사업 기대감…\"실적 반등 속 저가 매수의 시기 주목\"' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '한국단자, 실적 회복 기대에 배당 매력 부각...로봇 커넥터 성장 가능성-하나' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 1,850 (+4.08%) 흐름을 기록했습니다. 수급은 외국인(-8,170만), 기관(+2.0억, 연기금(장기 스마트머니)), 개인(-1.2억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "한국단자의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 35,
+        "reaction": "금일 주가는 ▼ 1,150 (-2.43%) 흐름을 기록했습니다. 수급은 외국인(-7,012만), 기관(+2,314만, 연기금(장기 스마트머니)), 개인(+4,711만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
+        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
+        "sentiment": "neutral",
+        "sentiment_label": "중립·관망",
+        "sentiment_score": -15,
         "one_line_summary": "한국단자, 로봇·반도체·ESS 등 신사업 기대감…\"실적 반등 속 저가 매수의 시기...",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -1042,27 +1042,27 @@ window.BRIEFING_DATA = {
         "name": "HLB",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 30100,
-        "change_val": 750,
-        "change_rate": 2.56,
-        "display_price": "30,100원",
-        "display_change": "▲ 750 (+2.56%)",
-        "status": "up",
+        "current_price": 28800,
+        "change_val": -1400,
+        "change_rate": -4.64,
+        "display_price": "28,800원",
+        "display_change": "▼ 1,400 (-4.64%)",
+        "status": "down",
         "high_52w": 69200,
-        "low_52w": 0,
-        "volume": 387101,
-        "display_volume": "387,101주",
-        "avg_volume_20d": 614645,
+        "low_52w": 24150,
+        "volume": 529577,
+        "display_volume": "529,577주",
+        "avg_volume_20d": 562341,
         "volume_surge": {
-          "ratio": 63.0,
+          "ratio": 94.2,
           "status": "normal",
-          "badge": "거래량 평이 (63.0%)",
+          "badge": "거래량 평이 (94.2%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+30.4억",
-          "institutional": "+7.7억",
-          "retail": "-38.2억",
+          "foreign": "-7.6억",
+          "institutional": "-49.4억",
+          "retail": "+56.3억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -1106,71 +1106,71 @@ window.BRIEFING_DATA = {
         "sector": "제약·바이오"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '[리포트 브리핑]HLB이노베이션, '고형암/혈액암 CAR-T 동시 휴먼 검증 주목' Not Rated - 미래에셋증권' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[리포트] HLB제약, '향남 신공장' 그룹 제조 거점 도약...생산능력 3배 확대로 매출 1조 자신' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 750 (+2.56%) 흐름을 기록했습니다. 수급은 외국인(+30.4억), 기관(+7.7억, 연기금(장기 스마트머니)), 개인(-38.2억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "HLB의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 100,
-        "one_line_summary": "[리포트 브리핑]HLB이노베이션, '고형암/혈액암 CAR-T 동시 휴먼 검증 주목...",
+        "fact": "최근 주요 소식으로 '‘연내 허가’ 기대 꺾인 HLB 급락…휴젤 실적 충격·아리바이오 상한가[바이오맥짚기]' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 'HLB제약, 상반기 매출 1279억원…역대 최대 반기 실적 달성' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 1,400 (-4.64%) 흐름을 기록했습니다. 수급은 외국인(-7.6억), 기관(-49.4억, 연기금(장기 스마트머니)), 개인(+56.3억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -65,
+        "one_line_summary": "‘연내 허가’ 기대 꺾인 HLB 급락…휴젤 실적 충격·아리바이오 상한가[바이오맥짚...",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
         {
-          "title": "[리포트 브리핑]HLB이노베이션, '고형암/혈액암 CAR-T 동시 휴먼 검증 주목' Not Rated - 미래에셋증권",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2Tzk5bEJjT0k3SHNBZEp2VmxTd2tSM3hHaGdVYkVHUHZJTGE5c1hxTkQ3eHhxdDc4VUhVUnpaUktrU0NieTFEdW1VYklLekloLXpJOGRQaXV5MmpL?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Mon, 30 Nov 2026",
-          "summary": "[리포트 브리핑]HLB이노베이션, '고형암/혈액암 CAR-T 동시 휴먼 검증 주목' Not Rated - 미래에셋증권",
+          "title": "‘연내 허가’ 기대 꺾인 HLB 급락…휴젤 실적 충격·아리바이오 상한가[바이오맥짚기]",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1MGdBa3BrN3pCUUIwRFRYMDlOTEM0Xzh0by00YnhweW4zWDZKZG51bHpSN3dYNG9DUFN4bGUtSGZVWEpWRFpIMUxTM2xiWkNSSkVEWHZ5cUZWWEVqbEtHNzgydVJscnN1bnRTbUF3?oc=5",
+          "publisher": "팜이데일리",
+          "date": "Thu, 05 Nov 2026",
+          "summary": "‘연내 허가’ 기대 꺾인 HLB 급락…휴젤 실적 충격·아리바이오 상한가[바이오맥짚기]",
           "is_report": true
         },
         {
-          "title": "[리포트] HLB제약, '향남 신공장' 그룹 제조 거점 도약...생산능력 3배 확대로 매출 1조 자신",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NdWxHNHQzVTZVZWxPRjRlaF8xMGRkSE44ZDcyZjhiRGNWcEtpS2VHQWhBcm4temlpVHAzdDQ5MVhGekpDclRvWDhxNndiMko0WEowRFdZVV82Tkdfd1N0TjNpeXVTT1lw?oc=5",
-          "publisher": "팍스경제TV",
-          "date": "Thu, 12 Nov 2026",
-          "summary": "[리포트] HLB제약, '향남 신공장' 그룹 제조 거점 도약...생산능력 3배 확대로 매출 1조 자신",
+          "title": "HLB제약, 상반기 매출 1279억원…역대 최대 반기 실적 달성",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5laVp6OUJkV2llZnJWNGpNbWVXb0R2MVJRNnpNSU1DTGV0dy1EeHB5Rm1zVDBFRVBWU1c1WDh3bE1UNTd1MVZOSjd3QmU0ZHVKUEZIR3FJSQ?oc=5",
+          "publisher": "MEDI:GATE NEWS",
+          "date": "Fri, 14 Aug 2026",
+          "summary": "HLB제약, 상반기 매출 1279억원…역대 최대 반기 실적 달성",
           "is_report": true
         },
         {
-          "title": "‘하한가 악몽’ 털어낸 HLB, 그룹주 8개 ‘무더기 상한가’ [줍줍리포트]",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rZXdXV3F3OTBnM0hNU01sYjZKWDVvaFJsMTBNa1oyQlptSV9maFhCZTVjOU1IYkpRLXZWWEJZT29ZeENkM3duOGFhRFFCbzNzRmfSAVNBVV95cUxOMFpHV3RMVmlIUjd4Q1RHMW9ZUmR6Uk56NjlaX0xMb3FadGtIQ19GZGhXRjVlNFdGTmRBM1RTZzFDZlBQWmFEOUw4S3BXbnpacS11bw?oc=5",
-          "publisher": "서울경제",
-          "date": "Wed, 15 Jul 2026",
-          "summary": "‘하한가 악몽’ 털어낸 HLB, 그룹주 8개 ‘무더기 상한가’ [줍줍리포트]",
+          "title": "HLB제약, 상반기 매출 1279억…반기 최대 실적",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYVJmOTBESkp1Ukhndm50cm9iVXdMbUdLU3hVWW1TVGVEUFd6eFpYMzE0VHVWVzI4Nkx1WjBFenVyNmFKYnVsbTctWXAxMmphRzExVWR2bFlBYUJuU0VDZ3gyT3BvYXBoTzJsc2VGYV9NV3N3clh4TWdSTHVOV3Z1bjFBTmlXNWPSAZsBQVVfeXFMTm9WVy1leWVUdS1rZl9PZUUwNF9HLVMxcmkzV0VaeG5Rckc2ZjZRNkUyOEJLUWtCbmc5LV92enI2Ul9ScDR5VXFSOUg4eFdjMENpaTAxVklKY1F2bWxpT2t0cE9ZTk5KMlVxWHUzSi1MVzY4T0xRc1JsVG1qcEkyWEJwQjZXak93ZXRGQVo0b0JrU1pjSTRlb29VRmM?oc=5",
+          "publisher": "Chosunbiz",
+          "date": "Fri, 14 Aug 2026",
+          "summary": "HLB제약, 상반기 매출 1279억…반기 최대 실적",
           "is_report": true
         },
         {
-          "title": "[리포트 브리핑]HLB이노베이션, '기대되는 ASH 구두 발표' 목표가 24,300원 - 현대차증권",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hTkdOMzFEbWpsWUNFMVZNeGhDcWRzTGRCRVFqVzkxRTFrcGtudGxraEczTDJOYWFERWtpNTBZMHU4WVBlQWZjNnN2czlnVllsZnQ1Y3pLNXMzZWRj?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Thu, 26 Nov 2026",
-          "summary": "[리포트 브리핑]HLB이노베이션, '기대되는 ASH 구두 발표' 목표가 24,300원 - 현대차증권",
+          "title": "HLB제약, 상반기 매출 1279억원 …역대 최대 실적",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtOEQyVUlWQWV4eVhRTHcyNF9VcjZ3X2hpeHNNa0kxam9kbXNSemJ5MEtVelN6SFp4WXlXcUMyeTBuUmw0MkozLVdMT0ozQjFqemQ0QzVhNHlHQQ?oc=5",
+          "publisher": "한국경제",
+          "date": "Fri, 14 Aug 2026",
+          "summary": "HLB제약, 상반기 매출 1279억원 …역대 최대 실적",
           "is_report": true
         },
         {
-          "title": "[장중수급포착] HLB이노베이션, 기관 6일 연속 순매수행진... 주가 +8.93%",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41SGcxc3d3elNnRmtxamVCN0lFYXExSW1laVhzZ3Z5dTlwNXRjWUFybGtDT0tJWmRqeXNRYk1LTG5uTVJ2U0w4YmY4VndVaUFnUUJFQmdMdG5ET1NL?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Tue, 01 Dec 2026",
-          "summary": "[장중수급포착] HLB이노베이션, 기관 6일 연속 순매수행진... 주가 +8.93%",
+          "title": "HLB제약, 상반기 매출 1279억 달성…역대 최대 반기 실적",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9maDVWRk5BaTBDN1VueWpPWTZMVVJjSlBBR05TcWZ5S2NuOG1zTXZZeFBQbjZtRlk3VmNzVUpyUUVkZWp1Sm0yZTZoMjhyeEpmTXNsXzhRQVltZ09FWU5NNVJBbjgzcVd30gFuQVVfeXFMTk9PcFA5b3lZSEl0Q1RnYmFzTTFwOXl3MzRCZGNIZFJWYW01UndTNXBYWEp3NDVFenpPOUFZbVpQaTg5RmxVTHNjZ1dxY3cyaElldG54X3Ztb1J6WHQ0MkxoSWE0ZTNka040RXN5WUE?oc=5",
+          "publisher": "머니투데이",
+          "date": "Fri, 14 Aug 2026",
+          "summary": "HLB제약, 상반기 매출 1279억 달성…역대 최대 반기 실적",
+          "is_report": true
+        },
+        {
+          "title": "HLB제약, 상반기 매출 1279억원…역대 최대",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiOHVvenh5c2pPTzk5OHplOGZYYnRhbWEyeUFMNXBfYXlNWEROdkNTQmxmdldNbXNqSzF2dWMxdHZ6VUF6bS05N3Nkc1htVU55WFRKcXQzUHZZNUxvTTQtTnktTmp1cE44MURGRnZqUQ?oc=5",
+          "publisher": "비즈워치",
+          "date": "Fri, 14 Aug 2026",
+          "summary": "HLB제약, 상반기 매출 1279억원…역대 최대",
           "is_report": false
         },
         {
-          "title": "HLB제약 '10대 제약사' 발판 향남 신공장 550억원 투자",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HbjhTSG5DaDJDaHhxMXN3U2I1ZU1ic01PeEozVlN4X0thQmZGZi1pam9lQ3E5V3ppemw5aEl3U0E4bjFmMUpZY21zR1lGeGdNR0xqOGFsWHppR0RONGp2MGd4R2RIVnJoQVFvd2FXTko?oc=5",
-          "publisher": "코리아리포트",
-          "date": "Thu, 12 Nov 2026",
-          "summary": "HLB제약 '10대 제약사' 발판 향남 신공장 550억원 투자",
-          "is_report": false
-        },
-        {
-          "title": "[특징주] HLB, 간암 신약 FDA 실사 이슈 해소에 18%대 급등",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YU1pRRUZwdGZkN0Jvb0JIRHU0WjhiZVY3TU1ueW92bDd5NTk0OE53T1NGOG10R2JXeXhkRmR2eW9lWVJwR0lGZWJOV3U4YldnallXT0c5WmVyQWE4SVhMTXU3UzJlMFhUcUJuedIBcEFVX3lxTFBiMmpTZGRCOWoyM19JTFZncXVydDJOVUVRQzBrY0k3QkpJbWZ0UlBJVHBmQkVsbWdPWWJuLVF0SVJPa1VVYlgyLThUdmJMZ0pHYVUzRWRYTmhWaWZBeXF4bkJJXzlHQnNjTDh6d1ZuVjU?oc=5",
-          "publisher": "남도일보",
-          "date": "Tue, 06 Oct 2026",
-          "summary": "[특징주] HLB, 간암 신약 FDA 실사 이슈 해소에 18%대 급등",
+          "title": "HLB제약, 상반기 매출 1279억 \"전년比 56.8% 증가\"",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hejRzTHJMM3FOOTJJN0JnZW5YcGtjZ2ZUbHlmMWNqeXpnT202MGEwVTRlZnhfeEFMelR0Uld4QjVkSXJzRzRROWRqZzE1QWNaM2pSNEU0QQ?oc=5",
+          "publisher": "바이오스펙테이터",
+          "date": "Fri, 14 Aug 2026",
+          "summary": "HLB제약, 상반기 매출 1279억 \"전년比 56.8% 증가\"",
           "is_report": false
         }
       ]
@@ -1188,27 +1188,27 @@ window.BRIEFING_DATA = {
         "name": "나노신소재",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 77900,
-        "change_val": 2900,
-        "change_rate": 3.87,
-        "display_price": "77,900원",
-        "display_change": "▲ 2,900 (+3.87%)",
-        "status": "up",
+        "current_price": 76000,
+        "change_val": -2500,
+        "change_rate": -3.18,
+        "display_price": "76,000원",
+        "display_change": "▼ 2,500 (-3.18%)",
+        "status": "down",
         "high_52w": 95300,
-        "low_52w": 0,
-        "volume": 225473,
-        "display_volume": "225,473주",
-        "avg_volume_20d": 219623,
+        "low_52w": 33200,
+        "volume": 289575,
+        "display_volume": "289,575주",
+        "avg_volume_20d": 216858,
         "volume_surge": {
-          "ratio": 102.7,
+          "ratio": 133.5,
           "status": "normal",
-          "badge": "거래량 평이 (102.7%)",
+          "badge": "거래량 평이 (133.5%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-28.1억",
-          "institutional": "+79.8억",
-          "retail": "-52.1억",
+          "foreign": "+7.7억",
+          "institutional": "+45.4억",
+          "retail": "-53.0억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -1222,7 +1222,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 110000,
           "display_target_price": "110,000원",
-          "upside_potential": 41.2,
+          "upside_potential": 44.7,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -1230,7 +1230,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "250원 / 1주당",
-          "yield_rate": "0.33%",
+          "yield_rate": "0.32%",
           "desc": "2025.12. 결산 배당"
         },
         "upcoming_events": [
@@ -1252,13 +1252,13 @@ window.BRIEFING_DATA = {
         "sector": "2차전지·소재"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '나노신소재, CNT·CMP 타고 실적 회복…내년 성장세 더 가팔라진다' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '나노신소재, 기존 사업 경쟁력·신규 성장 동력 있어…목표가↑-iM' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 2,900 (+3.87%) 흐름을 기록했습니다. 수급은 외국인(-28.1억), 기관(+79.8억, 연기금(장기 스마트머니)), 개인(-52.1억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 110,000원) 흐름입니다.",
+        "fact": "최근 주요 소식으로 '나노신소재, CNT·CMP 타고 실적 회복…내년 성장세 더 가팔라진다' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '\"나노신소재, 3분기 영업익 633% 급증…목표가↑\"-iM' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 2,500 (-3.18%) 흐름을 기록했습니다. 수급은 외국인(+7.7억), 기관(+45.4억, 연기금(장기 스마트머니)), 개인(-53.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 110,000원) 흐름입니다.",
         "upside": "나노신소재의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
         "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
         "sentiment": "bull",
         "sentiment_label": "호재 우세",
-        "sentiment_score": 45,
+        "sentiment_score": 35,
         "one_line_summary": "나노신소재, CNT·CMP 타고 실적 회복…내년 성장세 더 가팔라진다",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -1272,14 +1272,6 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "나노신소재, 기존 사업 경쟁력·신규 성장 동력 있어…목표가↑-iM",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDc2NYUGVPb0NVSnkzTDBDTWRlbHBjUG85TnhYeGxEV1cwOXNLRzlZaHdCVDliLVBudHBSVW5qRzJCZUxGN1gwcGxTVndyOHhHS05TWE5TaGtOU1RCc002SFZkYWJlOUpQ0gFuQVVfeXFMTUlUR1pQRmtuMzNtM2lGZ1VGaFprYnBZenF4R0VDVG42cnUzeXdWX281R1FsOXJkbjVEdkRtUm9UWjdGLVk3aGozY09KM0ROR1dhTk44QUp1OGVpYlAydlpTRVhiM2d3SzVXaHRzc2c?oc=5",
-          "publisher": "머니투데이",
-          "date": "Thu, 05 Nov 2026",
-          "summary": "나노신소재, 기존 사업 경쟁력·신규 성장 동력 있어…목표가↑-iM",
-          "is_report": true
-        },
-        {
           "title": "\"나노신소재, 3분기 영업익 633% 급증…목표가↑\"-iM",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9leFBYVktpbUFNQmVoTzR4NUw5SzNJSHQxaHkwWm5La0RGX19qNWZkVWtnS3FDalRtTjVOYW9DLW00eGFYaV9xYXl2aEV0UnBDOWFRM2dCSmFlQQ?oc=5",
           "publisher": "한국경제",
@@ -1288,35 +1280,43 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "“나노신소재, 1분기 65억이던 순이익 4분기 8억으로 ‘뚝’…주력 CNT·태양광 동반 부진”",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1NHA0TG1fcU9EVFZPX2E0RE14UGJjenJLdm9ZdkhZWnFhb0RHa3U0UVZwdkdzTXU5YnVqSkdxQ0V6eUprSXFUUzlYUFhKS1dlTDRqbmkyRHBBQ19KaE93OFhPaTZQbVdKR1hlbUo4OA?oc=5",
-          "publisher": "뉴스퀘스트",
-          "date": "Tue, 01 Dec 2026",
-          "summary": "“나노신소재, 1분기 65억이던 순이익 4분기 8억으로 ‘뚝’…주력 CNT·태양광 동반 부진”",
+          "title": "나노신소재, 기존 사업 경쟁력·신규 성장 동력 있어…목표가↑-iM",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDc2NYUGVPb0NVSnkzTDBDTWRlbHBjUG85TnhYeGxEV1cwOXNLRzlZaHdCVDliLVBudHBSVW5qRzJCZUxGN1gwcGxTVndyOHhHS05TWE5TaGtOU1RCc002SFZkYWJlOUpQ0gFuQVVfeXFMTUlUR1pQRmtuMzNtM2lGZ1VGaFprYnBZenF4R0VDVG42cnUzeXdWX281R1FsOXJkbjVEdkRtUm9UWjdGLVk3aGozY09KM0ROR1dhTk44QUp1OGVpYlAydlpTRVhiM2d3SzVXaHRzc2c?oc=5",
+          "publisher": "머니투데이",
+          "date": "Thu, 05 Nov 2026",
+          "summary": "나노신소재, 기존 사업 경쟁력·신규 성장 동력 있어…목표가↑-iM",
+          "is_report": true
+        },
+        {
+          "title": "[모닝 리포트] \"나노신소재, CNT 도전재·태양전지 소재로 성장축 확대\"",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iZk1mZ2NRTVo0YlpoN2NNM1NkalplVGVmVjFDU2N0V2JzV3RpRjNxbktGLVB0V2c0QW0wMFZsTVU2dXg3YnUzMmNnOUhiWGdoaWYtdUNaZWVPMk01?oc=5",
+          "publisher": "뉴스핌",
+          "date": "Thu, 05 Nov 2026",
+          "summary": "[모닝 리포트] \"나노신소재, CNT 도전재·태양전지 소재로 성장축 확대\"",
+          "is_report": true
+        },
+        {
+          "title": "[서치 e종목] 나노신소재, CNT·태양전지 소재로 수익성 개선 지속…주가 상승세?",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14a3NwSFNDS1hKc0haN092S1hvRTV1bm51YVBtTDFNRVJ3ODBVclg0b1pPNVd2elJjajZUNVhFamJFTmZnbVFWN3BPaW1FTDNWYTNvbFRlamcyX3NDSW5jUnpkZmtqUXFvbWJmaGtEa9IBb0FVX3lxTE14a3NwSFNDS1hKc0haN092S1hvRTV1bm51YVBtTDFNRVJ3ODBVclg0b1pPNVd2elJjajZUNVhFamJFTmZnbVFWN3BPaW1FTDNWYTNvbFRlamcyX3NDSW5jUnpkZmtqUXFvbWJmaGtEaw?oc=5",
+          "publisher": "데일리인베스트",
+          "date": "Mon, 09 Nov 2026",
+          "summary": "[서치 e종목] 나노신소재, CNT·태양전지 소재로 수익성 개선 지속…주가 상승세?",
           "is_report": false
         },
         {
-          "title": "스페이스X·테슬라 미국 태양광 투자 수혜 기대…iM증권, 나노신소재 '매수' 유지",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LdldFdDN4SUlNNmhvTEV1T1phNEk3OXgzWmEtUndFTFN4bkNWREV1cGg5Wk80SzVqSkdSYXBzZzVjWUpOZlN0TnZ2czBJSUFaaWo5YjhxSWVNc3FjdUZqZjFfTGRtV2ZRZkRlbkdYbw?oc=5",
-          "publisher": "마켓잉크",
-          "date": "Wed, 02 Dec 2026",
-          "summary": "스페이스X·테슬라 미국 태양광 투자 수혜 기대…iM증권, 나노신소재 '매수' 유지",
+          "title": "실리콘 음극재 뜬다…나노신소재 'CNT 날개'",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XYlNpdnE0SG9kNmZNdlRhOTVwTGYxN1dCbS10REVHLUVSLVA0TmhYT1VBWE5CTHRRSHN3QXVGOVliaV81M0NvdDlhSGpSU0NGTFR1SDc1WGk?oc=5",
+          "publisher": "경제타임스",
+          "date": "Fri, 11 Sep 2026",
+          "summary": "실리콘 음극재 뜬다…나노신소재 'CNT 날개'",
           "is_report": false
         },
         {
-          "title": "나노신소재 : CNT 도전재와 우주 태양전지 원투펀치 보유.",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWGxBaGZleEk5VmpyZnNJbkNVTnF1elBDejhHZnNZaWdGLUI3akJqOG9aS0I0MTN1WDNTQi00YTVLY1pPNXEwNjFvSXdXZm9XS3pqdU9nN2JwWkVVdlNRTTRRT0lhYTlhSThxSFl0S1EtYnRLWm9UTFY2XzZEem9RS2pOWQ?oc=5",
-          "publisher": "네이버 프리미엄콘텐츠",
-          "date": "Tue, 01 Dec 2026",
-          "summary": "나노신소재 : CNT 도전재와 우주 태양전지 원투펀치 보유.",
-          "is_report": false
-        },
-        {
-          "title": "iM증권, 나노신소재 CNT 도전재 매출 2027년 1310억원 전망",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xWjNKcERRXzNOaS1nTVdnSlUweUZRUVBndVVzR19EdlJRWHVJMGRqVVVpY2RRWVkyVUJsR29uZHRibmc4OTZsc0NVYUhpek1OcjZrLWNhSGJEeHpoZzFpQW91RFhqUQ?oc=5",
-          "publisher": "비건뉴스",
-          "date": "Tue, 01 Dec 2026",
-          "summary": "iM증권, 나노신소재 CNT 도전재 매출 2027년 1310억원 전망",
+          "title": "[IB토마토]나노신소재, 영업익 4배 뛰었지만…유휴설비·풋옵션 '이중고'",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WRjE4LThtNWFYakxuLVlIWEstN0Vfa25uQnZQdy1TVW5hZlh1a09VQU5mcXdiMkxCWFg5azA3UVpKaGJxX19QdV81NEd3aTN6dHE0UjBpdmo0aDlaSU1xUg?oc=5",
+          "publisher": "뉴스토마토",
+          "date": "Mon, 14 Sep 2026",
+          "summary": "[IB토마토]나노신소재, 영업익 4배 뛰었지만…유휴설비·풋옵션 '이중고'",
           "is_report": false
         }
       ]
@@ -1334,17 +1334,17 @@ window.BRIEFING_DATA = {
         "name": "와이지엔터테인먼트",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 50300,
-        "change_val": -600,
-        "change_rate": -1.18,
-        "display_price": "50,300원",
-        "display_change": "▼ 600 (-1.18%)",
+        "current_price": 48500,
+        "change_val": -2000,
+        "change_rate": -3.96,
+        "display_price": "48,500원",
+        "display_change": "▼ 2,000 (-3.96%)",
         "status": "down",
         "high_52w": 79000,
-        "low_52w": 0,
-        "volume": 85563,
-        "display_volume": "85,563주",
-        "avg_volume_20d": 196520,
+        "low_52w": 34300,
+        "volume": 82956,
+        "display_volume": "82,956주",
+        "avg_volume_20d": 190716,
         "volume_surge": {
           "ratio": 43.5,
           "status": "low",
@@ -1352,9 +1352,9 @@ window.BRIEFING_DATA = {
           "desc": "평균 대비 거래량 감소"
         },
         "investor_flow": {
-          "foreign": "-7.8억",
-          "institutional": "+11.1억",
-          "retail": "-3.8억",
+          "foreign": "+3.7억",
+          "institutional": "-4.2억",
+          "retail": "+1,901만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -1368,7 +1368,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 60600,
           "display_target_price": "60,600원",
-          "upside_potential": 20.5,
+          "upside_potential": 24.9,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -1399,12 +1399,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '[리포트 브리핑]와이지엔터테인먼트, '공연으로 키우는 성장의 체급' 목표가 64,000원 - 삼성증권' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[버핏 리포트] 와이지엔터테인먼트, 신인 그룹 데뷔로 실적 안정화 노린다…2027년 반등 기대 - NH' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 600 (-1.18%) 흐름을 기록했습니다. 수급은 외국인(-7.8억), 기관(+11.1억, 연기금(장기 스마트머니)), 개인(-3.8억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 60,600원) 흐름입니다.",
+        "reaction": "금일 주가는 ▼ 2,000 (-3.96%) 흐름을 기록했습니다. 수급은 외국인(+3.7억), 기관(-4.2억, 연기금(장기 스마트머니)), 개인(+1,901만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 60,600원) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
         "sentiment_label": "중립·관망",
-        "sentiment_score": 10,
+        "sentiment_score": 5,
         "one_line_summary": "[리포트 브리핑]와이지엔터테인먼트, '공연으로 키우는 성장의 체급' 목표가 64,...",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -1434,11 +1434,19 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "\"와이지엔터, 2분기 실적 기대 밑돌 듯…목표가↓\"-유진",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBWC1sNXMwZmNnVkhpblp2UnB4c2ZPUmRaQlVSYWxCMWxCczFQRXU0Y3dNVjNkX1p4dnZFSWhDdzROVW51aGxwaGw3TEhyTnFGaldKUDl3R0Uwdw?oc=5",
-          "publisher": "한국경제",
-          "date": "Wed, 15 Jul 2026",
-          "summary": "\"와이지엔터, 2분기 실적 기대 밑돌 듯…목표가↓\"-유진",
+          "title": "와이지엔터테인먼트, 매출 1600억원, 영업이익 130억원 /연결잠정실적",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4NmtXc0g4VVZXTlRNRVFLcmpYMVFYSXJJUUlYNHBqX2I4dkRlVVNRelZlMVluYmxXNUdQZVhOcTdtUlJqX0U5Njh6UXFUZjhkUXk0bXU3Tm9VTUp2RmhmRmtJQThzNEZuMTU40gFvQVVfeXFMTk5XaTdwc1BvSFdZbTBLZnA5aTV0Qnp3ampjOEVuTnBITUo1VlNmWVc0OTdZVTJuaDVZUnJBODZvUjVNTklPS0lvZ3p4VGx0U2E4T2I5WUxCQzBadmR6cmgxMnJERHBsbURDczh0MlJJ?oc=5",
+          "publisher": "데일리인베스트",
+          "date": "Mon, 09 Nov 2026",
+          "summary": "와이지엔터테인먼트, 매출 1600억원, 영업이익 130억원 /연결잠정실적",
+          "is_report": true
+        },
+        {
+          "title": "[모닝 리포트] \"와이지엔터테인먼트, 공연 확대·IP 수익화 주목\"",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwY2ZRRS1rZVB0Q1ZqTjY5dklJTHlYRW5rVzZqaTR1VDdKZVEyZ1BOQjIteDB0ZGhzanN1NnJfV3B4TERuRmU1dHJVdkNFZGY3b0FNQlcxaEhXQXct?oc=5",
+          "publisher": "뉴스핌",
+          "date": "Tue, 10 Nov 2026",
+          "summary": "[모닝 리포트] \"와이지엔터테인먼트, 공연 확대·IP 수익화 주목\"",
           "is_report": true
         },
         {
@@ -1456,14 +1464,6 @@ window.BRIEFING_DATA = {
           "date": "Fri, 07 Aug 2026",
           "summary": "와이지엔터, 2분기 영업이익 110억원… 증권가 보수적 전망 깨고 '서프라이즈'",
           "is_report": false
-        },
-        {
-          "title": "와이지엔터테인먼트 3분기 '어닝쇼크'… 신영증권 \"내년 상반기 신인 모멘텀 기대\"",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SZTU1ZU5wUHFCTEdQbWczWTNpWmtQUzNHZF9zS2J0bW8xUlZxRU8yc0FpMUJMdElGR2FJTmMydTVySk5zei0wel94Wjd3dFNKMFhEZlJaV3M4RnJidXc?oc=5",
-          "publisher": "아시아타임즈",
-          "date": "Tue, 10 Nov 2026",
-          "summary": "와이지엔터테인먼트 3분기 '어닝쇼크'… 신영증권 \"내년 상반기 신인 모멘텀 기대\"",
-          "is_report": false
         }
       ]
     },
@@ -1480,27 +1480,27 @@ window.BRIEFING_DATA = {
         "name": "드림텍",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 5500,
-        "change_val": 90,
-        "change_rate": 1.66,
-        "display_price": "5,500원",
-        "display_change": "▲ 90 (+1.66%)",
-        "status": "up",
+        "current_price": 5300,
+        "change_val": -280,
+        "change_rate": -5.02,
+        "display_price": "5,300원",
+        "display_change": "▼ 280 (-5.02%)",
+        "status": "down",
         "high_52w": 9860,
-        "low_52w": 0,
-        "volume": 280706,
-        "display_volume": "280,706주",
-        "avg_volume_20d": 454408,
+        "low_52w": 3565,
+        "volume": 314014,
+        "display_volume": "314,014주",
+        "avg_volume_20d": 403674,
         "volume_surge": {
-          "ratio": 61.8,
+          "ratio": 77.8,
           "status": "normal",
-          "badge": "거래량 평이 (61.8%)",
+          "badge": "거래량 평이 (77.8%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+4.1억",
-          "institutional": "-2.3억",
-          "retail": "-1.8억",
+          "foreign": "-4.5억",
+          "institutional": "-5,014만",
+          "retail": "+5.0억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -1514,7 +1514,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 12000,
           "display_target_price": "12,000원",
-          "upside_potential": 118.2,
+          "upside_potential": 126.4,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -1522,7 +1522,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "226원 / 1주당",
-          "yield_rate": "4.18%",
+          "yield_rate": "4.05%",
           "desc": "2025.12. 결산 배당"
         },
         "upcoming_events": [
@@ -1544,25 +1544,17 @@ window.BRIEFING_DATA = {
         "sector": "IT부품·센서"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '[서치 e종목] 드림텍, 본업 수익성 회복에 메모리 모듈 매출 확대로 주가 우상향?' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '키움증권 \"드림텍, 부진한 실적에 목표가↓…하반기 개선 전망\"' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 90 (+1.66%) 흐름을 기록했습니다. 수급은 외국인(+4.1억), 기관(-2.3억, 연기금(장기 스마트머니)), 개인(-1.8억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 12,000원) 흐름입니다.",
-        "upside": "드림텍의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 55,
-        "one_line_summary": "[서치 e종목] 드림텍, 본업 수익성 회복에 메모리 모듈 매출 확대로 주가 우상향...",
+        "fact": "최근 주요 소식으로 '키움증권 \"드림텍, 부진한 실적에 목표가↓…하반기 개선 전망\"' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[서치 e종목] 드림텍, 본업 수익성 회복에 메모리 모듈 매출 확대로 주가 우상향?' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 280 (-5.02%) 흐름을 기록했습니다. 수급은 외국인(-4.5억), 기관(-5,014만, 연기금(장기 스마트머니)), 개인(+5.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 12,000원) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -25,
+        "one_line_summary": "키움증권 \"드림텍, 부진한 실적에 목표가↓…하반기 개선 전망\"",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
-        {
-          "title": "[서치 e종목] 드림텍, 본업 수익성 회복에 메모리 모듈 매출 확대로 주가 우상향?",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTbHVOZ3dZZjB0LVBGaXdnT0h2eXgtX0k3Nkt6M1h1aGhBd3dacE1vMk44dVVaZ3NITFpJZkEzczU5eEl5N3hia28taHVOVFloaDRtejVDUUdTWDNQM01nazlWSU04VHpWQ19Z0gFvQVVfeXFMTTlKcVh4TGg0TThlWVZvUndnN2JTWGZ6LTVBZkxUR1NoX3JwTGVFN2tOODg3TFlkNjhSTUJlc1VQZ3RYUjJMS0ptQ3lFWmdvR1A1bzhVZ2V3QlNSc3NLczJYWHJXSG95WU1hSU5IODdz?oc=5",
-          "publisher": "데일리인베스트",
-          "date": "Mon, 12 Oct 2026",
-          "summary": "[서치 e종목] 드림텍, 본업 수익성 회복에 메모리 모듈 매출 확대로 주가 우상향?",
-          "is_report": true
-        },
         {
           "title": "키움증권 \"드림텍, 부진한 실적에 목표가↓…하반기 개선 전망\"",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HelVKaTc0LUlCNEFvUTE4TUFURTZIUm4welV0aEtZMDRSd0V2UTR6THRkaEIzWEY0ZFdaQVFnZ1VHLVNBQkw2eWFfa3E0a2ZtbnczWEtNaGFrcHfSAWBBVV95cUxNUGtsaU9OMDdxaEYwY3otcHFfUmJBV1hPX2xRalkxcjY1d3VnTGJ1d2d0QzVvTGZGRDY4MFZta0E0U3VROHNXR1Y2czNQRlpsYUVSajg1bkRSbFhWZEI0R2c?oc=5",
@@ -1572,11 +1564,11 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "[버핏 리포트] 드림텍, 3분기 인도 메모리 양산 본격화…연 2000억 생산능력 '주목' - 키움",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWdzNhR0ZDQkZMRWNUVUR3MUQ5SFlqbzY5eGhuZFFUWV9hRE5VMEs2MkhBRlNicFBEMUJpTlJtTlcyVzhGVHFGZjBON2pTdTVQRjF3NWJ1cEh4MjNY?oc=5",
-          "publisher": "버핏연구소",
-          "date": "Fri, 05 Jun 2026",
-          "summary": "[버핏 리포트] 드림텍, 3분기 인도 메모리 양산 본격화…연 2000억 생산능력 '주목' - 키움",
+          "title": "[서치 e종목] 드림텍, 본업 수익성 회복에 메모리 모듈 매출 확대로 주가 우상향?",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTbHVOZ3dZZjB0LVBGaXdnT0h2eXgtX0k3Nkt6M1h1aGhBd3dacE1vMk44dVVaZ3NITFpJZkEzczU5eEl5N3hia28taHVOVFloaDRtejVDUUdTWDNQM01nazlWSU04VHpWQ19Z0gFvQVVfeXFMTTlKcVh4TGg0TThlWVZvUndnN2JTWGZ6LTVBZkxUR1NoX3JwTGVFN2tOODg3TFlkNjhSTUJlc1VQZ3RYUjJMS0ptQ3lFWmdvR1A1bzhVZ2V3QlNSc3NLczJYWHJXSG95WU1hSU5IODdz?oc=5",
+          "publisher": "데일리인베스트",
+          "date": "Mon, 12 Oct 2026",
+          "summary": "[서치 e종목] 드림텍, 본업 수익성 회복에 메모리 모듈 매출 확대로 주가 우상향?",
           "is_report": true
         },
         {
@@ -1585,6 +1577,14 @@ window.BRIEFING_DATA = {
           "publisher": "www.ebn.co.kr",
           "date": "Tue, 16 Jun 2026",
           "summary": "실적 쇼크에 '11% 급락' 드림텍, 하루 만에 시총 500억 증발",
+          "is_report": true
+        },
+        {
+          "title": "[버핏 리포트] 드림텍, 3분기 인도 메모리 양산 본격화…연 2000억 생산능력 '주목' - 키움",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWdzNhR0ZDQkZMRWNUVUR3MUQ5SFlqbzY5eGhuZFFUWV9hRE5VMEs2MkhBRlNicFBEMUJpTlJtTlcyVzhGVHFGZjBON2pTdTVQRjF3NWJ1cEh4MjNY?oc=5",
+          "publisher": "버핏연구소",
+          "date": "Fri, 05 Jun 2026",
+          "summary": "[버핏 리포트] 드림텍, 3분기 인도 메모리 양산 본격화…연 2000억 생산능력 '주목' - 키움",
           "is_report": true
         },
         {
@@ -1626,27 +1626,27 @@ window.BRIEFING_DATA = {
         "name": "덕산네오룩스",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 20750,
-        "change_val": 650,
-        "change_rate": 3.23,
-        "display_price": "20,750원",
-        "display_change": "▲ 650 (+3.23%)",
-        "status": "up",
+        "current_price": 19470,
+        "change_val": -1180,
+        "change_rate": -5.71,
+        "display_price": "19,470원",
+        "display_change": "▼ 1,180 (-5.71%)",
+        "status": "down",
         "high_52w": 57300,
         "low_52w": 17650,
-        "volume": 89707,
-        "display_volume": "89,707주",
-        "avg_volume_20d": 109594,
+        "volume": 93893,
+        "display_volume": "93,893주",
+        "avg_volume_20d": 107748,
         "volume_surge": {
-          "ratio": 81.9,
+          "ratio": 87.1,
           "status": "normal",
-          "badge": "거래량 평이 (81.9%)",
+          "badge": "거래량 평이 (87.1%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+1.0억",
-          "institutional": "-3.7억",
-          "retail": "+2.6억",
+          "foreign": "-3,530만",
+          "institutional": "-3.5억",
+          "retail": "+4.3억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -1658,9 +1658,9 @@ window.BRIEFING_DATA = {
         },
         "analyst_consensus": {
           "opinion": "투자의견 매수 (4.00)",
-          "target_price": 42000,
-          "display_target_price": "42,000원",
-          "upside_potential": 102.4,
+          "target_price": 33000,
+          "display_target_price": "33,000원",
+          "upside_potential": 69.5,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -1690,23 +1690,23 @@ window.BRIEFING_DATA = {
         "sector": "OLED·디스플레이"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '[잠정실적]덕산네오룩스, 3년 중 최고 영업이익 기록, 매출액은 전년동기 대비 8.6%↑ (연결)' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[서치 e종목] 덕산네오룩스, 성수기 진입으로 하반기 실적 성장 전망…주가 반등?' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 650 (+3.23%) 흐름을 기록했습니다. 수급은 외국인(+1.0억), 기관(-3.7억, 연기금(장기 스마트머니)), 개인(+2.6억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 42,000원) 흐름입니다.",
-        "upside": "덕산네오룩스의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 35,
-        "one_line_summary": "[잠정실적]덕산네오룩스, 3년 중 최고 영업이익 기록, 매출액은 전년동기 대비 8...",
+        "fact": "최근 주요 소식으로 'IBK증권, 덕산네오룩스 목표가↑…\"하반기 최대 실적 전망\"' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[서치 e종목] 덕산네오룩스, 성수기 진입으로 하반기 실적 성장 전망…주가 반등?' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 1,180 (-5.71%) 흐름을 기록했습니다. 수급은 외국인(-3,530만), 기관(-3.5억, 연기금(장기 스마트머니)), 개인(+4.3억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 33,000원) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -35,
+        "one_line_summary": "IBK증권, 덕산네오룩스 목표가↑…\"하반기 최대 실적 전망\"",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
         {
-          "title": "[잠정실적]덕산네오룩스, 3년 중 최고 영업이익 기록, 매출액은 전년동기 대비 8.6%↑ (연결)",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyM2h0Ny0tdVh4UnJ6UUo5YXlGVnNGemRCUHprRTV3cVVzNk9iUUVSQ01yLUNoVTdiZXhrR3c0RlF4N0JlbzhzZFdqM29pWWZjTDN1Qms0NUhOUTV3eWtaUFlRSVVxRkdo?oc=5",
-          "publisher": "ThinkPool",
-          "date": "Wed, 02 Dec 2026",
-          "summary": "[잠정실적]덕산네오룩스, 3년 중 최고 영업이익 기록, 매출액은 전년동기 대비 8.6%↑ (연결)",
+          "title": "IBK증권, 덕산네오룩스 목표가↑…\"하반기 최대 실적 전망\"",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92VE4wNkRqaTV2VVhPRkNSajUyOVBoYnZYbk9wUHZlR0R5M0VILUNfM2M0M0xKeXNJT2hZMmlsbGFwTEVRSms2bHQ1bFNnYzRMVEYzZy0zaE90TlnSAWBBVV95cUxPVDhGcndDbXBlME5rWV9VMkNWUVZSbS11NTR2RFZIdERKVzhlUDE3RDNIb0ZsZHBXTTZia3FQNWN5YXp4Q19XZ3NFQlZuNFBQQzJsVlM2ZEVOVzA2TzhRb0o?oc=5",
+          "publisher": "연합뉴스",
+          "date": "Fri, 10 Jul 2026",
+          "summary": "IBK증권, 덕산네오룩스 목표가↑…\"하반기 최대 실적 전망\"",
           "is_report": true
         },
         {
@@ -1718,19 +1718,19 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "IBK증권, 덕산네오룩스 목표가↑…\"하반기 최대 실적 전망\"",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92VE4wNkRqaTV2VVhPRkNSajUyOVBoYnZYbk9wUHZlR0R5M0VILUNfM2M0M0xKeXNJT2hZMmlsbGFwTEVRSms2bHQ1bFNnYzRMVEYzZy0zaE90TlnSAWBBVV95cUxPVDhGcndDbXBlME5rWV9VMkNWUVZSbS11NTR2RFZIdERKVzhlUDE3RDNIb0ZsZHBXTTZia3FQNWN5YXp4Q19XZ3NFQlZuNFBQQzJsVlM2ZEVOVzA2TzhRb0o?oc=5",
-          "publisher": "연합뉴스",
-          "date": "Fri, 10 Jul 2026",
-          "summary": "IBK증권, 덕산네오룩스 목표가↑…\"하반기 최대 실적 전망\"",
-          "is_report": true
-        },
-        {
           "title": "\"2분기 영업익 86% 급증\" 덕산네오룩스 '깜짝 실적'",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tekZFLW5TZVNJVEVEQlU0cjJkSXlZQmZoTk5oNTVMeGxIUEtIcWd4a1pPYzR4ZC1jVEJCTEVMNGdmeTNvcTJJYkh4VnJUQlZsVWRZ?oc=5",
           "publisher": "경제타임스",
           "date": "Wed, 10 Jun 2026",
           "summary": "\"2분기 영업익 86% 급증\" 덕산네오룩스 '깜짝 실적'",
+          "is_report": true
+        },
+        {
+          "title": "덕산네오룩스, OLED 소재 확대에 자회사 성장까지…실적 개선 '기대'",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iTDd0bFh1XzctcHhPY1V2RHdSUU5pSm5DVmp6c2RzcVVlejR0VVZhcndOTEUwR1lIeEpKaTByUFVxVVZOYzItNzJubHVfMlVJeDhwWnJDY0VKTl8wWnU2bS0wOU9qQlE2bjJvWVF6bk92UQ?oc=5",
+          "publisher": "프라임경제",
+          "date": "Thu, 03 Sep 2026",
+          "summary": "덕산네오룩스, OLED 소재 확대에 자회사 성장까지…실적 개선 '기대'",
           "is_report": true
         },
         {
@@ -1750,11 +1750,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "덕산네오룩스, 플래그십 IT제품 공략과 계절적 성수기 진입으로 고성장 진입",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ua0Zld3NvMDJSV2t5dWNtSjBDYnotRnNsb1E4MEEzV1pndTE5VU1mZWZlMFVnakxUZ3YyWFVqOUVDN0xyWVllMjhRLWZpd3E0cURHeHlJcHltZ3Z5VmFtWk90VWVVUzYxd0E?oc=5",
-          "publisher": "파이낸스스코프",
-          "date": "Tue, 08 Sep 2026",
-          "summary": "덕산네오룩스, 플래그십 IT제품 공략과 계절적 성수기 진입으로 고성장 진입",
+          "title": "iM證 “덕산네오룩스, 과도한 저평가 상황⋯적극 비중확대 추천”",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tUlV4eHdHcDJGUVIxQkFUM3BRSjFBOVQ3dkxoRnN0by1JSV90Q2JzWVRXZkFreHhaRFpJTU9pbXZGQjBaSnFpY290WW1lQ05EaWUyYQ?oc=5",
+          "publisher": "이투데이",
+          "date": "Fri, 07 Aug 2026",
+          "summary": "iM證 “덕산네오룩스, 과도한 저평가 상황⋯적극 비중확대 추천”",
           "is_report": false
         }
       ]
@@ -1772,27 +1772,27 @@ window.BRIEFING_DATA = {
         "name": "실리콘투",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 31650,
-        "change_val": 550,
-        "change_rate": 1.77,
-        "display_price": "31,650원",
-        "display_change": "▲ 550 (+1.77%)",
-        "status": "up",
+        "current_price": 29500,
+        "change_val": -2200,
+        "change_rate": -6.94,
+        "display_price": "29,500원",
+        "display_change": "▼ 2,200 (-6.94%)",
+        "status": "down",
         "high_52w": 56100,
         "low_52w": 22700,
-        "volume": 631991,
-        "display_volume": "631,991주",
-        "avg_volume_20d": 1041883,
+        "volume": 772357,
+        "display_volume": "772,357주",
+        "avg_volume_20d": 1023016,
         "volume_surge": {
-          "ratio": 60.7,
+          "ratio": 75.5,
           "status": "normal",
-          "badge": "거래량 평이 (60.7%)",
+          "badge": "거래량 평이 (75.5%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-5.4억",
-          "institutional": "+47.2억",
-          "retail": "-46.6억",
+          "foreign": "+7.3억",
+          "institutional": "-36.5억",
+          "retail": "+25.6억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -1806,7 +1806,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 43923,
           "display_target_price": "43,923원",
-          "upside_potential": 38.8,
+          "upside_potential": 48.9,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -1814,7 +1814,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "306원 / 1주당",
-          "yield_rate": "0.98%",
+          "yield_rate": "0.97%",
           "desc": "2026.03. 결산 배당"
         },
         "upcoming_events": [
@@ -1836,25 +1836,17 @@ window.BRIEFING_DATA = {
         "sector": "K-뷰티·이커머스"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '[모닝 리포트] \"실리콘투, 최대 매출에도 환율에 발목…목표가 45% 하향\"' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '\"실리콘투, 3분기 실적 기대치 밑돌 전망…목표가↓\"-상상인' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 550 (+1.77%) 흐름을 기록했습니다. 수급은 외국인(-5.4억), 기관(+47.2억, 연기금(장기 스마트머니)), 개인(-46.6억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 43,923원) 흐름입니다.",
-        "upside": "실리콘투의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 45,
-        "one_line_summary": "[모닝 리포트] \"실리콘투, 최대 매출에도 환율에 발목…목표가 45% 하향\"",
+        "fact": "최근 주요 소식으로 '\"실리콘투, 3분기 실적 기대치 밑돌 전망…목표가↓\"-상상인' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[모닝 리포트] \"실리콘투, 최대 매출에도 환율에 발목…목표가 45% 하향\"' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 2,200 (-6.94%) 흐름을 기록했습니다. 수급은 외국인(+7.3억), 기관(-36.5억, 연기금(장기 스마트머니)), 개인(+25.6억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 43,923원) 흐름입니다.",
+        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
+        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
+        "sentiment": "neutral",
+        "sentiment_label": "중립·관망",
+        "sentiment_score": 15,
+        "one_line_summary": "\"실리콘투, 3분기 실적 기대치 밑돌 전망…목표가↓\"-상상인",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
-        {
-          "title": "[모닝 리포트] \"실리콘투, 최대 매출에도 환율에 발목…목표가 45% 하향\"",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NRHAyNFpYMU84a1NGQWZFQWQ2R2JuUDREYzdIUE9YeUNoVEFRUlBzS09JblJIZ1RCbTdUS2tUTGpXcW80WHJzMHFCYks5TzdMRzhfamRQaWxQOW5x?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Mon, 16 Nov 2026",
-          "summary": "[모닝 리포트] \"실리콘투, 최대 매출에도 환율에 발목…목표가 45% 하향\"",
-          "is_report": true
-        },
         {
           "title": "\"실리콘투, 3분기 실적 기대치 밑돌 전망…목표가↓\"-상상인",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XakFXLUpHRkI0RkZETmJwZzZHcHVFUkFfS1dDOEw0MEd2dkRiT0N5NVBzb3A1dzBKX3FNOG1rcEhSbVJzYmw3Rlk4Wk9oLTA3M1F3cEp5bmtlZw?oc=5",
@@ -1864,27 +1856,11 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "실리콘투, 유럽·북미 쌍끌이에 2분기 최대 실적 전망…목표가는↓-NH",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15YktOMjM4emlfZ0dUcDdHcVlmZXRxZzRzQ3BpdUtBZTBTcGhnVkdzdEpOQ3JEMHBnQktwMEh3VWFndVpucFI0em1obkotTnEwWXNLaFk0dlhKVzdmcEZmRUFKWmNma1VlT3RlVHJReFpyejg?oc=5",
-          "publisher": "마켓인",
-          "date": "Wed, 01 Jul 2026",
-          "summary": "실리콘투, 유럽·북미 쌍끌이에 2분기 최대 실적 전망…목표가는↓-NH",
-          "is_report": true
-        },
-        {
-          "title": "호실적에도 현금흐름 묶인 실리콘투, 3000억 투자 유치 숨통 트이나",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVWFU3NlItU25aYmY1VndyaGpLbFZ2RlVSbjQyRG80c2dEdFVLaENscjF5V1hVT1cxbXdLZTZuTEhVWThpS0phSEtZdWRyaG03?oc=5",
-          "publisher": "톱데일리",
-          "date": "Fri, 21 Aug 2026",
-          "summary": "호실적에도 현금흐름 묶인 실리콘투, 3000억 투자 유치 숨통 트이나",
-          "is_report": true
-        },
-        {
-          "title": "실리콘투, 고객사 확대에 하반기 실적 기대... 목표가↑-한투",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85NWpvMm8yWm4yNTVTSE45aFFudUFlWVJlS0J0SDRHTWFseFVocEQ0UlBjcmljZ25Gb1pmcmJlazM0Zy1nTlkwaTVjam81N18zcWhTM3A2SlBzZFVZanBQeTNROFV6bVNLMlhsTFlnMWFEd1F4UHc?oc=5",
-          "publisher": "인포스탁데일리",
-          "date": "Fri, 04 Sep 2026",
-          "summary": "실리콘투, 고객사 확대에 하반기 실적 기대... 목표가↑-한투",
+          "title": "[모닝 리포트] \"실리콘투, 최대 매출에도 환율에 발목…목표가 45% 하향\"",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NRHAyNFpYMU84a1NGQWZFQWQ2R2JuUDREYzdIUE9YeUNoVEFRUlBzS09JblJIZ1RCbTdUS2tUTGpXcW80WHJzMHFCYks5TzdMRzhfamRQaWxQOW5x?oc=5",
+          "publisher": "뉴스핌",
+          "date": "Mon, 16 Nov 2026",
+          "summary": "[모닝 리포트] \"실리콘투, 최대 매출에도 환율에 발목…목표가 45% 하향\"",
           "is_report": true
         },
         {
@@ -1896,12 +1872,36 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "실리콘투, 3분기 K뷰티 매출 호조에도 원화 강세 부담",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBidjliS3hfVWdXZWxjZF9veHRNM0RaRE5DMTdZS2hValRJWmdjTjhoVG1zMXhvRG5EdHlEQzJGNFU1cnZrNEtndGpuZHpJNkcxV0F4TjVWSElSYll4YnBVUF8tSEZQNWpHSkNmSlZ6UWhwUQ?oc=5",
-          "publisher": "KB Think",
-          "date": "Thu, 22 Oct 2026",
-          "summary": "실리콘투, 3분기 K뷰티 매출 호조에도 원화 강세 부담",
-          "is_report": false
+          "title": "[특징주] 실리콘투, 증권가 목표가 줄상향 속 5% 상승 마감(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsaGJOSTFoRTN0Uldyc1c1SnlaRzZiWlFxZ1FpcHV0UF9PZUZzMW9lSDZ5amdXNlBfM29ISkFWLVdjTkJkQkg5TGxVX2xJaUk5b3hvTy10WEkyNVXSAWBBVV95cUxORXIxYWkyWVc2OFpwTl96LWtiVnZxRGlXN2o0TGVBS1NMWTRwRk53RmJMdGZOSG9HR0IybDNzOFJJdXQzVmpFMnR5R1RTMTVoSkp6dDVRXy1lR2FHWFY4TGE?oc=5",
+          "publisher": "연합뉴스",
+          "date": "Fri, 14 Aug 2026",
+          "summary": "[특징주] 실리콘투, 증권가 목표가 줄상향 속 5% 상승 마감(종합)",
+          "is_report": true
+        },
+        {
+          "title": "실리콘투, 유럽·북미 쌍끌이에 2분기 최대 실적 전망…목표가는↓-NH",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15YktOMjM4emlfZ0dUcDdHcVlmZXRxZzRzQ3BpdUtBZTBTcGhnVkdzdEpOQ3JEMHBnQktwMEh3VWFndVpucFI0em1obkotTnEwWXNLaFk0dlhKVzdmcEZmRUFKWmNma1VlT3RlVHJReFpyejg?oc=5",
+          "publisher": "마켓인",
+          "date": "Wed, 01 Jul 2026",
+          "summary": "실리콘투, 유럽·북미 쌍끌이에 2분기 최대 실적 전망…목표가는↓-NH",
+          "is_report": true
+        },
+        {
+          "title": "실리콘투, 고객사 확대에 하반기 실적 기대... 목표가↑-한투",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85NWpvMm8yWm4yNTVTSE45aFFudUFlWVJlS0J0SDRHTWFseFVocEQ0UlBjcmljZ25Gb1pmcmJlazM0Zy1nTlkwaTVjam81N18zcWhTM3A2SlBzZFVZanBQeTNROFV6bVNLMlhsTFlnMWFEd1F4UHc?oc=5",
+          "publisher": "인포스탁데일리",
+          "date": "Fri, 04 Sep 2026",
+          "summary": "실리콘투, 고객사 확대에 하반기 실적 기대... 목표가↑-한투",
+          "is_report": true
+        },
+        {
+          "title": "호실적에도 현금흐름 묶인 실리콘투, 3000억 투자 유치 숨통 트이나",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVWFU3NlItU25aYmY1VndyaGpLbFZ2RlVSbjQyRG80c2dEdFVLaENscjF5V1hVT1cxbXdLZTZuTEhVWThpS0phSEtZdWRyaG03?oc=5",
+          "publisher": "톱데일리",
+          "date": "Fri, 21 Aug 2026",
+          "summary": "호실적에도 현금흐름 묶인 실리콘투, 3000억 투자 유치 숨통 트이나",
+          "is_report": true
         }
       ]
     },
@@ -1918,27 +1918,27 @@ window.BRIEFING_DATA = {
         "name": "디앤씨미디어",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 6350,
-        "change_val": 200,
-        "change_rate": 3.25,
-        "display_price": "6,350원",
-        "display_change": "▲ 200 (+3.25%)",
-        "status": "up",
+        "current_price": 6230,
+        "change_val": -70,
+        "change_rate": -1.11,
+        "display_price": "6,230원",
+        "display_change": "▼ 70 (-1.11%)",
+        "status": "down",
         "high_52w": 13240,
-        "low_52w": 0,
-        "volume": 13082,
-        "display_volume": "13,082주",
-        "avg_volume_20d": 13696,
+        "low_52w": 5320,
+        "volume": 7604,
+        "display_volume": "7,604주",
+        "avg_volume_20d": 12778,
         "volume_surge": {
-          "ratio": 95.5,
+          "ratio": 59.5,
           "status": "normal",
-          "badge": "거래량 평이 (95.5%)",
+          "badge": "거래량 평이 (59.5%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-556만",
-          "institutional": "+6,350원",
-          "retail": "+556만",
+          "foreign": "-616만",
+          "institutional": "+6,230원",
+          "retail": "+615만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -1982,13 +1982,13 @@ window.BRIEFING_DATA = {
         "sector": "웹툰·콘텐츠"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '씽크풀 : [실적속보]디앤씨미디어, 올해 1Q 매출액 174억(-2.8%) 영업이익 34.9억(+54%) (연결)' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '씽크풀 : [실적속보]디앤씨미디어, 올해 2Q 매출액 159억(-35%) 영업이익 22.5억(-50%) (연결)' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 200 (+3.25%) 흐름을 기록했습니다. 수급은 외국인(-556만), 기관(+6,350원, 연기금(장기 스마트머니)), 개인(+556만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "fact": "최근 주요 소식으로 '씽크풀 : [실적속보]디앤씨미디어, 올해 1Q 매출액 174억(-2.8%) 영업이익 34.9억(+54%) (연결)' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '디앤씨미디어 영업익 '반토막'..\"내년 역성장 전망·목표가 29%↓\"' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 70 (-1.11%) 흐름을 기록했습니다. 수급은 외국인(-616만), 기관(+6,230원, 연기금(장기 스마트머니)), 개인(+615만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
         "sentiment_label": "중립·관망",
-        "sentiment_score": 15,
+        "sentiment_score": 0,
         "one_line_summary": "씽크풀 : [실적속보]디앤씨미디어, 올해 1Q 매출액 174억(-2.8%) 영업이...",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -1999,6 +1999,14 @@ window.BRIEFING_DATA = {
           "publisher": "ThinkPool",
           "date": "Sat, 16 May 2026",
           "summary": "씽크풀 : [실적속보]디앤씨미디어, 올해 1Q 매출액 174억(-2.8%) 영업이익 34.9억(+54%) (연결)",
+          "is_report": true
+        },
+        {
+          "title": "디앤씨미디어 영업익 '반토막'..\"내년 역성장 전망·목표가 29%↓\"",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1POTFoN2tzQVpwWWhwQ3RNT3lIQWtnblFXRUlELUNGU0xHLS1WcTFIYllXMy1vRW1mNGdobWFzRTZNMjJnWnY1VjgxZEFENHFneGxQQlVZMmp5d3VyMUc0S1lHNzQ?oc=5",
+          "publisher": "포쓰저널",
+          "date": "Mon, 24 Aug 2026",
+          "summary": "디앤씨미디어 영업익 '반토막'..\"내년 역성장 전망·목표가 29%↓\"",
           "is_report": true
         },
         {
@@ -2034,14 +2042,6 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "디앤씨미디어, ‘나혼렙 그 이후’가 시작됐다… 다중 IP 수익 사이클 개막",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94R1VyaDhxM2ljY3Y3a2N1MDdQc3owdGc2Vk12bzBzZUxHemtBT0E5c25IaVV0MXE0M1FnY0JkWFQ0SnNGcExBNmVsNjVPWGpqWm5MOC1HTmEtWFNBUXc1a2EtcjFVQTFmYUlhbDh3RTZaTHPSAXdBVV95cUxOYVc5d2hWNTNWRzBsbFE5amVzdTlBUld2U2MtOUlsUWVaSVc1Vkx5di1JbmdKMkhHOFZySnY3NjZQcVBIQjhKWjUwRVFuYnRMUGhPRGItRl90M3lJR0ZEN2ZCQnJyeWlyYlVXM0pqU2lveWVIWEFDQQ?oc=5",
-          "publisher": "핀포인트뉴스",
-          "date": "Sat, 20 Dec 2025",
-          "summary": "디앤씨미디어, ‘나혼렙 그 이후’가 시작됐다… 다중 IP 수익 사이클 개막",
-          "is_report": false
-        },
-        {
           "title": "디앤씨미디어, 최근 5거래일 거래량 최고치 돌파... 주가 +5.75% ↑",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tSmV3azZTX3dKOHRvWjdremlxSF9sM29kVC11NUF3aGZYUmJYN1JRemROdUpUZ0tBeEtZanhQS0F2b3NDQ013LUJCNk15cWdrVXBtZnA4aTFYMFdNUlFUZnhQVQ?oc=5",
           "publisher": "조세금융신문",
@@ -2064,27 +2064,27 @@ window.BRIEFING_DATA = {
         "name": "천보",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 28800,
-        "change_val": 650,
-        "change_rate": 2.31,
-        "display_price": "28,800원",
-        "display_change": "▲ 650 (+2.31%)",
-        "status": "up",
+        "current_price": 27500,
+        "change_val": -1300,
+        "change_rate": -4.51,
+        "display_price": "27,500원",
+        "display_change": "▼ 1,300 (-4.51%)",
+        "status": "down",
         "high_52w": 70700,
         "low_52w": 25900,
-        "volume": 24575,
-        "display_volume": "24,575주",
-        "avg_volume_20d": 23346,
+        "volume": 34452,
+        "display_volume": "34,452주",
+        "avg_volume_20d": 23138,
         "volume_surge": {
-          "ratio": 105.3,
+          "ratio": 148.9,
           "status": "normal",
-          "badge": "거래량 평이 (105.3%)",
+          "badge": "거래량 평이 (148.9%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+501만",
-          "institutional": "-1,754만",
-          "retail": "+1,253만",
+          "foreign": "-2.2억",
+          "institutional": "-2.4억",
+          "retail": "+4.0억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -2098,7 +2098,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 중립 (3.00)",
           "target_price": 33000,
           "display_target_price": "33,000원",
-          "upside_potential": 14.6,
+          "upside_potential": 20.0,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -2129,12 +2129,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '[리포트 브리핑]천보, '수익성 회복까지는 시간이 필요' 목표가 33,000원 - 삼성증권' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '천보, 새만금 공장 가동이 오히려 '독'…LiPF6 반등에도 실적 기대 난망' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 650 (+2.31%) 흐름을 기록했습니다. 수급은 외국인(+501만), 기관(-1,754만, 연기금(장기 스마트머니)), 개인(+1,253만), 프로그램(0) 동향을 보였으며, 투자의견 중립 (3.00) (목표주가: 33,000원) 흐름입니다.",
-        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
-        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
-        "sentiment": "neutral",
-        "sentiment_label": "중립·관망",
-        "sentiment_score": 5,
+        "reaction": "금일 주가는 ▼ 1,300 (-4.51%) 흐름을 기록했습니다. 수급은 외국인(-2.2억), 기관(-2.4억, 연기금(장기 스마트머니)), 개인(+4.0억), 프로그램(0) 동향을 보였으며, 투자의견 중립 (3.00) (목표주가: 33,000원) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -75,
         "one_line_summary": "[리포트 브리핑]천보, '수익성 회복까지는 시간이 필요' 목표가 33,000원 -...",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -2164,6 +2164,14 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
+          "title": "천보, 중국 전해질 수요 회복에 북미 OEM까지…턴어라운드 시동",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mUXZka1NhbkllSWF6YnhRYVJSWGppZHlobi03VWRTMzduOVB1T0EwWUQ1eHU3M0xUZ0hKU2IwejFvZTJnU1QtQTlrdU55bWV0NE5XeEJITEpCWVRjbGtjY3NONjUyM2N1czgxZ0dLMjhwRnPSAXdBVV95cUxPWHFkaTFIcWE0cURIaXBCNFI5Wi1TdUhOY3Q0RXdKd19FdzVFMmtmT1NZYnRETExSNmdfTzZRUU1Pc0RlQzRhWktEYkZXSGEtNHVuT2szNTFGVWVwVGFkSnltblNTU21tYXNfRkxaejRWQkllNjAyZw?oc=5",
+          "publisher": "핀포인트뉴스",
+          "date": "Sat, 29 Aug 2026",
+          "summary": "천보, 중국 전해질 수요 회복에 북미 OEM까지…턴어라운드 시동",
+          "is_report": false
+        },
+        {
           "title": "[서치 e종목] 천보, 새만금 공장 가동 시점 지연 등으로 턴어라운드 늦춰질까",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HV1hEVTlBblBVTjJBWDVLVnVZYjJWVDAxVVlFTkNoc3hQUGVVMzk5Zk9YcjFNdEJrWUpLNG0zM1dYRE9WcldhellJa3JxWHVVRlp4b0htakYtVGg2cnNjalN6anI5M2U0Rld30gFvQVVfeXFMUHVBc3FsUDg4cG1ybDgyYXp0SERGdDdGeGctSUdnOGdqNnFTbGNEUHh5Z3RpYk1KNEN5d3g5YTNhcHlwSGtIQ1NrdFdHVVhNUGZlcFlqZGd3cVloNkdhNjZFSVBoaXpFUDM4NHpuaXY0?oc=5",
           "publisher": "데일리인베스트",
@@ -2177,14 +2185,6 @@ window.BRIEFING_DATA = {
           "publisher": "뉴스드림",
           "date": "Mon, 13 Apr 2026",
           "summary": "[특징주] 천보, 북미 '사이버 캡' 핵심 소재 공급 소식에 23%↑",
-          "is_report": false
-        },
-        {
-          "title": "천보, 중국 전해질 수요 회복에 북미 OEM까지…턴어라운드 시동",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mUXZka1NhbkllSWF6YnhRYVJSWGppZHlobi03VWRTMzduOVB1T0EwWUQ1eHU3M0xUZ0hKU2IwejFvZTJnU1QtQTlrdU55bWV0NE5XeEJITEpCWVRjbGtjY3NONjUyM2N1czgxZ0dLMjhwRnPSAXdBVV95cUxPWHFkaTFIcWE0cURIaXBCNFI5Wi1TdUhOY3Q0RXdKd19FdzVFMmtmT1NZYnRETExSNmdfTzZRUU1Pc0RlQzRhWktEYkZXSGEtNHVuT2szNTFGVWVwVGFkSnltblNTU21tYXNfRkxaejRWQkllNjAyZw?oc=5",
-          "publisher": "핀포인트뉴스",
-          "date": "Sat, 29 Aug 2026",
-          "summary": "천보, 중국 전해질 수요 회복에 북미 OEM까지…턴어라운드 시동",
           "is_report": false
         },
         {
@@ -2210,27 +2210,27 @@ window.BRIEFING_DATA = {
         "name": "케이뱅크",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 5200,
-        "change_val": 20,
-        "change_rate": 0.39,
-        "display_price": "5,200원",
-        "display_change": "▲ 20 (+0.39%)",
-        "status": "up",
+        "current_price": 5130,
+        "change_val": -60,
+        "change_rate": -1.16,
+        "display_price": "5,130원",
+        "display_change": "▼ 60 (-1.16%)",
+        "status": "down",
         "high_52w": 9880,
-        "low_52w": 0,
-        "volume": 447947,
-        "display_volume": "447,947주",
-        "avg_volume_20d": 588963,
+        "low_52w": 5010,
+        "volume": 444505,
+        "display_volume": "444,505주",
+        "avg_volume_20d": 577321,
         "volume_surge": {
-          "ratio": 76.1,
+          "ratio": 77.0,
           "status": "normal",
-          "badge": "거래량 평이 (76.1%)",
+          "badge": "거래량 평이 (77.0%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+1.3억",
-          "institutional": "-5.0억",
-          "retail": "+3.7억",
+          "foreign": "+9,888만",
+          "institutional": "-2.0억",
+          "retail": "+9,969만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -2244,7 +2244,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 6850,
           "display_target_price": "6,850원",
-          "upside_potential": 31.7,
+          "upside_potential": 33.5,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -2274,71 +2274,71 @@ window.BRIEFING_DATA = {
         "sector": "인터넷은행·금융"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '[리포트 브리핑]케이뱅크, '공수의 균형이 필요할 때' 목표가 6,500원 - 흥국증권' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '‘IPO 대어’ 케이뱅크, 상장 첫날 10%대 상승 [줍줍리포트]' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 20 (+0.39%) 흐름을 기록했습니다. 수급은 외국인(+1.3억), 기관(-5.0억, 연기금(장기 스마트머니)), 개인(+3.7억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 6,850원) 흐름입니다.",
+        "fact": "최근 주요 소식으로 '기저효과에 실적 UP…케이뱅크, 1Q 순이익 332억' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '토스뱅크, 연내 ‘1000억 클럽’ 눈앞…케이뱅크 2위 자리 ‘흔들’' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 60 (-1.16%) 흐름을 기록했습니다. 수급은 외국인(+9,888만), 기관(-2.0억, 연기금(장기 스마트머니)), 개인(+9,969만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 6,850원) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
         "sentiment_label": "중립·관망",
-        "sentiment_score": 10,
-        "one_line_summary": "[리포트 브리핑]케이뱅크, '공수의 균형이 필요할 때' 목표가 6,500원 - 흥...",
+        "sentiment_score": 0,
+        "one_line_summary": "기저효과에 실적 UP…케이뱅크, 1Q 순이익 332억",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
         {
-          "title": "[리포트 브리핑]케이뱅크, '공수의 균형이 필요할 때' 목표가 6,500원 - 흥국증권",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwdkhvMkRUWTd0eS02TUxGT3V6X0ZpaFpaYTNiUGh5ZGl4S1RwbDY2T0I1SFlDNXJCSWRkbEQ2VU1IaGdjWUIxeFphYnZlTXU4M2gxWXhEb3FxX0ZF?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Mon, 09 Nov 2026",
-          "summary": "[리포트 브리핑]케이뱅크, '공수의 균형이 필요할 때' 목표가 6,500원 - 흥국증권",
+          "title": "기저효과에 실적 UP…케이뱅크, 1Q 순이익 332억",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iSDdaSXlGQm1mdVUtMFFTWVl6M2ljYnd0RENFVXFNS1J1MTN6QmU0eVQ3WmFaWDNoU1B0S0VpRDlaRG94VzM5VlZ3Sk1UcTg?oc=5",
+          "publisher": "딜사이트",
+          "date": "Thu, 30 Apr 2026",
+          "summary": "기저효과에 실적 UP…케이뱅크, 1Q 순이익 332억",
           "is_report": true
         },
         {
-          "title": "‘IPO 대어’ 케이뱅크, 상장 첫날 10%대 상승 [줍줍리포트]",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IX2VUb1RhYU9vWUxMbGtmMzJkdVl4bkFBTUFOQWVWem1MUVZ6MXZyMk1lakFkMmZxUjZieTA5d05mODFwUDFSSFRjazhzWFpnTUHSAVNBVV95cUxQLUdCc3ZGOEZraU5GLUJQTlBhTUxHV2pqT3FsTXI2c0trdUdCbWstVE9RM2JWMHNaVk5TbzJUd0JrNUVCU2lsSE1pVm9KX0xHbFlCMA?oc=5",
-          "publisher": "서울경제",
-          "date": "Thu, 05 Mar 2026",
-          "summary": "‘IPO 대어’ 케이뱅크, 상장 첫날 10%대 상승 [줍줍리포트]",
-          "is_report": true
-        },
-        {
-          "title": "[케이뱅크 IPO] ⑨주가 폭락…FI 차액보상에 급급했던 '손실전가형 밸류에이션' 공포",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwMElyNjd3M09kMWt4dlBuekNKazNkc1RSNDktUUpVU3V1MmFGUkdOV05IUUR0ZDJhRXltZS1lTktuSkdhaFYxZ3pWRS1DbkRNMjFlWVRLTmgzRF9PRmRz?oc=5",
-          "publisher": "스마트투데이",
-          "date": "Fri, 06 Mar 2026",
-          "summary": "[케이뱅크 IPO] ⑨주가 폭락…FI 차액보상에 급급했던 '손실전가형 밸류에이션' 공포",
+          "title": "토스뱅크, 연내 ‘1000억 클럽’ 눈앞…케이뱅크 2위 자리 ‘흔들’",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mLWV0RzdRWEo0aHR5amFZdUJiVm5iTTRQOUlZUXdrUTJpWU1fVnZYMTkybTVmd3oyOTM5RnhQSUlUT3dJQnRnSXN0bWZ3UEQ3M2MyNTNiNHhsWWs?oc=5",
+          "publisher": "에너지경제신문",
+          "date": "Mon, 30 Nov 2026",
+          "summary": "토스뱅크, 연내 ‘1000억 클럽’ 눈앞…케이뱅크 2위 자리 ‘흔들’",
           "is_report": false
         },
         {
-          "title": "BNK투자증권 연구원, 케이뱅크 데뷔 성적도 맞췄다",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xVEMta2xLTFd1VFp6S0NhYUFDbjk3dzJtT3lreU5uV3lyQUNXbzlJaG9tMlk5U3kzQjl5SWNqRmtxQzVXb0hVeElSZnh6aE5D?oc=5",
-          "publisher": "톱데일리",
-          "date": "Mon, 09 Mar 2026",
-          "summary": "BNK투자증권 연구원, 케이뱅크 데뷔 성적도 맞췄다",
+          "title": "[N2 포커스] 케이뱅크·토스뱅크 순익 격차 220억→29억원…인뱅 2위 경쟁 가열",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zMjZ6dldEalFSM1ZBRldicDNSVm93b1ROMGtYcXRhWXhhd0E3RnJVS25MVDhENVhEcFlOZGFuQ1JoQkltajlwaUFaOFVtaUF5bGxfLWxBbFFCU1RDMlE?oc=5",
+          "publisher": "뉴스투데이",
+          "date": "Mon, 30 Nov 2026",
+          "summary": "[N2 포커스] 케이뱅크·토스뱅크 순익 격차 220억→29억원…인뱅 2위 경쟁 가열",
           "is_report": false
         },
         {
-          "title": "세 번 도전 끝 상장 케이뱅크, 주가 지지부진 속사정",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pOVB3RHRtSDBzdW5selFPZ2R0Ym1IUV9NMDBCMWtsNW5rbVEwbHR6S2pLaHoyTkU2alZ4cy1LdGdSQlY1cDRsTDI4VUs5cHltMllUdw?oc=5",
-          "publisher": "비즈한국",
-          "date": "Fri, 20 Mar 2026",
-          "summary": "세 번 도전 끝 상장 케이뱅크, 주가 지지부진 속사정",
+          "title": "케이뱅크·토스뱅크 연간 순이익 2위 놓고 29억 차 ‘초접전’",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qMjUzZUtYU01oQ01NMHR2NVFER1NfM2QxWTN5cVpXOVdNNFJqZm91eG94UWp0ODZlemNMdU95ZHpRajItNlR5eHR0SENKMk9yaVZhaGRSOFhCRjllbWxkcUlXNGpReTJGclVNbUtnbGZvZ9IBdkFVX3lxTE8xY3E2ZUp1Rm0xZFRUNno0b2hha0lzSlZ4cnFJNUw4Z0d2TGJkZUV1cm9XZHFPNWJOS3FSX25Bemg3X0FOdy1hZjVGRWEwZzlyNWNhR1lpdWR2WjBvYUMwbTQtMlVyVzE5T3FGVWZHR3g3a2xGTWc?oc=5",
+          "publisher": "시사저널e",
+          "date": "Tue, 01 Dec 2026",
+          "summary": "케이뱅크·토스뱅크 연간 순이익 2위 놓고 29억 차 ‘초접전’",
           "is_report": false
         },
         {
-          "title": "[취재후일담] 케이뱅크, 삼수 도전 성공에도 증권가 관심은 싸늘",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JYVJlOUhDaHhhUG1xRjFoNXp3ODI1LS05NUdHbHpsaUNJcHpqWkxfUUJ5Y2FpQjdoY21oX205UXVXdGpEQ2JyYTlyZ09BS1hRZDNOOWg4SlRXQWhacm9xZGhjcGNkb09DU2dpMERB?oc=5",
-          "publisher": "아시아투데이",
-          "date": "Thu, 06 Aug 2026",
-          "summary": "[취재후일담] 케이뱅크, 삼수 도전 성공에도 증권가 관심은 싸늘",
+          "title": "인뱅 3사, 3분기 누적 순익 6711억…토스·케이뱅크 격차 29억",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FdTN2b1FzU1MtbkV4UHhnX0s5ZE5Mckl6UnZDTXRCM2cyc3ZnM0xQNDk2bDBsV0RFdEwyUjZtRlhZWkd0VHpOSVRJWl9QaU9mMDFUYnQzcWpwUHBTYjZjVzZqQTFzWGw1?oc=5",
+          "publisher": "https://www.2news.co.kr/",
+          "date": "Mon, 30 Nov 2026",
+          "summary": "인뱅 3사, 3분기 누적 순익 6711억…토스·케이뱅크 격차 29억",
           "is_report": false
         },
         {
-          "title": "상장 후 32% 빠진 케이뱅크, 보호예수 1차 해제 'D-1'",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44NXRTV2FPQ1JDZkp5M2JUb1VybWk3bldoVTQ1cXBMeHpPZ0pkdEtLYW51WnUxWWNkRkRQekpSNHA1Qm1TOTZJbmN4cW5BcmJJN2lVS0lYUDBmaWh3NlZfSi1ZaEpPZFpvTnlz0gFwQVVfeXFMTmhHZUZnVWM4TzNmRXByNFVSblh6MUdwZnNnaEozbGhxNS1vV3g2QTh0ZjdSNmliSWVRcHBUTVhPbFJab0V4d3dHRTVHY3Nzd3hSWXBXNS1WY1FDbnJsME9QQUVEZ0FDVkJFOHZnOXVYdw?oc=5",
-          "publisher": "머니투데이",
-          "date": "Thu, 04 Jun 2026",
-          "summary": "상장 후 32% 빠진 케이뱅크, 보호예수 1차 해제 'D-1'",
+          "title": "인뱅 3사, 법인대출 시장 정조준…케이뱅크 독자진출 vs. 카카오·토스뱅크 '지방은행 연합'",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RLUhkLXpnbnFTZ09IVUZYbGNtR3VTMkpmcDMzMkE0NDhwdFlpREN1WG9DbWN6U256ODJxT1dpd2tmdVJhX0ROM0FMb2RMWElTVHpvNHp0ZHhJYllkME1Ld2RHVG9MSUpablRxYmxIRFdZTEk?oc=5",
+          "publisher": "소비자가 만드는 신문",
+          "date": "Thu, 03 Dec 2026",
+          "summary": "인뱅 3사, 법인대출 시장 정조준…케이뱅크 독자진출 vs. 카카오·토스뱅크 '지방은행 연합'",
+          "is_report": false
+        },
+        {
+          "title": "토스뱅크, 3분기 만에 작년 연간 순익 돌파…케이뱅크와 29억 차",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4talItclBfNzFUUTZaTUZSZE4tWlMtR2l2aDJBX1N0MXoxTEg1bHZKSlVqYjd6ZWFoaDRjYWRnTGtaODE3OTZaR1BzSHRwZ2hMdnlxSW9JdTMwQWR6NkljdmdGLXFxSmR1WGQ4Y1Jn?oc=5",
+          "publisher": "알파경제",
+          "date": "Mon, 30 Nov 2026",
+          "summary": "토스뱅크, 3분기 만에 작년 연간 순익 돌파…케이뱅크와 29억 차",
           "is_report": false
         }
       ]
@@ -2356,27 +2356,27 @@ window.BRIEFING_DATA = {
         "name": "슈어소프트테크",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 4215,
-        "change_val": 235,
-        "change_rate": 5.9,
-        "display_price": "4,215원",
-        "display_change": "▲ 235 (+5.90%)",
-        "status": "up",
+        "current_price": 4185,
+        "change_val": 0,
+        "change_rate": 0.0,
+        "display_price": "4,185원",
+        "display_change": "─ 0 (+0.00%)",
+        "status": "same",
         "high_52w": 10880,
         "low_52w": 3000,
-        "volume": 293578,
-        "display_volume": "293,578주",
-        "avg_volume_20d": 154495,
+        "volume": 365606,
+        "display_volume": "365,606주",
+        "avg_volume_20d": 158292,
         "volume_surge": {
-          "ratio": 190.0,
-          "status": "normal",
-          "badge": "거래량 평이 (190.0%)",
-          "desc": "평균 수준 유지"
+          "ratio": 231.0,
+          "status": "surge",
+          "badge": "💥 거래량 급증 (231.0%)",
+          "desc": "20일 평균 대비 2.3배 유입"
         },
         "investor_flow": {
-          "foreign": "+2.8억",
-          "institutional": "+1,446만",
-          "retail": "-2.9억",
+          "foreign": "+8,095만",
+          "institutional": "0",
+          "retail": "-8,095만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -2420,74 +2420,17 @@ window.BRIEFING_DATA = {
         "sector": "SW·검증솔루션"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '[실적속보]슈어소프트테크, 올해 1Q 매출액 202억(+20%) 영업이익 -4.2억(적자지속) (연결)' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '슈어소프트테크, 3분기 누적 영업익 70억원…전년比 4.1배 증가' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 235 (+5.90%) 흐름을 기록했습니다. 수급은 외국인(+2.8억), 기관(+1,446만, 연기금(장기 스마트머니)), 개인(-2.9억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "슈어소프트테크의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 65,
-        "one_line_summary": "[실적속보]슈어소프트테크, 올해 1Q 매출액 202억(+20%) 영업이익 -4.2...",
+        "fact": "최근 주요 소식으로 '슈어소프트테크 주가 및 시장 동향 점검' 등이 보도되며 시장의 이목이 집중되었습니다.",
+        "reaction": "금일 주가는 ─ 0 (+0.00%) [💥 거래량 급증 (231.0%)] 흐름을 기록했습니다. 수급은 외국인(+8,095만), 기관(0, 연기금(장기 스마트머니)), 개인(-8,095만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
+        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
+        "sentiment": "neutral",
+        "sentiment_label": "중립·관망",
+        "sentiment_score": 15,
+        "one_line_summary": "슈어소프트테크 주가 및 시장 동향 점검",
         "ai_engine": "Quantitative NLP Fallback"
       },
-      "news": [
-        {
-          "title": "[실적속보]슈어소프트테크, 올해 1Q 매출액 202억(+20%) 영업이익 -4.2억(적자지속) (연결)",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOWW44eHNfWGJFQlIzaFN6Unp0RWhMM1hqenB1cW1kT3J1ckh2dXFweDBDWHQ5R2xDZWd0NHNRNzZ4MnBvdVFReEt3RW1oUlBVV0xvTVUyRWxybjlLVWhGWGVQVlBMNzN0?oc=5",
-          "publisher": "ThinkPool",
-          "date": "Fri, 15 May 2026",
-          "summary": "[실적속보]슈어소프트테크, 올해 1Q 매출액 202억(+20%) 영업이익 -4.2억(적자지속) (연결)",
-          "is_report": true
-        },
-        {
-          "title": "슈어소프트테크, 3분기 누적 영업익 70억원…전년比 4.1배 증가",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMbDNseVdJc2x1dlJJVTRHdzdkXzBFVGZhcG53VHp1ZVMwRmU3N1p1VDFPQnNMMDhQR1g0RzJKa2l3eE5NMGJmNHlJLVNObjJmQlZBeGtHZDZPZw?oc=5",
-          "publisher": "한국경제",
-          "date": "Fri, 13 Nov 2026",
-          "summary": "슈어소프트테크, 3분기 누적 영업익 70억원…전년比 4.1배 증가",
-          "is_report": false
-        },
-        {
-          "title": "슈어소프트테크, 데이터 품질 분야로 KOLAS 인정 범위 확대…'AI 시스템 전주기' 검증 체계 완성",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QV1pPZkdjbUVmdVlGNFNVbkJiR0ZYSFpYTGZzZlFsLW9NYXJ6bmdpeFJyQ0FKZUtUUU1VMWVTMGo1ZXRQLTQ5Rm9UcHVTZw?oc=5",
-          "publisher": "전자신문",
-          "date": "Mon, 14 Sep 2026",
-          "summary": "슈어소프트테크, 데이터 품질 분야로 KOLAS 인정 범위 확대…'AI 시스템 전주기' 검증 체계 완성",
-          "is_report": false
-        },
-        {
-          "title": "AI 검증 매출 176% 뛰었다…슈어소프트테크, 재평가 받을까",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50TWQ1OXNucldNUFRJemVjRFl0Y25Uck1pelI2MnFFaDhkeXlaN0FUYTJKdkszVXl2WXRKRkJ6UFlvNUdkbFpTY0FpcE16NG1fMVpNQ3NWZHYtc2NXazF2TXFB?oc=5",
-          "publisher": "이코노미스트",
-          "date": "Sun, 18 Oct 2026",
-          "summary": "AI 검증 매출 176% 뛰었다…슈어소프트테크, 재평가 받을까",
-          "is_report": false
-        },
-        {
-          "title": "[TECH한주] 자율주행 코드로 SDV 시대의 최후 안전망을 구축하는 ‘슈어소프트테크’",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYVWNJLVRRY0pvLTVLT01zVUFEcXloWEVEcGNwVVhVSEpRX3BlN0dlTE5NRzlJZHBGLXRpTHZfSklyb2p6RXZpaWNFSmRxXzgtOE04NVFyQVBnYUVDTE5HQlVYcm90SFFh?oc=5",
-          "publisher": "테크월드",
-          "date": "Tue, 07 Jul 2026",
-          "summary": "[TECH한주] 자율주행 코드로 SDV 시대의 최후 안전망을 구축하는 ‘슈어소프트테크’",
-          "is_report": false
-        },
-        {
-          "title": "네이블, 슈어소프트테크와 전략적 제휴 체결… 이음5G 기반 Physical AI 사업 확대",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtT2ExbnVZVTRtODF6alhNaXlteWFpNnB6NmliRmE0dUs5Z3VhTjlacUFSSC1HYV9FZ2x0Tm5DLV8xWTU0OFNzbHZoVmNldUlSYTBrdWdaaEhZZGtLU2Q0dVVTUFBmLUdJTEtJVVMtZw?oc=5",
-          "publisher": "서울신문",
-          "date": "Tue, 10 Nov 2026",
-          "summary": "네이블, 슈어소프트테크와 전략적 제휴 체결… 이음5G 기반 Physical AI 사업 확대",
-          "is_report": false
-        },
-        {
-          "title": "[에이전틱 AI 맵 2026] 슈어소프트테크, AI 에이전트의 응답·도구 호출·행동까지 검증",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4weFZiUGh6ZTd6RHBCMWVMV2EtbjJhUlplT0daaHVMcFAwNkZTSjZueXloWVBIZENtMGVNU24yMDVZUzVyaDhnWUludzJqdVZNQW80cEFPSnQ0djVRNFhQN2ZsMVpCaWZWRU44Z3V2NULSAXRBVV95cUxPMTFQc0NUQkw1ZXF6bzlVano4ZmVFNFhXOGxGNnAyc21jX0g4NmlRd25CYTYxUDdLYVpibGtzei1LNkJNSnAybUVtZ2hiZFBxZTIyT2tjblp0VEVENWtkVU1OMjM2WjdtMlpYRUg4TzlXVEhuMQ?oc=5",
-          "publisher": "IT조선",
-          "date": "Tue, 22 Sep 2026",
-          "summary": "[에이전틱 AI 맵 2026] 슈어소프트테크, AI 에이전트의 응답·도구 호출·행동까지 검증",
-          "is_report": false
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "317690",
@@ -2502,27 +2445,27 @@ window.BRIEFING_DATA = {
         "name": "포인트모바일",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 1779,
-        "change_val": 124,
-        "change_rate": 7.49,
-        "display_price": "1,779원",
-        "display_change": "▲ 124 (+7.49%)",
-        "status": "up",
+        "current_price": 1711,
+        "change_val": -26,
+        "change_rate": -1.5,
+        "display_price": "1,711원",
+        "display_change": "▼ 26 (-1.50%)",
+        "status": "down",
         "high_52w": 5660,
         "low_52w": 1450,
-        "volume": 31665,
-        "display_volume": "31,665주",
-        "avg_volume_20d": 45292,
+        "volume": 17297,
+        "display_volume": "17,297주",
+        "avg_volume_20d": 45464,
         "volume_surge": {
-          "ratio": 69.9,
-          "status": "normal",
-          "badge": "거래량 평이 (69.9%)",
-          "desc": "평균 수준 유지"
+          "ratio": 38.0,
+          "status": "low",
+          "badge": "거래량 한산 (38.0%)",
+          "desc": "평균 대비 거래량 감소"
         },
         "investor_flow": {
-          "foreign": "+729만",
+          "foreign": "-627만",
           "institutional": "0",
-          "retail": "-729만",
+          "retail": "+627만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -2566,74 +2509,17 @@ window.BRIEFING_DATA = {
         "sector": "산업용PDA·IT기기"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '포인트모바일, 10억원 규모 자사주 취득 신탁계약' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '포인트모바일, 10억원 규모 자사주 취득 신탁계약' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 124 (+7.49%) 흐름을 기록했습니다. 수급은 외국인(+729만), 기관(0, 연기금(장기 스마트머니)), 개인(-729만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "포인트모바일의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 60,
-        "one_line_summary": "포인트모바일, 10억원 규모 자사주 취득 신탁계약",
+        "fact": "최근 주요 소식으로 '포인트모바일 주가 및 시장 동향 점검' 등이 보도되며 시장의 이목이 집중되었습니다.",
+        "reaction": "금일 주가는 ▼ 26 (-1.50%) 흐름을 기록했습니다. 수급은 외국인(-627만), 기관(0, 연기금(장기 스마트머니)), 개인(+627만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
+        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
+        "sentiment": "neutral",
+        "sentiment_label": "중립·관망",
+        "sentiment_score": -15,
+        "one_line_summary": "포인트모바일 주가 및 시장 동향 점검",
         "ai_engine": "Quantitative NLP Fallback"
       },
-      "news": [
-        {
-          "title": "포인트모바일, 10억원 규모 자사주 취득 신탁계약",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTbnlQdkxwcDIzVUZOY0cwQ2tzb01kWWppTGpURWt4ZWw3Uzlrckw2WEZTaGx3SW1rOVFhbWRfYlB4c0l1WXVTZFptSFF4YVN6N0pHU1lB?oc=5",
-          "publisher": "매일경제",
-          "date": "Wed, 02 Dec 2026",
-          "summary": "포인트모바일, 10억원 규모 자사주 취득 신탁계약",
-          "is_report": true
-        },
-        {
-          "title": "포인트모바일, 10억원 규모 자사주 취득 신탁계약",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rWTMyLVU5U1VhVDlDQ2NnS1ZiN0dfZFF0STVxTnBZM2xQcmpfc05SZGx6LXQ4YXg2M19XZDhlQ2FyLTZTQklsQ19relpWdlZKUzNwQQ?oc=5",
-          "publisher": "이투데이",
-          "date": "Wed, 02 Dec 2026",
-          "summary": "포인트모바일, 10억원 규모 자사주 취득 신탁계약",
-          "is_report": true
-        },
-        {
-          "title": "포인트모바일, 10억 원 규모 자사주 취득 신탁계약 체결…주주가치 제고 행보 지속",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NRE1rVTN5dlNKZTh4OC1jeHlIcjB4aE1Wa1lmSEhHc1hIbm14WUdKZE12elVQa19oYVpPTlNWN3N2NWp4NUNycXQ5QW8tZHBXSlhjS1ZOOW1lQlVCd0xHeV9Ia01GNWEtdmF0RQ?oc=5",
-          "publisher": "와이드경제",
-          "date": "Wed, 02 Dec 2026",
-          "summary": "포인트모바일, 10억 원 규모 자사주 취득 신탁계약 체결…주주가치 제고 행보 지속",
-          "is_report": true
-        },
-        {
-          "title": "\"포인트모바일, IT기기에서 K-방산으로 실적 기대감↑\"- 독립리서치 아리스",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhY290ckxscDRXR2FrS191bjJEdlk0ZXI3akp3YVNHM0RLWVI3SDZaUVc1T1E3dDg1ZURieFZyWEdNS3JLVlBwTUJFUzhhaHp6dkdtakZIbWtfN1BR?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Fri, 18 Jul 2025",
-          "summary": "\"포인트모바일, IT기기에서 K-방산으로 실적 기대감↑\"- 독립리서치 아리스",
-          "is_report": true
-        },
-        {
-          "title": "포인트모바일, 10억원 규모 자사주 매입 결정...\"주주환원 정책 강화\"",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vMmcyMEpab3dVX0t4U0Y0QnpYaXJqeTZkSUpkcElGSmRzdXktOFFOMElUX2EwVkxnU2JSWkk5Y2FsY290LVpUNHU0WVlIUDViZ3NnVndZNmozd2FIYktMdWpIN1lPQVE?oc=5",
-          "publisher": "팍스경제TV",
-          "date": "Wed, 02 Dec 2026",
-          "summary": "포인트모바일, 10억원 규모 자사주 매입 결정...\"주주환원 정책 강화\"",
-          "is_report": false
-        },
-        {
-          "title": "포인트모바일, 상반기 매출 466억·영업이익 46억…아마존 공급 급증에 ‘어닝 서프라이즈’",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xQXhOZDQ0RHE2NUlFUm15dURSZWhNbWgzZXlPSjBGN2U3bERMSzkzMU43Y0Z3OHZHdGtSVjF1Vmd1RHdhNC13NU8wd0lJUzM3UUE?oc=5",
-          "publisher": "매일경제 마켓",
-          "date": "Fri, 14 Aug 2026",
-          "summary": "포인트모바일, 상반기 매출 466억·영업이익 46억…아마존 공급 급증에 ‘어닝 서프라이즈’",
-          "is_report": false
-        },
-        {
-          "title": "포인트모바일, 3분기 누적 영업익 81억원 '1130.7%↑'...\"아마존향 납품 증가 영향\"",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ma2NJdlFXUnd3MTNsM1NjZ2pkUU5wOHlacnktaWgzVHpWSWc4RTB4N0hhUk5sNTlvZmRta1FVS0c2d0hHRzE0WkZOZXBfN3oyUUlZdQ?oc=5",
-          "publisher": "이투데이",
-          "date": "Tue, 10 Nov 2026",
-          "summary": "포인트모바일, 3분기 누적 영업익 81억원 '1130.7%↑'...\"아마존향 납품 증가 영향\"",
-          "is_report": false
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "323410",
@@ -2648,27 +2534,27 @@ window.BRIEFING_DATA = {
         "name": "카카오뱅크",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 22850,
-        "change_val": -300,
-        "change_rate": -1.3,
-        "display_price": "22,850원",
-        "display_change": "▼ 300 (-1.30%)",
+        "current_price": 22700,
+        "change_val": -200,
+        "change_rate": -0.87,
+        "display_price": "22,700원",
+        "display_change": "▼ 200 (-0.87%)",
         "status": "down",
         "high_52w": 29500,
-        "low_52w": 0,
-        "volume": 470103,
-        "display_volume": "470,103주",
-        "avg_volume_20d": 707090,
+        "low_52w": 19020,
+        "volume": 480135,
+        "display_volume": "480,135주",
+        "avg_volume_20d": 668027,
         "volume_surge": {
-          "ratio": 66.5,
+          "ratio": 71.9,
           "status": "normal",
-          "badge": "거래량 평이 (66.5%)",
+          "badge": "거래량 평이 (71.9%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-4.8억",
-          "institutional": "+8.3억",
-          "retail": "-3.6억",
+          "foreign": "-15.3억",
+          "institutional": "+43.3억",
+          "retail": "-28.0억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -2682,7 +2568,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (3.73)",
           "target_price": 27636,
           "display_target_price": "27,636원",
-          "upside_potential": 20.9,
+          "upside_potential": 21.7,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -2690,7 +2576,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "460원 / 1주당",
-          "yield_rate": "1.99%",
+          "yield_rate": "2.01%",
           "desc": "2026.02. 결산 배당"
         },
         "upcoming_events": [
@@ -2712,71 +2598,71 @@ window.BRIEFING_DATA = {
         "sector": "인터넷은행·금융"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '[모닝 리포트] \"카카오뱅크 3분기 실적 기대치 하회…4분기 성장 회복 전망\"' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[리포트] 카카오뱅크, 외국인 금융 진출…'3000만 고객' 향해 영토 확장' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 300 (-1.30%) 흐름을 기록했습니다. 수급은 외국인(-4.8억), 기관(+8.3억, 연기금(장기 스마트머니)), 개인(-3.6억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (3.73) (목표주가: 27,636원) 흐름입니다.",
+        "fact": "최근 주요 소식으로 '“아이폰에 무슨 카드 넣지?”…현카·카뱅·토뱅 애플페이 혜택 따져보니' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '카카오뱅크, ATM 수수료 면제 1년 연장' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 200 (-0.87%) 흐름을 기록했습니다. 수급은 외국인(-15.3억), 기관(+43.3억, 연기금(장기 스마트머니)), 개인(-28.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (3.73) (목표주가: 27,636원) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
         "sentiment_label": "중립·관망",
         "sentiment_score": 10,
-        "one_line_summary": "[모닝 리포트] \"카카오뱅크 3분기 실적 기대치 하회…4분기 성장 회복 전망\"",
+        "one_line_summary": "“아이폰에 무슨 카드 넣지?”…현카·카뱅·토뱅 애플페이 혜택 따져보니",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
         {
-          "title": "[모닝 리포트] \"카카오뱅크 3분기 실적 기대치 하회…4분기 성장 회복 전망\"",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CQlVHS2lWbG5kYnl5d1cxa284d3NSblM3aEdndUduRmpBRFdGSUMyYjlsLWRueUdLMWhmNS1NS2lpTlJNeDN2aXVsYVlzZTdmYXJJWllSRTlBUmZi?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Wed, 07 Oct 2026",
-          "summary": "[모닝 리포트] \"카카오뱅크 3분기 실적 기대치 하회…4분기 성장 회복 전망\"",
-          "is_report": true
-        },
-        {
-          "title": "[리포트] 카카오뱅크, 외국인 금융 진출…'3000만 고객' 향해 영토 확장",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WU0pfcmt3bmhJVFF4YnVsd3FjR0piZHFCTlRkbTRnRElnWWNwU3JhcG5Td0k4NjdrM01YelZXTUt3NFNYeWZYTTM4cUttd1ZpQlcwYVBYNjcwdkZRWkVCeGlNeGtzNUZU?oc=5",
-          "publisher": "팍스경제TV",
-          "date": "Mon, 12 Oct 2026",
-          "summary": "[리포트] 카카오뱅크, 외국인 금융 진출…'3000만 고객' 향해 영토 확장",
-          "is_report": true
-        },
-        {
-          "title": "[리포트 브리핑]카카오뱅크, '성장 2막을 준비하는 시간 ' 목표가 26,000원 - 흥국증권",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aejlZeFIxaXNFMzRQRTBDQS1uNDh3cG5aanZyZTdPbXdKUkthQzNuRFlIZ1l4RFRYMXNYMTlxY2dtMlZkZldfeFhwSkNhTlZwUWhUa2ZQZ0lOT1hl?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Mon, 09 Nov 2026",
-          "summary": "[리포트 브리핑]카카오뱅크, '성장 2막을 준비하는 시간 ' 목표가 26,000원 - 흥국증권",
-          "is_report": true
-        },
-        {
-          "title": "상장 후 25% 하락한 케뱅, 첫 매수 리포트 나왔다",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zT3BQNzdtSXpGTVR3cW93SlkyTTN2SmE4VVh0eURYYzBiekpCbzd0bFVfLXBvZ3lybDViZTJJQXRvaGMxaDY1eUVtcDJfMDFEa0HSAVNBVV95cUxQdGgyaWxNNHp4SXMxM2xFam9ERTR0QkpXcy01WnRRVnNBTElCdF9PcDlMdVpCMnhUVEdudkxPNHZoT19LQTA3Tl93cm1lSlpvWE5hQQ?oc=5",
-          "publisher": "서울경제",
-          "date": "Sun, 19 Apr 2026",
-          "summary": "상장 후 25% 하락한 케뱅, 첫 매수 리포트 나왔다",
-          "is_report": true
-        },
-        {
-          "title": "[리포트] 카카오뱅크, 2026년 '투자플랫폼 진화' 본궤도···\"새 성장축으로 이익 개선\"",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2Tkg5ZUota0dnUlFST3R5T0UyLVlxbjl6ZmNheFl6M25CejdBRmE4TWtGdXBXTmlHcEd2X1VRRERXSElqSXM0YVBiMVFDUkFRRVNkMVBGdHZxZE1PRDdJVVR4UThjZXp6?oc=5",
-          "publisher": "팍스경제TV",
-          "date": "Wed, 21 Jan 2026",
-          "summary": "[리포트] 카카오뱅크, 2026년 '투자플랫폼 진화' 본궤도···\"새 성장축으로 이익 개선\"",
-          "is_report": true
-        },
-        {
-          "title": "카카오뱅크, 상반기 이자·플랫폼 동반 성장…순익 24%↑",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QNkVEUjVGUGh6VGpzZXBPaFp4SHRzRFNPd1pkNkZoTjI0SENEMW9wQ0ppcDgtb01PRFBSQ0F0VzlTdGx4V1ByclJoYTJaT1MtX1hZbjE0WFZPMFZaMGVzZnpxMmZlSFlPRGdOMXVWbl8?oc=5",
-          "publisher": "코리아리포트",
-          "date": "Thu, 06 Aug 2026",
-          "summary": "카카오뱅크, 상반기 이자·플랫폼 동반 성장…순익 24%↑",
+          "title": "“아이폰에 무슨 카드 넣지?”…현카·카뱅·토뱅 애플페이 혜택 따져보니",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BSjZKMGp0TjlxRUV0VlJtUDdCNVAzS1BoNU9xbm0xbExoR2F5RzhUVDFBSl9GT0dLRFUwTnBKMXNMSWhOQkxHbjhiNlE0YUZSMHc?oc=5",
+          "publisher": "매일경제 마켓",
+          "date": "Fri, 04 Dec 2026",
+          "summary": "“아이폰에 무슨 카드 넣지?”…현카·카뱅·토뱅 애플페이 혜택 따져보니",
           "is_report": false
         },
         {
-          "title": "카카오뱅크, 지속가능경영보고서 발간…“사회적 가치 1.4조원 창출”",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16TFhZcTl6bkRDbnhMRHpZN0hNOGplUVNpNGRXY191YTFnNUVSdWhzX2JkNmYwa202bXl3Xy14Umx0bVdHVll4LV9mT0xPSGl3TkFEMks0RVAySHhfUFF1QXVlUkI?oc=5",
-          "publisher": "디지털데일리",
-          "date": "Fri, 26 Jun 2026",
-          "summary": "카카오뱅크, 지속가능경영보고서 발간…“사회적 가치 1.4조원 창출”",
+          "title": "카카오뱅크, ATM 수수료 면제 1년 연장",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhSDFTak5vRnZYalJRcTJUN3lvSzM4eWt4WkJLQnR6TmVYSEpqbkJuSWdRZ0tjbWE5azJwV1BvSmxGVEh6ZFBHbVJKcFRIQQ?oc=5",
+          "publisher": "전자신문",
+          "date": "Thu, 03 Dec 2026",
+          "summary": "카카오뱅크, ATM 수수료 면제 1년 연장",
+          "is_report": false
+        },
+        {
+          "title": "[금융톡톡] 카카오뱅크 ATM 수수료 면제 연장·케이뱅크 외국인 고객 확대·토스뱅크 '올해의 은행' 선정",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SOUJ1OFZSY0s1LW1nelBlX2x5VkxxcnF2Sm84c203Wi1oSzdqQlVOY0J1eS1aSnZHNHJvaE1DVVFISlZuZmJYR0c1QjdPbTBmd2NXUzJoVDBKRTJZTldzRWphay1ZWGhuVVBPWjJGONIBc0FVX3lxTE55YUtSczZRb2lnQlpzaldSZVF2U0pXNkc0UExlRHFqNGxKYzYtdEtlTVctTkZ0MVpyS1BwOWc5TFlLNXJCYTV1Nm1aMlBCMV9NV0ViOHZ5c2x4Um56aUhWVDVja1NqMWtoN1JSMFREVjQ4dE0?oc=5",
+          "publisher": "뉴스웍스",
+          "date": "Thu, 03 Dec 2026",
+          "summary": "[금융톡톡] 카카오뱅크 ATM 수수료 면제 연장·케이뱅크 외국인 고객 확대·토스뱅크 '올해의 은행' 선정",
+          "is_report": false
+        },
+        {
+          "title": "토스뱅크도 애플페이…현대카드·카카오뱅크와 경합, 승부처는 주거래 계좌",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LdjNfOXp5M1FwQzE1N1dGX2YyTE1xMjFQR2hYQ1NjTl9YQkQzajJlRE9pai1pUE93ZEJaSEM3Zjg5dC1FR2ZhTF9EUF9IUUxpNEJWaXdZMEt4YV9kMHh4U3dOdWlJeTJV0gFsQVVfeXFMTmh0NnZUYUQ3MzF1dm5PLUNnXzJUWUdhZG1oWDhIZWlYb1c2SDlGMjJUelVsUHVyblNETHdUZFA1LXdsMUNJVEVOWUhHck1sT0VxblQ5MTY2c0RXdGphOHdudXZ2RDRhajlHRTd4?oc=5",
+          "publisher": "블로터",
+          "date": "Thu, 03 Dec 2026",
+          "summary": "토스뱅크도 애플페이…현대카드·카카오뱅크와 경합, 승부처는 주거래 계좌",
+          "is_report": false
+        },
+        {
+          "title": "조건 없이 전국 무료… 카카오뱅크, 2027년까지 ATM 수수료 면제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLUDJTckNoQWdrUWhhTDJ5LWJMTW9ISXdOZGlrdHN0Q1lYX2UwU2YzMXhOams5X1pWLWhQWnhub3NHbzliMlRQTjJIb2Fkakl5YVZDd0tlbEdUYmVhVTB0bVE1aWpNbF9BYU1B0gFvQVVfeXFMTnp5b3pRak1Zbl9NdHFtWkVfekNrMG5UdzFya013ak10UWJmNVhCQVBodUUyUEVKSmVHUDctczR1SEpqcHFUdUFmc1JJbUZJWkVGdXNVQ28wcmNiWlZiLXlFa0NUc19xdGcwUDNnakZB?oc=5",
+          "publisher": "더퍼블릭",
+          "date": "Fri, 04 Dec 2026",
+          "summary": "조건 없이 전국 무료… 카카오뱅크, 2027년까지 ATM 수수료 면제",
+          "is_report": false
+        },
+        {
+          "title": "ATM 수수료만 5000억원 아꼈다…카카오뱅크, 무료 정책 10년째 이어가",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xS3htYmFtUTBnUXBXRTE2NWQ0Q0lSZEdPZjJNV2M5OWlEalpyMC1GMHFSYVVVOEZ5ekZCVEpkVEVyNVRfb2RvQ01uRkVhOExmWURmV0VJeW1UVXd0R0QyQzdLSjkzWldqbmkyWg?oc=5",
+          "publisher": "미래경제",
+          "date": "Fri, 04 Dec 2026",
+          "summary": "ATM 수수료만 5000억원 아꼈다…카카오뱅크, 무료 정책 10년째 이어가",
+          "is_report": false
+        },
+        {
+          "title": "카카오뱅크, 내년에도 ATM 수수료 ‘0원’…누적 5000억원 절감",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZZGk2YUtWSTUtNnY1QUIyNkttb3E0YkVzMXdPQUktQWRfYzROSGhuM2dFdU92OU1GVzJ0QkxBQ1MtbU0zcnhvZ0JLN0JTdm5GSjRpWGhEb05UekQ0OHRnT2hBWVFPVmxuT2IwUVpoRQ?oc=5",
+          "publisher": "뉴스퀘스트",
+          "date": "Thu, 03 Dec 2026",
+          "summary": "카카오뱅크, 내년에도 ATM 수수료 ‘0원’…누적 5000억원 절감",
           "is_report": false
         }
       ]
@@ -2794,27 +2680,27 @@ window.BRIEFING_DATA = {
         "name": "솔루스첨단소재",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 6680,
-        "change_val": 290,
-        "change_rate": 4.54,
-        "display_price": "6,680원",
-        "display_change": "▲ 290 (+4.54%)",
-        "status": "up",
+        "current_price": 6370,
+        "change_val": -330,
+        "change_rate": -4.93,
+        "display_price": "6,370원",
+        "display_change": "▼ 330 (-4.93%)",
+        "status": "down",
         "high_52w": 16900,
-        "low_52w": 0,
-        "volume": 86691,
-        "display_volume": "86,691주",
-        "avg_volume_20d": 135199,
+        "low_52w": 5330,
+        "volume": 117672,
+        "display_volume": "117,672주",
+        "avg_volume_20d": 120852,
         "volume_surge": {
-          "ratio": 64.1,
+          "ratio": 97.4,
           "status": "normal",
-          "badge": "거래량 평이 (64.1%)",
+          "badge": "거래량 평이 (97.4%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+1.9억",
-          "institutional": "+8,253만",
-          "retail": "-2.7억",
+          "foreign": "+1,082만",
+          "institutional": "-7,964만",
+          "retail": "+6,341만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -2828,7 +2714,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 11000,
           "display_target_price": "11,000원",
-          "upside_potential": 64.7,
+          "upside_potential": 72.7,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -2836,7 +2722,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "10원 / 1주당",
-          "yield_rate": "0.16%",
+          "yield_rate": "0.15%",
           "desc": "2025.12. 결산 배당"
         },
         "upcoming_events": [
@@ -2859,12 +2745,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 'IBK투자 \"솔루스첨단소재 목표주가 하향, 헝가리 생산 차질로 실적 악영향\"' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '솔루스첨단소재, 매출 1300억원, 영업이익 -300억원 /연결잠정실적' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 290 (+4.54%) 흐름을 기록했습니다. 수급은 외국인(+1.9억), 기관(+8,253만, 연기금(장기 스마트머니)), 개인(-2.7억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 11,000원) 흐름입니다.",
-        "upside": "솔루스첨단소재의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 45,
+        "reaction": "금일 주가는 ▼ 330 (-4.93%) 흐름을 기록했습니다. 수급은 외국인(+1,082만), 기관(-7,964만, 연기금(장기 스마트머니)), 개인(+6,341만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 11,000원) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -35,
         "one_line_summary": "IBK투자 \"솔루스첨단소재 목표주가 하향, 헝가리 생산 차질로 실적 악영향\"",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -2886,19 +2772,19 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "솔루스첨단소재, 가공비 올려도 적자 확대…목표가 하향 [SK증권]",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jcDZISU54ejRfVWlxQzZ0aEV0T1l1alk2VGl1NmIwZkpyWXBlOEdHN0w3MXlkeUJGWEU2REQxVVo1UllrVTdrRWljM3JPNnVoMExyR21SME5jV3M?oc=5",
-          "publisher": "에너지경제신문",
-          "date": "Mon, 16 Nov 2026",
-          "summary": "솔루스첨단소재, 가공비 올려도 적자 확대…목표가 하향 [SK증권]",
-          "is_report": true
-        },
-        {
           "title": "솔루스첨단소재, 동박 사업 확대에 매출 1255억…전년비 83% ↑",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WZjVzLTdpM2FtU2JsLS1MN0o0UldCY1BIaVFYTmRXUGVXb3ZUcER4LTFGWWd5Rml4ZTFnN0NmeTVSSVNYa1VOV2ltWnpCd1NIRXBDQ2JUZi1hV3VVb2JxeDdwN3piQQ?oc=5",
           "publisher": "디일렉",
           "date": "Thu, 12 Nov 2026",
           "summary": "솔루스첨단소재, 동박 사업 확대에 매출 1255억…전년비 83% ↑",
+          "is_report": false
+        },
+        {
+          "title": "솔루스첨단소재 헝가리 공장 멈췄다…유럽 전지박 생산거점 '비상'",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JUEx3VXhGaS1rYmN2c3M2UlQ1aEJqN0p1d09RU1ZEb1J6ZEtqVGdSYzR3aFlkSmtvMnJWMmdpUG5QZllsYlUwQmYzeDc5U3BiUF9lTUYxbTJfaDM1TG5lYlpxMzdHb3hxNlE?oc=5",
+          "publisher": "철강금속신문",
+          "date": "Thu, 12 Nov 2026",
+          "summary": "솔루스첨단소재 헝가리 공장 멈췄다…유럽 전지박 생산거점 '비상'",
           "is_report": false
         },
         {
@@ -2918,11 +2804,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "솔루스첨단소재, 3분기 매출 83% 증가…전지박 역대 최대",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tVGFvdUp4WlNUNWJpWTVVX0oxcUFEb0VTcnYtb0E4MGlzQXFFU04ycnQwcHZRUUJuT054eXJNNXN6VUpzOVQ5ZTZxZERmQQ?oc=5",
-          "publisher": "전자신문",
-          "date": "Thu, 12 Nov 2026",
-          "summary": "솔루스첨단소재, 3분기 매출 83% 증가…전지박 역대 최대",
+          "title": "‘적자 늪’ 솔루스첨단소재, 가동률 회복 속 북미 공장 개설 기대로 급반등",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wR0hzNC1NeENzYVpRVHhReXZJWFJqZFdadmppejQ1NFQ4aW9Pc0hSaGFudnNPWVRtMDJSdXBzQm92Ym9BdjhhY0pvWW9UVGdvS0tubFBJU1QtQQ?oc=5",
+          "publisher": "한국경제",
+          "date": "Sat, 12 Sep 2026",
+          "summary": "‘적자 늪’ 솔루스첨단소재, 가동률 회복 속 북미 공장 개설 기대로 급반등",
           "is_report": false
         }
       ]
@@ -2940,27 +2826,27 @@ window.BRIEFING_DATA = {
         "name": "KCC글라스",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 21200,
-        "change_val": 0,
-        "change_rate": 0.0,
-        "display_price": "21,200원",
-        "display_change": "─ 0 (+0.00%)",
-        "status": "same",
+        "current_price": 21050,
+        "change_val": -200,
+        "change_rate": -0.94,
+        "display_price": "21,050원",
+        "display_change": "▼ 200 (-0.94%)",
+        "status": "down",
         "high_52w": 31450,
-        "low_52w": 0,
-        "volume": 4841,
-        "display_volume": "4,841주",
-        "avg_volume_20d": 7918,
+        "low_52w": 20200,
+        "volume": 6185,
+        "display_volume": "6,185주",
+        "avg_volume_20d": 7296,
         "volume_surge": {
-          "ratio": 61.1,
+          "ratio": 84.8,
           "status": "normal",
-          "badge": "거래량 평이 (61.1%)",
+          "badge": "거래량 평이 (84.8%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+1,437만",
-          "institutional": "-5,279만",
-          "retail": "+3,820만",
+          "foreign": "-501만",
+          "institutional": "+210만",
+          "retail": "+290만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -2974,7 +2860,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 30000,
           "display_target_price": "30,000원",
-          "upside_potential": 41.5,
+          "upside_potential": 42.5,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -2982,7 +2868,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "1,600원 / 1주당",
-          "yield_rate": "7.55%",
+          "yield_rate": "7.53%",
           "desc": "2026.02. 결산 배당"
         },
         "upcoming_events": [
@@ -3004,8 +2890,8 @@ window.BRIEFING_DATA = {
         "sector": "유리·인테리어"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '[실적속보]KCC글라스, 올해 2Q 영업이익 48.1억원... 전년동기比 큰 폭 증가 (연결)' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 'KCC글라스 하청 24명 새벽 문자로 해고·폐업…금속노조 \"원청이 책임져라\"' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ─ 0 (+0.00%) 흐름을 기록했습니다. 수급은 외국인(+1,437만), 기관(-5,279만, 연기금(장기 스마트머니)), 개인(+3,820만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 30,000원) 흐름입니다.",
+        "fact": "최근 주요 소식으로 '[실적속보]KCC글라스, 올해 2Q 영업이익 48.1억원... 전년동기比 큰 폭 증가 (연결)' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 'KCC글라스, ‘2025/26 ESG보고서’ 발간' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 200 (-0.94%) 흐름을 기록했습니다. 수급은 외국인(-501만), 기관(+210만, 연기금(장기 스마트머니)), 개인(+290만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 30,000원) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
@@ -3024,11 +2910,11 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "KCC글라스 하청 24명 새벽 문자로 해고·폐업…금속노조 \"원청이 책임져라\"",
-          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMmRYVV9rVkZCV0QzVnlLZnZLWGRoQm5feVVCVFBzTkZzQzBKVFM1NDV1TmtHTmp1cHowdG0xS0d5eEwzR2Vpc1FEeG9hbnhsUUdGTzA4YTUySWs4QmVad0p5OHZRSV9TaU1BemE0THM0SWdIc053NTFtVUJHS1VjRWhxVEpqSmd2V0pkRl9TcVB0a21IbWRIdlF2cVA5Vm5VRUZnTkpETFlfeVFKQ1VRZnc1dHRyWG8xR2xQTnR2UHc2NEVtdjNXX0dPWHBjU2JVRWpzZURqZE9EMTctbE9KcWxheTFKQ3VtanY3T3oxT3RIRi1kalhPVG5BZUZXRHdMYUFwcmlFRTZCLU1fdFB4ZGlkRzJmZ3dmQVRMSjF0aGJraEV2WVQybzJDVks0My1uQUNfeQ?oc=5",
-          "publisher": "뉴스필드",
-          "date": "Wed, 18 Nov 2026",
-          "summary": "KCC글라스 하청 24명 새벽 문자로 해고·폐업…금속노조 \"원청이 책임져라\"",
+          "title": "KCC글라스, ‘2025/26 ESG보고서’ 발간",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HRkQ0aEhvanBJSXhTakZ6cmRwYlE5LWRudFk5S1QyWm5ES3U2a3pzakphMEJCVURKdzZkZ2VqYnFtcTE4Q0NGZjU4Ymc2VmpNTEhUXzVsdTNjZGRrMGlaWjFwVURKR3pzcllN?oc=5",
+          "publisher": "월간 WINDOOR",
+          "date": "Tue, 01 Dec 2026",
+          "summary": "KCC글라스, ‘2025/26 ESG보고서’ 발간",
           "is_report": false
         },
         {
@@ -3048,11 +2934,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "[핀포인트] [KCC글라스] 자본 반토막 '印尼공장'…누적손실 1400억",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VSTI2Z0xha1J6aWxvV3llSXJkRjNzTXJCMFhKNlJ6MlVWM2o0SEYyQzRXb0h3RzZqbHAyX1dXbzFIazV4M0ZiTXl5MTRNbUV6cmF4WWhB?oc=5",
-          "publisher": "DealSite경제TV",
-          "date": "Fri, 31 Jul 2026",
-          "summary": "[핀포인트] [KCC글라스] 자본 반토막 '印尼공장'…누적손실 1400억",
+          "title": "KCC글라스 하청 24명 새벽 문자로 해고·폐업…금속노조 \"원청이 책임져라\"",
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMmRYVV9rVkZCV0QzVnlLZnZLWGRoQm5feVVCVFBzTkZzQzBKVFM1NDV1TmtHTmp1cHowdG0xS0d5eEwzR2Vpc1FEeG9hbnhsUUdGTzA4YTUySWs4QmVad0p5OHZRSV9TaU1BemE0THM0SWdIc053NTFtVUJHS1VjRWhxVEpqSmd2V0pkRl9TcVB0a21IbWRIdlF2cVA5Vm5VRUZnTkpETFlfeVFKQ1VRZnc1dHRyWG8xR2xQTnR2UHc2NEVtdjNXX0dPWHBjU2JVRWpzZURqZE9EMTctbE9KcWxheTFKQ3VtanY3T3oxT3RIRi1kalhPVG5BZUZXRHdMYUFwcmlFRTZCLU1fdFB4ZGlkRzJmZ3dmQVRMSjF0aGJraEV2WVQybzJDVks0My1uQUNfeQ?oc=5",
+          "publisher": "뉴스필드",
+          "date": "Wed, 18 Nov 2026",
+          "summary": "KCC글라스 하청 24명 새벽 문자로 해고·폐업…금속노조 \"원청이 책임져라\"",
           "is_report": false
         },
         {
@@ -3086,27 +2972,27 @@ window.BRIEFING_DATA = {
         "name": "SK아이이테크놀로지",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 11540,
-        "change_val": 320,
-        "change_rate": 2.85,
-        "display_price": "11,540원",
-        "display_change": "▲ 320 (+2.85%)",
-        "status": "up",
+        "current_price": 11240,
+        "change_val": -420,
+        "change_rate": -3.6,
+        "display_price": "11,240원",
+        "display_change": "▼ 420 (-3.60%)",
+        "status": "down",
         "high_52w": 30900,
-        "low_52w": 0,
-        "volume": 351626,
-        "display_volume": "351,626주",
-        "avg_volume_20d": 245949,
+        "low_52w": 10250,
+        "volume": 193090,
+        "display_volume": "193,090주",
+        "avg_volume_20d": 254574,
         "volume_surge": {
-          "ratio": 143.0,
+          "ratio": 75.8,
           "status": "normal",
-          "badge": "거래량 평이 (143.0%)",
+          "badge": "거래량 평이 (75.8%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+11.8억",
-          "institutional": "-12.3억",
-          "retail": "+5,232만",
+          "foreign": "-5.1억",
+          "institutional": "+3.4억",
+          "retail": "+1.8억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -3151,12 +3037,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 'SK아이이테크놀로지, 내년 흑자 전환...본격 실적은 ‘2028년 이후’' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 'IBK투자, SK아이이테크놀로지 목표가↓…\"연내 적자지속 전망\"' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 320 (+2.85%) 흐름을 기록했습니다. 수급은 외국인(+11.8억), 기관(-12.3억, 연기금(장기 스마트머니)), 개인(+5,232만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "SK아이이테크놀로지의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 35,
+        "reaction": "금일 주가는 ▼ 420 (-3.60%) 흐름을 기록했습니다. 수급은 외국인(-5.1억), 기관(+3.4억, 연기금(장기 스마트머니)), 개인(+1.8억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
+        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
+        "sentiment": "neutral",
+        "sentiment_label": "중립·관망",
+        "sentiment_score": -15,
         "one_line_summary": "SK아이이테크놀로지, 내년 흑자 전환...본격 실적은 ‘2028년 이후’",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -3194,19 +3080,19 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "SK이노베이션, SK아이이테크놀로지 흡수합병…분리막 사업 편입",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iMlFjYnpfM1dicnBWRnpfblBvaE4tUm85eThabE1RMnpLSkRZOHpiNDgxc0pqNnhydTJpMFVBM1BsQU1aTENUM21JQVJXZzhlMWdOVUlKSnJTRE1h?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Tue, 25 Aug 2026",
-          "summary": "SK이노베이션, SK아이이테크놀로지 흡수합병…분리막 사업 편입",
-          "is_report": false
-        },
-        {
           "title": "\"SK아이이테크놀로지, 2Q 635억원 적자…3Q도 영업손 전망\"-SK",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdG82WjZtTTJNaVhHUXNMc3ZUd1R6czZJSVYwVkg0LVp2V25oU0Z0RnBSckRRSVRIWXlVV09iNmFaVkdGU1lPY3cyaFFpZGpiRGk5djBJOEphdw?oc=5",
           "publisher": "한국경제",
           "date": "Tue, 04 Aug 2026",
           "summary": "\"SK아이이테크놀로지, 2Q 635억원 적자…3Q도 영업손 전망\"-SK",
+          "is_report": false
+        },
+        {
+          "title": "SK이노베이션, SK아이이테크놀로지 흡수합병…분리막 사업 편입",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iMlFjYnpfM1dicnBWRnpfblBvaE4tUm85eThabE1RMnpLSkRZOHpiNDgxc0pqNnhydTJpMFVBM1BsQU1aTENUM21JQVJXZzhlMWdOVUlKSnJTRE1h?oc=5",
+          "publisher": "뉴스핌",
+          "date": "Tue, 25 Aug 2026",
+          "summary": "SK이노베이션, SK아이이테크놀로지 흡수합병…분리막 사업 편입",
           "is_report": false
         },
         {
@@ -3232,27 +3118,27 @@ window.BRIEFING_DATA = {
         "name": "풍원정밀",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 3395,
-        "change_val": 220,
-        "change_rate": 6.93,
-        "display_price": "3,395원",
-        "display_change": "▲ 220 (+6.93%)",
-        "status": "up",
+        "current_price": 3365,
+        "change_val": -55,
+        "change_rate": -1.61,
+        "display_price": "3,365원",
+        "display_change": "▼ 55 (-1.61%)",
+        "status": "down",
         "high_52w": 19970,
         "low_52w": 1913,
-        "volume": 109063,
-        "display_volume": "109,063주",
-        "avg_volume_20d": 128230,
+        "volume": 82301,
+        "display_volume": "82,301주",
+        "avg_volume_20d": 130586,
         "volume_surge": {
-          "ratio": 85.1,
+          "ratio": 63.0,
           "status": "normal",
-          "badge": "거래량 평이 (85.1%)",
+          "badge": "거래량 평이 (63.0%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+2,232만",
-          "institutional": "+858만",
-          "retail": "-2,249만",
+          "foreign": "-2,805만",
+          "institutional": "0",
+          "retail": "+2,798만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -3296,25 +3182,17 @@ window.BRIEFING_DATA = {
         "sector": "OLED소재·FMM"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '\"풍원정밀, OLED FMM 국산화 분수령\" [모닝 리포트]' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 ''2022년 상장' 풍원정밀, OLED FMM 아직 평가 단계' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 220 (+6.93%) 흐름을 기록했습니다. 수급은 외국인(+2,232만), 기관(+858만, 연기금(장기 스마트머니)), 개인(-2,249만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "풍원정밀의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 55,
-        "one_line_summary": "\"풍원정밀, OLED FMM 국산화 분수령\" [모닝 리포트]",
+        "fact": "최근 주요 소식으로 ''2022년 상장' 풍원정밀, OLED FMM 아직 평가 단계' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '풍원정밀, 매출 줄고 적자 눈덩이···검증대 올라' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 55 (-1.61%) 흐름을 기록했습니다. 수급은 외국인(-2,805만), 기관(0, 연기금(장기 스마트머니)), 개인(+2,798만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -40,
+        "one_line_summary": "'2022년 상장' 풍원정밀, OLED FMM 아직 평가 단계",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
-        {
-          "title": "\"풍원정밀, OLED FMM 국산화 분수령\" [모닝 리포트]",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsMTZEZWcyYWRpUUl5NnE3RjNRT05kbVJKaWxSUHMxRm5fYnktQWhSVXdPdk9KQ1NsRjVJWjBWQ3VmbE5Pb1Z2T2RKOXpBX3Z5MHc1M1B2b1UzM1k1?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Tue, 23 Dec 2025",
-          "summary": "\"풍원정밀, OLED FMM 국산화 분수령\" [모닝 리포트]",
-          "is_report": true
-        },
         {
           "title": "'2022년 상장' 풍원정밀, OLED FMM 아직 평가 단계",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14NDVqNnNBRTdLWTVVV0cwcnE2STJpdjJLTS0zemhQOVg1OTNZNERuaUtQUUs4bVdRbEdZZnFGcFBySEpZYlF2TGNncjV1b3NnUkhnRm5R?oc=5",
@@ -3324,19 +3202,19 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
+          "title": "풍원정밀, 매출 줄고 적자 눈덩이···검증대 올라",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9taVhzelFxYlkxUzQ2SDRaTncwY2VsYU85RXNCbENLZ0tEVVBuZXVwa2lmZ1ZlUzFycEJLMHQwRGF2dkFnQk5hZWd4RVZfdzNDTzRkNW9wdDM1MmJBbW9QSVNTVzQxMTQ?oc=5",
+          "publisher": "자본시장뉴스",
+          "date": "Tue, 09 Jun 2026",
+          "summary": "풍원정밀, 매출 줄고 적자 눈덩이···검증대 올라",
+          "is_report": false
+        },
+        {
           "title": "FMM 국산화 기대주 풍원정밀… 30% 할인 유증에 주가 ‘직격탄’",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaTJnZ1NpSHZNVl8zVXBnb0NkdzRiLUw3Tzg5eDBKVV8zOElLVVhULU9xRzdCeExnN2tjZzg5V09qRUFDM0tKdmV1MVJXWlVZdlhrV1ppQ2lYMTBxNXh0NldmaWdqb3E5N3Boekt6RXV5VmJrWlAwUFJvS0Ftc25HeG9PY1dYVHFi0gGcAUFVX3lxTE1RWmxOREMxVGRhcTY4RzdFa1dGek5ZbU5XenhBak9RZmEtakhOU1hMbVhXaDNoRzM4bnprR2V0SVY3UUFqYlFaRVZuNk9meXd6UzYzNmRHeDMxR0RaWS1SNXBUR1RLUjhRSHpHRVc0RXd0OTh1U2xya0FTSkczZ2p5YzltUWNQTXdHYmNaTjY5U0JRVU84R21YUVZLSQ?oc=5",
           "publisher": "Chosunbiz",
           "date": "Tue, 18 Aug 2026",
           "summary": "FMM 국산화 기대주 풍원정밀… 30% 할인 유증에 주가 ‘직격탄’",
-          "is_report": false
-        },
-        {
-          "title": "현대비앤지스틸, 풍원정밀과 '8세대 FMM 인바' 개발 국책과제 수행",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UMjdzVlBzNDhadVpMYVNGMVFUTHhieGZCMDdWb1hVRjVRV3Jld1JuUFVEWmhDRXNXNG9LNVhhRlZqZFZQcThYMjFULUx1WmZvMzhvSlJxTTBTbjRtN0Q2OWx6ajVyQQ?oc=5",
-          "publisher": "디일렉",
-          "date": "Thu, 10 Apr 2025",
-          "summary": "현대비앤지스틸, 풍원정밀과 '8세대 FMM 인바' 개발 국책과제 수행",
           "is_report": false
         },
         {
@@ -3356,11 +3234,19 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "유명훈 대표이사, 풍원정밀 전환사채권 콜옵션 행사로 주식 수 감소",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zWkxvOFByZVV2Vlp2Y0FrdWlKQkREQ1pQOWlndkF3dXliaXp0cll2Zk5tQmxOZUhMUG52a0hsMHpuVWREeDlnUkNHcmx2eVFOQnFDUEFhU05UTnczVC0xODhqZ0dMZjAyX3dGUlZQeWxfTTg?oc=5",
-          "publisher": "디지털투데이",
-          "date": "Thu, 25 Jun 2026",
-          "summary": "유명훈 대표이사, 풍원정밀 전환사채권 콜옵션 행사로 주식 수 감소",
+          "title": "[IB토마토](유증레이다)'현금 7억' 풍원정밀, 급한 불 끄려 할인율 30% '최대치'",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OeERkODNmdE1DZVI4TS1wa3NiM256bTc5QlhpNnNlQjY0eGlnNmFsNS1JUUkyUDV3SUh1dnY0TlJ6dWZUYkZSaUwtaVdBemdFdm12aHFCWE5OckRyazNfSg?oc=5",
+          "publisher": "뉴스토마토",
+          "date": "Tue, 18 Aug 2026",
+          "summary": "[IB토마토](유증레이다)'현금 7억' 풍원정밀, 급한 불 끄려 할인율 30% '최대치'",
+          "is_report": false
+        },
+        {
+          "title": "풍원정밀, 日 전량 의존 'FMM' 국산화",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12TWQ4MVBYN01kSHdvdzFhaHRxQU1ic0E3dE9tXzN2MlB4NVNrOXM5WDlYMEtLMXgzYTMwZW84Mi1qd2c5VGtabmJUdnVyUQ?oc=5",
+          "publisher": "전자신문",
+          "date": "Thu, 12 Mar 2026",
+          "summary": "풍원정밀, 日 전량 의존 'FMM' 국산화",
           "is_report": false
         }
       ]
@@ -3378,27 +3264,27 @@ window.BRIEFING_DATA = {
         "name": "LG에너지솔루션",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 325500,
-        "change_val": 6000,
-        "change_rate": 1.88,
-        "display_price": "325,500원",
-        "display_change": "▲ 6,000 (+1.88%)",
-        "status": "up",
+        "current_price": 313000,
+        "change_val": -13500,
+        "change_rate": -4.13,
+        "display_price": "313,000원",
+        "display_change": "▼ 13,500 (-4.13%)",
+        "status": "down",
         "high_52w": 497500,
-        "low_52w": 0,
-        "volume": 234097,
-        "display_volume": "234,097주",
-        "avg_volume_20d": 693531,
+        "low_52w": 286000,
+        "volume": 302640,
+        "display_volume": "302,640주",
+        "avg_volume_20d": 672450,
         "volume_surge": {
-          "ratio": 33.8,
+          "ratio": 45.0,
           "status": "low",
-          "badge": "거래량 한산 (33.8%)",
+          "badge": "거래량 한산 (45.0%)",
           "desc": "평균 대비 거래량 감소"
         },
         "investor_flow": {
-          "foreign": "-23.8억",
-          "institutional": "+23.0억",
-          "retail": "-9,407만",
+          "foreign": "+80.4억",
+          "institutional": "-65.1억",
+          "retail": "-14.0억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -3412,7 +3298,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (3.95)",
           "target_price": 507571,
           "display_target_price": "507,571원",
-          "upside_potential": 55.9,
+          "upside_potential": 62.2,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -3442,31 +3328,31 @@ window.BRIEFING_DATA = {
         "sector": "2차전지·배터리"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 'LS증권 “LG엔솔 주가 1% 움직이면 LG화학 기업가치 2.1% ‘출렁’”…목표가 하향' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 'iM증권 \"LG에너지솔루션 목표주가 하향, 글로벌 증시 하락 반영\"' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 6,000 (+1.88%) 흐름을 기록했습니다. 수급은 외국인(-23.8억), 기관(+23.0억, 연기금(장기 스마트머니)), 개인(-9,407만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (3.95) (목표주가: 507,571원) 흐름입니다.",
-        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
-        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
-        "sentiment": "neutral",
-        "sentiment_label": "중립·관망",
-        "sentiment_score": 5,
-        "one_line_summary": "LS증권 “LG엔솔 주가 1% 움직이면 LG화학 기업가치 2.1% ‘출렁’”…목표...",
+        "fact": "최근 주요 소식으로 'iM증권 \"LG에너지솔루션 목표주가 하향, 글로벌 증시 하락 반영\"' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[리포트 브리핑]LG에너지솔루션, '실적 및 추이 전망' 목표가 460,000원 - 삼성증권' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 13,500 (-4.13%) 흐름을 기록했습니다. 수급은 외국인(+80.4억), 기관(-65.1억, 연기금(장기 스마트머니)), 개인(-14.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (3.95) (목표주가: 507,571원) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -45,
+        "one_line_summary": "iM증권 \"LG에너지솔루션 목표주가 하향, 글로벌 증시 하락 반영\"",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
-        {
-          "title": "LS증권 “LG엔솔 주가 1% 움직이면 LG화학 기업가치 2.1% ‘출렁’”…목표가 하향",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uSGFBS0phSXNfVXVvM0JyMUZGYTVXUk5xejh0U3Q5a1JVQ215eEladnpyUlJBS3Y0bHlSSGJtZ1RGcjFvdHlGS2pzemJTQjRkdEE?oc=5",
-          "publisher": "매일경제 마켓",
-          "date": "Sun, 29 Nov 2026",
-          "summary": "LS증권 “LG엔솔 주가 1% 움직이면 LG화학 기업가치 2.1% ‘출렁’”…목표가 하향",
-          "is_report": true
-        },
         {
           "title": "iM증권 \"LG에너지솔루션 목표주가 하향, 글로벌 증시 하락 반영\"",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BQWExcmVPeThSRWFFemExdmlscjlwU3ZhRjJkVFN6STZMNVQxbGZ0T0JFUU1Gb0JrR0xJOWtSQldMQ0taem1GRHBRdEEzaGZqcnc0bDRhRzBFZklETHA0T0Nha1laODFQYjZOUW5SVmdrTTA?oc=5",
           "publisher": "비즈니스포스트",
           "date": "Tue, 01 Dec 2026",
           "summary": "iM증권 \"LG에너지솔루션 목표주가 하향, 글로벌 증시 하락 반영\"",
+          "is_report": true
+        },
+        {
+          "title": "[리포트 브리핑]LG에너지솔루션, '실적 및 추이 전망' 목표가 460,000원 - 삼성증권",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sLWhKdEZ5ZEIyZVFVNjRSZ0dXY3pRa0NQS1F0emlGanA3WmdWc2prNzVzT0pNaW1uZkE4UEsxSmg5aWNWWjJtdEZGZ1hDQkdHZkJRTS1fazJZTXRi?oc=5",
+          "publisher": "뉴스핌",
+          "date": "Fri, 20 Nov 2026",
+          "summary": "[리포트 브리핑]LG에너지솔루션, '실적 및 추이 전망' 목표가 460,000원 - 삼성증권",
           "is_report": true
         },
         {
@@ -3478,27 +3364,27 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "[리포트 브리핑]LG에너지솔루션, '실적 추이 및 전망' 목표가 460,000원 - 삼성증권",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zYWpWR2ZLcGg1X0czOEFIUkZPZFRzTkVzS3ByVUNfQ3pJbV9SZE5HTjI3RndTSDNPUUJlNmpDdkZnblhMY2NuUENKZ2VIazU1bWxnNVJCMGQ2NGpo?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Tue, 17 Nov 2026",
-          "summary": "[리포트 브리핑]LG에너지솔루션, '실적 추이 및 전망' 목표가 460,000원 - 삼성증권",
-          "is_report": true
-        },
-        {
-          "title": "LG에너지솔루션, 2026년 3분기 실적발표 컨퍼런스콜 전문",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIUWZ3SU53bEF6V1pUcjJidG1lODB3VzRyTm5RMC02bVczUnlzb1I4TnVXX3E4QUN0WlpwY25wVEROTXB5ZXhVSDJSVVNwck4tb21zaXp6TURIOEQ3cDdlTlk3SzFyUQ?oc=5",
+          "title": "LG에너지솔루션, 2026년 2분기 실적발표 컨퍼런스콜 전문",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03bUZoeGNFcVgwenNHd3dsa29VMEVLRDhwYnZ1S1E1UFFxdTRVZ194SHdILVZRQVdMbGRhN2dETGE1SExKeTgzbkl5NjRyVGU5QXRQTEpZX3dTSEpoOHpFRUJsaklZZw?oc=5",
           "publisher": "디일렉",
-          "date": "Tue, 03 Nov 2026",
-          "summary": "LG에너지솔루션, 2026년 3분기 실적발표 컨퍼런스콜 전문",
+          "date": "Thu, 30 Jul 2026",
+          "summary": "LG에너지솔루션, 2026년 2분기 실적발표 컨퍼런스콜 전문",
           "is_report": true
         },
         {
-          "title": "LG화학, LG엔솔 주가 하락에 141만주 더 판다…만기 정산 부담은 줄어",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Xck5nUkFONUZXV2M5a0xxRFRPajNmSFZOdld4c1FJRUc0REI5S0FwME43aEJQb1c4YmJBdFd3OGtBUFJFeENvZlhGbWtaLVVyTmpCNjRxdHBWOFoxRW80S0dQcXRSelBnV2JHU1ZfT1hCZERy?oc=5",
-          "publisher": "부산일보",
-          "date": "Mon, 30 Nov 2026",
-          "summary": "LG화학, LG엔솔 주가 하락에 141만주 더 판다…만기 정산 부담은 줄어",
+          "title": "“LG에너지솔루션, ESS·원통형 배터리 실적 지탱…목표가 50만원 유지”-신한",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfRjNTaEp0NWVfdk1CY2hpWklzOWNQVnUySDQzWkNFaVZMemNJYW5tbU45N0QwLWR0M3psVTlEUWdVLWNQQ2VVZkFKQWJNa0V5LWtxU3dQX2dHTmw2dVkxZTc0T2VkUmJzeHREN3BKNHNGbWc?oc=5",
+          "publisher": "마켓인",
+          "date": "Thu, 08 Oct 2026",
+          "summary": "“LG에너지솔루션, ESS·원통형 배터리 실적 지탱…목표가 50만원 유지”-신한",
+          "is_report": true
+        },
+        {
+          "title": "LG에너지솔루션(373220)",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDBmUC1XZ0s5VXM1bnhLUG55WGhXZlhrOUZ2QV9GV21RdFN4alBPc2t5TFdHak5EOVJIUDFpUndwUGwwRjJ2Y1dvVy1zaXBRYVBtby1EZ3d5WDU4cFJtWE1PUmVhTlRTS1lSbzJOWVMwdExNM0JiUEJqWnV3YXlnX1JTaGRWQ2VGX3dBRGw2S3FsMjNKZmhJ?oc=5",
+          "publisher": "매일경제 마켓",
+          "date": "Fri, 04 Dec 2026",
+          "summary": "LG에너지솔루션(373220)",
           "is_report": false
         },
         {
@@ -3524,27 +3410,27 @@ window.BRIEFING_DATA = {
         "name": "에코프로에이치엔",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 21950,
-        "change_val": 400,
-        "change_rate": 1.86,
-        "display_price": "21,950원",
-        "display_change": "▲ 400 (+1.86%)",
-        "status": "up",
+        "current_price": 20800,
+        "change_val": -1100,
+        "change_rate": -5.02,
+        "display_price": "20,800원",
+        "display_change": "▼ 1,100 (-5.02%)",
+        "status": "down",
         "high_52w": 46900,
         "low_52w": 18670,
-        "volume": 123912,
-        "display_volume": "123,912주",
-        "avg_volume_20d": 187344,
+        "volume": 147079,
+        "display_volume": "147,079주",
+        "avg_volume_20d": 162760,
         "volume_surge": {
-          "ratio": 66.1,
+          "ratio": 90.4,
           "status": "normal",
-          "badge": "거래량 평이 (66.1%)",
+          "badge": "거래량 평이 (90.4%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
           "foreign": "+2.7억",
-          "institutional": "-4.7억",
-          "retail": "+1.6억",
+          "institutional": "-9,285만",
+          "retail": "-1.2억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -3566,7 +3452,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "200원 / 1주당",
-          "yield_rate": "0.93%",
+          "yield_rate": "0.91%",
           "desc": "2026.03. 결산 배당"
         },
         "upcoming_events": [
@@ -3589,12 +3475,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '씽크풀 : [잠정실적]에코프로에이치엔, 올해 2Q 매출액 515억(+32%) 영업이익 57.6억(+57%) (연결)' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '에코프로에이치엔, 미국 설비 계약 종료일 2028년 8월로 변경' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 400 (+1.86%) 흐름을 기록했습니다. 수급은 외국인(+2.7억), 기관(-4.7억, 연기금(장기 스마트머니)), 개인(+1.6억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "에코프로에이치엔의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 55,
+        "reaction": "금일 주가는 ▼ 1,100 (-5.02%) 흐름을 기록했습니다. 수급은 외국인(+2.7억), 기관(-9,285만, 연기금(장기 스마트머니)), 개인(-1.2억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
+        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
+        "sentiment": "neutral",
+        "sentiment_label": "중립·관망",
+        "sentiment_score": -5,
         "one_line_summary": "씽크풀 : [잠정실적]에코프로에이치엔, 올해 2Q 매출액 515억(+32%) 영업...",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -3624,14 +3510,6 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "에코프로에이치엔, 올해 1천914억원 수주…작년 매출의 136%",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3MUEwSVVvMnE5cUFJa09GRGlDX2M5SDlpazRqTTg2X0YwSV9Kek5fWVEyUWR3aTVOTHdWSXd1T3NjNGdVM3IydjJJRWNtMVNVcXhxTm5MbXRULTDSAWBBVV95cUxQYVJSLWplUXcxdzJoSjdQUWdDbUowTXJvZVZtdUROT1EtY3VCcXlVb2lvTVZ1bGtyTHJSejVMS3hTX1c3UVFuVVZleFgyTmFibUtsaXZSdHR0VXVUdk5LT1U?oc=5",
-          "publisher": "연합뉴스",
-          "date": "Mon, 14 Sep 2026",
-          "summary": "에코프로에이치엔, 올해 1천914억원 수주…작년 매출의 136%",
-          "is_report": true
-        },
-        {
           "title": "에코프로에이치엔, 마이크론에 936억원 규모 저감설비 공급",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGTDR4NVlxQzhxT2NzSmNVUXJ5SUlOS3R0QzRvZHhBYUtteE5GNEhiQ0dDOGJNVVJ2eEY5b1ZfeTZBX21fTnJEaXBDZ0VNSHl3SWlWNWZHMzNBR3IxQ2NnTUYxZVRDdw?oc=5",
           "publisher": "디일렉",
@@ -3654,6 +3532,14 @@ window.BRIEFING_DATA = {
           "date": "Fri, 23 Oct 2026",
           "summary": "“'검토중' 공시 면죄부 아니다”…대법, 에코프로HN 전 대표 실형 의미는",
           "is_report": false
+        },
+        {
+          "title": "‘미공개정보이용’ 에코프로에이치엔 전 대표… 징역 1년 6개월 확정",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdDVEVjFCS3ljRUhhQVJGMnhJbEc2ek9YdE5iUHNTeGd6Z1oyRmNvaDV0YVV0R1VfaGUwTzY1aHVSUXF2S056Mnp0YWVzWkNIYktjWE9JWDNtRFl2bW1hOHZET3ZHX204SnVZbDVZNlE2cFpvU2dfeWNUY0FGdlN2YUpUc9IBlwFBVV95cUxNZnRHT3JqWTRzQXhYbjYzSVFtaDFHWG44X3A1SmRzYTlHaTBJLU90V3hvTUJxZzh5bkpCcmR5d3EyQ3U3UnZmVDFiZUNoQWNlbEU4anQ3N2JxWjZSdXREYUpXV1p6b1R6N1dHNlJSRXBYWkpoeUtJYjVKUlZqY1F4X0UtQTljbE9NQV9DWE1VcmhHS3RSMF9B?oc=5",
+          "publisher": "Chosunbiz",
+          "date": "Mon, 28 Sep 2026",
+          "summary": "‘미공개정보이용’ 에코프로에이치엔 전 대표… 징역 1년 6개월 확정",
+          "is_report": false
         }
       ]
     },
@@ -3670,27 +3556,27 @@ window.BRIEFING_DATA = {
         "name": "자람테크놀로지",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 11420,
-        "change_val": 620,
-        "change_rate": 5.74,
-        "display_price": "11,420원",
-        "display_change": "▲ 620 (+5.74%)",
-        "status": "up",
+        "current_price": 11040,
+        "change_val": -290,
+        "change_rate": -2.56,
+        "display_price": "11,040원",
+        "display_change": "▼ 290 (-2.56%)",
+        "status": "down",
         "high_52w": 64900,
         "low_52w": 8600,
-        "volume": 30207,
-        "display_volume": "30,207주",
-        "avg_volume_20d": 53546,
+        "volume": 62030,
+        "display_volume": "62,030주",
+        "avg_volume_20d": 53268,
         "volume_surge": {
-          "ratio": 56.4,
+          "ratio": 116.4,
           "status": "normal",
-          "badge": "거래량 평이 (56.4%)",
+          "badge": "거래량 평이 (116.4%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+9,347만",
-          "institutional": "+152만",
-          "retail": "-1.1억",
+          "foreign": "-1.1억",
+          "institutional": "-42만",
+          "retail": "+1.1억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -3735,12 +3621,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '자람테크놀로지, 상반기 매출 113억…지난해 연간 실적 넘어' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[파워 e종목] 자람테크놀로지, 5G 스몰셀 시장으로 실적 개선 전망…주가 상향각?' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 620 (+5.74%) 흐름을 기록했습니다. 수급은 외국인(+9,347만), 기관(+152만, 연기금(장기 스마트머니)), 개인(-1.1억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "자람테크놀로지의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 65,
+        "reaction": "금일 주가는 ▼ 290 (-2.56%) 흐름을 기록했습니다. 수급은 외국인(-1.1억), 기관(-42만, 연기금(장기 스마트머니)), 개인(+1.1억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -45,
         "one_line_summary": "자람테크놀로지, 상반기 매출 113억…지난해 연간 실적 넘어",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -3816,27 +3702,27 @@ window.BRIEFING_DATA = {
         "name": "LS머트리얼즈",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 11750,
-        "change_val": 580,
-        "change_rate": 5.19,
-        "display_price": "11,750원",
-        "display_change": "▲ 580 (+5.19%)",
-        "status": "up",
+        "current_price": 10770,
+        "change_val": -1010,
+        "change_rate": -8.57,
+        "display_price": "10,770원",
+        "display_change": "▼ 1,010 (-8.57%)",
+        "status": "down",
         "high_52w": 32725,
         "low_52w": 8150,
-        "volume": 1568860,
-        "display_volume": "1,568,860주",
-        "avg_volume_20d": 928509,
+        "volume": 1012855,
+        "display_volume": "1,012,855주",
+        "avg_volume_20d": 928816,
         "volume_surge": {
-          "ratio": 169.0,
+          "ratio": 109.0,
           "status": "normal",
-          "badge": "거래량 평이 (169.0%)",
+          "badge": "거래량 평이 (109.0%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+24.1억",
-          "institutional": "+2,200만",
-          "retail": "-24.8억",
+          "foreign": "-2.5억",
+          "institutional": "-8.5억",
+          "retail": "+10.8억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -3850,7 +3736,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 14000,
           "display_target_price": "14,000원",
-          "upside_potential": 19.1,
+          "upside_potential": 30.0,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -3858,7 +3744,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "22원 / 1주당",
-          "yield_rate": "0.20%",
+          "yield_rate": "0.19%",
           "desc": "2026.03. 결산 배당"
         },
         "upcoming_events": [
@@ -3880,71 +3766,71 @@ window.BRIEFING_DATA = {
         "sector": "친환경·울트라커패시터"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '[서치 e종목] LS머트리얼즈, 美 전력 인프라 시장 공략…추가 수주로 주가 동력?' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[리포트 브리핑]LS머트리얼즈, '27년 주목할 턴어라운드 기업' 목표가 14,000원 - DS투자증권' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 580 (+5.19%) 흐름을 기록했습니다. 수급은 외국인(+24.1억), 기관(+2,200만, 연기금(장기 스마트머니)), 개인(-24.8억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 14,000원) 흐름입니다.",
-        "upside": "LS머트리얼즈의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 85,
-        "one_line_summary": "[서치 e종목] LS머트리얼즈, 美 전력 인프라 시장 공략…추가 수주로 주가 동력...",
+        "fact": "최근 주요 소식으로 'LS머트리얼즈, 美 AI 데이터센터용 UC 출하…실적 반등 시동' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 'LS머트리얼즈, 미국 AIDC용 UC 첫 출하…연내 추가 계약 추진' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 1,010 (-8.57%) 흐름을 기록했습니다. 수급은 외국인(-2.5억), 기관(-8.5억, 연기금(장기 스마트머니)), 개인(+10.8억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 14,000원) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -45,
+        "one_line_summary": "LS머트리얼즈, 美 AI 데이터센터용 UC 출하…실적 반등 시동",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
         {
-          "title": "[서치 e종목] LS머트리얼즈, 美 전력 인프라 시장 공략…추가 수주로 주가 동력?",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NY2haX3pTSF94dVFsT3BFZE44OVNSNm1zaU5fYWZpSHZxa0w3RUx0bm5TLUR6OGxuZzh0SmpPU3dsYUE1TUFiX3F5cEJTODdUXzd2a0g3QVg0UTk4S0pHV1MwYnFxakQ2b29j0gFvQVVfeXFMTmF3QWp4cGZKOEtOT1c1RjJxSHMtSW82VTc1bF9oeEFvUFZ3YzF3R0hxdnp1SmY1dzBYcTRTMXN4THFiNjE5WExjZUFoNzZBTjFHaEg5QldEVEhJcFBlelVXTS1BM2tSeUdHcjlqbVNz?oc=5",
-          "publisher": "데일리인베스트",
-          "date": "Fri, 16 Oct 2026",
-          "summary": "[서치 e종목] LS머트리얼즈, 美 전력 인프라 시장 공략…추가 수주로 주가 동력?",
+          "title": "LS머트리얼즈, 美 AI 데이터센터용 UC 출하…실적 반등 시동",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85SUdkLWEzY2RTa0RhOVhzcWNWbWFEbklmamhYYjlPREdmTTMybDdkWnFsaDFMa2VnUTVNTXdfWlFTT3l6OXcxZmhULXVGVGc5NU5Vc18xWmNGZnFZQXFNQ014clY?oc=5",
+          "publisher": "매일일보",
+          "date": "Wed, 02 Dec 2026",
+          "summary": "LS머트리얼즈, 美 AI 데이터센터용 UC 출하…실적 반등 시동",
           "is_report": true
         },
         {
-          "title": "[리포트 브리핑]LS머트리얼즈, '27년 주목할 턴어라운드 기업' 목표가 14,000원 - DS투자증권",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zQUN1VXBiSlFoeU42VHUzdUpsVXBRZDYtd3p3Y1hDOUF6eDNGaktSR1EzdE04SzdJZ3RlWlpUcmtOY25HS2xwZ3VObUdHVFIzNFMzaEVuTW5Ubk5k?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Tue, 24 Nov 2026",
-          "summary": "[리포트 브리핑]LS머트리얼즈, '27년 주목할 턴어라운드 기업' 목표가 14,000원 - DS투자증권",
+          "title": "LS머트리얼즈, 미국 AIDC용 UC 첫 출하…연내 추가 계약 추진",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11MWdWN2J2cW1VMElxU05oZU5ZN1NKblVpSndwXzBPZ3NoUVdIa0c3WmxlakljMGdRVjNnaXI1T1FpRnZkZDhKbXJ5TVN0YnF1SGVLcW42dWxLT0tzSXkyLXVDTjV1Skdo?oc=5",
+          "publisher": "테크월드",
+          "date": "Wed, 02 Dec 2026",
+          "summary": "LS머트리얼즈, 미국 AIDC용 UC 첫 출하…연내 추가 계약 추진",
           "is_report": true
         },
         {
-          "title": "[리포트 브리핑]LS머트리얼즈, '변곡점' Not Rated - 키움증권",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jdDRqNWhiMmotb2NYZGVPV3RqVUxsTXhLTGtUS3FCMU15R3FaRTB2dkRxclBwMWVUNFpKQkd4NHZjcG9hMmdvSTFnLU92ODYxNTJMRVBLQ0xiTzdB?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Thu, 08 Oct 2026",
-          "summary": "[리포트 브리핑]LS머트리얼즈, '변곡점' Not Rated - 키움증권",
-          "is_report": true
+          "title": "LS머트리얼즈, 美 AI 데이터센터 전력시장 공략 본격화",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnTDhQdHVTX0ZCckVrb0RRbXFzem5BcnFBV0YzREx1SjVndDZRQkQ4R0hRazJNUEszeGc1QXNLMTRKQnNJYlhhOGQ3ZDZfam03ejdyalNaNG94VjZKdG5ReThXMTdVRVlxcGhHQjZRRFNnQQ?oc=5",
+          "publisher": "에너지신문",
+          "date": "Wed, 02 Dec 2026",
+          "summary": "LS머트리얼즈, 美 AI 데이터센터 전력시장 공략 본격화",
+          "is_report": false
         },
         {
-          "title": "[장중수급포착] LS머트리얼즈, 기관 6일 연속 순매수행진... 주가 +3.44%",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZjd4cl9VMEtFOE1sNnpvQkpoMlR3cjV6MG9ud3h4SzFQWlBmWDRQS0k3X3o5ZWlzYXBybFZObzNHUWNwV0x5SW5ad09OVGVvbDdZTThhSElNWGxy?oc=5",
+          "title": "LS머트리얼즈, 美 AI 데이터센터용 UC 첫 출하",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HQk81YXNUUHhGd3VrS1dyVk5UMjZxMkk5VWdBa3RiczNYVUJhNjhMLXo4cVRydE5RX2ZsbDhLV1BXSkwzNXU2THdJQWR6UHBycXk5NVNIUjNYVDdt?oc=5",
           "publisher": "뉴스핌",
           "date": "Tue, 01 Dec 2026",
-          "summary": "[장중수급포착] LS머트리얼즈, 기관 6일 연속 순매수행진... 주가 +3.44%",
+          "summary": "LS머트리얼즈, 美 AI 데이터센터용 UC 첫 출하",
           "is_report": false
         },
         {
-          "title": "﻿LS머트리얼즈·LS일렉트릭, 차세대 전력망 안정화 시장 공략 나선다",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ON3ZCd2VTOTA3MUFsQm1KUjFBbFN4cXAxNG94Mm5UbWVlb29mODVicGRKdGgtQ1UxZHhkcU1VT3BiSUtBQWNBaEN6VDBmR3lfVTFhdVZxUTZoUVJsWTlGNVJmSE9WZHYxR1MtU09hb3M?oc=5",
-          "publisher": "비즈니스리포트",
-          "date": "Mon, 09 Nov 2026",
-          "summary": "﻿LS머트리얼즈·LS일렉트릭, 차세대 전력망 안정화 시장 공략 나선다",
+          "title": "LS머트리얼즈, 美 AI 데이터센터용 초고용량 축전지 첫 출하",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qWk9BTU93dG1iOFUwUkN6b1hOdk9JbTAtM2RUMF9tdlphaVY1eTRlOUYwZWZ6QUhzYXNIcktVbmM3dXcyNV9VOGtYczgwOWtHME1acnhJTEd0SVJDaVlsUFRPTmlCMEdpcksxV2txdXE?oc=5",
+          "publisher": "연합인포맥스",
+          "date": "Wed, 02 Dec 2026",
+          "summary": "LS머트리얼즈, 美 AI 데이터센터용 초고용량 축전지 첫 출하",
           "is_report": false
         },
         {
-          "title": "LS머트리얼즈 공모주 청약 ‘주목’...전고체 배터리 관련주는 어때?",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYMEw5OXRvRTIyc0VKbUdmWlZQVXlGRHVhUm9ib1paX0tzQVJqN2VTWUN6bnBNblJGcFczY0ZWM0lEYmFtYlo0ZTEyUEh1TW5VY3liM3ZPeGh2VlZLXzJTMw?oc=5",
-          "publisher": "theconnectmoney.com",
-          "date": "Thu, 21 May 2026",
-          "summary": "LS머트리얼즈 공모주 청약 ‘주목’...전고체 배터리 관련주는 어때?",
+          "title": "LS머트리얼즈, 美 최대 연료전지 기업에 커패시터 공급",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SekRjb1FtQWJITW5pTGhQc1ZLeHZESnNKc29jVDE3d2diNEotRkNZUFpBUWVDLTZ4VUFsbDRaUFd5cllERHJ3UnFQOXpDQV9pZkVsdnVLZlNmZElUVC1DTkVYQWRndw?oc=5",
+          "publisher": "디일렉",
+          "date": "Wed, 02 Dec 2026",
+          "summary": "LS머트리얼즈, 美 최대 연료전지 기업에 커패시터 공급",
           "is_report": false
         },
         {
-          "title": "[종목 포커스] LS머트리얼즈, AI 데이터센터로 'UC 신규 수요'…올해 흑자전환?",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nN0xXZlhBdHJYQmJ0NGVoNXpzTTFfMG9RQXZXS0lGOS1NZFNtN2xENERCa3dLVFR4bUFHR2pScUx5aDNLSkc1ZjMwN2pHS2VMdmdoSFNwMVNuczJQSWVQYVZpRVpzUFFqa01J0gFvQVVfeXFMUF9PX21XLWh5YmF0VjNjdDNQUkRWVWZud0R0U3E5NFNiSFZwbjFqSFhzakY4dUpqYmJlcVJkUG5MV3FtUFJsTnpXYmdMSmVuS0xXdTlaTkpJWWFpd0lqVXM0aEV6M0xOTmtSdWw1TThv?oc=5",
-          "publisher": "데일리인베스트",
-          "date": "Mon, 22 Jun 2026",
-          "summary": "[종목 포커스] LS머트리얼즈, AI 데이터센터로 'UC 신규 수요'…올해 흑자전환?",
+          "title": "LS머트리얼즈, 美 AI 데이터센터용 750억원 물량 공급 본격화",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tR1pfZk1EZ2NFbWRrZ09YNUJYMUM3RXRDMEVzaTRxUG0wZzh5YlgxTDBBSmREaEU2aXhLanlNSVpEdmNiUFZWWjQxWjBPVG1nQmFJYUlR?oc=5",
+          "publisher": "지디넷코리아",
+          "date": "Tue, 01 Dec 2026",
+          "summary": "LS머트리얼즈, 美 AI 데이터센터용 750억원 물량 공급 본격화",
           "is_report": false
         }
       ]
@@ -3962,27 +3848,27 @@ window.BRIEFING_DATA = {
         "name": "SOL 화장품TOP3플러스",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 16090,
-        "change_val": -170,
-        "change_rate": -1.05,
-        "display_price": "16,090원",
-        "display_change": "▼ 170 (-1.05%)",
+        "current_price": 15635,
+        "change_val": -455,
+        "change_rate": -2.83,
+        "display_price": "15,635원",
+        "display_change": "▼ 455 (-2.83%)",
         "status": "down",
         "high_52w": 21035,
-        "low_52w": 0,
-        "volume": 1218690,
-        "display_volume": "1,218,690주",
-        "avg_volume_20d": 962890,
+        "low_52w": 11930,
+        "volume": 1320617,
+        "display_volume": "1,320,617주",
+        "avg_volume_20d": 988634,
         "volume_surge": {
-          "ratio": 126.6,
+          "ratio": 133.6,
           "status": "normal",
-          "badge": "거래량 평이 (126.6%)",
+          "badge": "거래량 평이 (133.6%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+24.9억",
-          "institutional": "-24.7억",
-          "retail": "-3.0억",
+          "foreign": "-15.5억",
+          "institutional": "+26.9억",
+          "retail": "-12.0억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -4001,14 +3887,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 16136.0,
-          "nav_str": "16,136.0원",
-          "disparity_rate": -0.29,
-          "disparity_badge": "적정 수준 (-0.29%)",
+          "nav": 15686.0,
+          "nav_str": "15,686.0원",
+          "disparity_rate": -0.33,
+          "disparity_badge": "적정 수준 (-0.33%)",
           "disparity_status": "good",
-          "three_month_return": -16.19,
-          "three_month_str": "-16.19%",
-          "market_cap_str": "981억원",
+          "three_month_return": -14.76,
+          "three_month_str": "-14.76%",
+          "market_cap_str": "954억원",
           "distribution_cycle": "월분배",
           "last_dps": "15원",
           "dps_str": "지난 분배금: 15원 / 1주당 (월분배)",
@@ -4039,31 +3925,31 @@ window.BRIEFING_DATA = {
         "sector": "K-뷰티·화장품 ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '급락장인데 두 자릿수 수익률 낸 ETF?…K엔터·화장품에 자금 몰렸다 [코주부]' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '블프 타고 치솟은 화장품 ETF…주간 수익률 1위' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 170 (-1.05%) 흐름을 기록했습니다. 수급은 외국인(+24.9억), 기관(-24.7억, 연기금(장기 스마트머니)), 개인(-3.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
-        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
-        "sentiment": "neutral",
-        "sentiment_label": "중립·관망",
-        "sentiment_score": -10,
-        "one_line_summary": "급락장인데 두 자릿수 수익률 낸 ETF?…K엔터·화장품에 자금 몰렸다 [코주부]",
+        "fact": "최근 주요 소식으로 '블프 타고 치솟은 화장품 ETF…주간 수익률 1위' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '급락장인데 두 자릿수 수익률 낸 ETF?…K엔터·화장품에 자금 몰렸다 [코주부]' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 455 (-2.83%) 흐름을 기록했습니다. 수급은 외국인(-15.5억), 기관(+26.9억, 연기금(장기 스마트머니)), 개인(-12.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -35,
+        "one_line_summary": "블프 타고 치솟은 화장품 ETF…주간 수익률 1위",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
-        {
-          "title": "급락장인데 두 자릿수 수익률 낸 ETF?…K엔터·화장품에 자금 몰렸다 [코주부]",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEdXhRY1l4RjQ0SmxxSkNZN2YxYmwwa1BrTm9Rb1k1YjB5X3kwOFFDTUJpTGpkay1Ob3NkTUIwMVJUMzFJNFVsbmdrRDJPUUlZV2sxS3JfTQ?oc=5",
-          "publisher": "서울경제",
-          "date": "Sun, 29 Nov 2026",
-          "summary": "급락장인데 두 자릿수 수익률 낸 ETF?…K엔터·화장품에 자금 몰렸다 [코주부]",
-          "is_report": false
-        },
         {
           "title": "블프 타고 치솟은 화장품 ETF…주간 수익률 1위",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45YzExajZna0FZVTkzOUNCeE5ZUjExMWpXLWtqSHJ6dV9uNmVnUUR2cHRoWVFUWl9YaHdaQXhkTGlsajg5SW9MdUQxTkhoR1ctdDV1bHZ0alJORkN4YnhN?oc=5",
           "publisher": "MTN 머니투데이방송",
           "date": "Sat, 28 Nov 2026",
           "summary": "블프 타고 치솟은 화장품 ETF…주간 수익률 1위",
+          "is_report": false
+        },
+        {
+          "title": "급락장인데 두 자릿수 수익률 낸 ETF?…K엔터·화장품에 자금 몰렸다 [코주부]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EUWZ6R0c2M21wbVN4cFZrSUVLcHJQWTlaV2RRbS1wTEpTd0lIbUVNalF4TDFINXQyak5tM3lQWjFFTU14RFZxdVJsbWNLMnFzMF8yeGN3?oc=5",
+          "publisher": "서울경제",
+          "date": "Sun, 29 Nov 2026",
+          "summary": "급락장인데 두 자릿수 수익률 낸 ETF?…K엔터·화장품에 자금 몰렸다 [코주부]",
           "is_report": false
         },
         {
@@ -4075,11 +3961,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "신한운용 ‘SOL 화장품TOP3플러스’, 한 달 수익률 47%…국내 ETF 중 1위",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52WFRZTW9aVlN4enhYVGZheFRIRFlpZlJmdG1zWG1zTmtfcHJuamRCZFZkQkRqNm12cG1Jbk1GOWdXREM0UmJvcEMyZExVeTR0cUt1VjZfdm10dXJjbmhXNzYwd1o2YVpMdWZlbW12b1A1dw?oc=5",
-          "publisher": "인더스트리뉴스",
+          "title": "신한운용 \"SOL 화장품TOP3플러스 1개월 수익률 전체 1위…47.3%\"",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51NzFxNTNfRWVMTzAtTXJlZkZqSzhkYUlRQlc3cWZUb21jYWtDVGJwNUNGQjhTdVlHSjRHWXpNSDdTa0hGcFJlb3BpcEdtWTM2OEE?oc=5",
+          "publisher": "매일경제 마켓",
           "date": "Wed, 02 Sep 2026",
-          "summary": "신한운용 ‘SOL 화장품TOP3플러스’, 한 달 수익률 47%…국내 ETF 중 1위",
+          "summary": "신한운용 \"SOL 화장품TOP3플러스 1개월 수익률 전체 1위…47.3%\"",
           "is_report": false
         },
         {
@@ -4091,19 +3977,19 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "신한운용 \"SOL 화장품TOP3플러스 1개월 수익률 전체 1위…47.3%\"",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51NzFxNTNfRWVMTzAtTXJlZkZqSzhkYUlRQlc3cWZUb21jYWtDVGJwNUNGQjhTdVlHSjRHWXpNSDdTa0hGcFJlb3BpcEdtWTM2OEE?oc=5",
-          "publisher": "매일경제 마켓",
+          "title": "신한운용 ‘SOL 화장품TOP3플러스’, 한 달 수익률 47%…국내 ETF 중 1위",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52WFRZTW9aVlN4enhYVGZheFRIRFlpZlJmdG1zWG1zTmtfcHJuamRCZFZkQkRqNm12cG1Jbk1GOWdXREM0UmJvcEMyZExVeTR0cUt1VjZfdm10dXJjbmhXNzYwd1o2YVpMdWZlbW12b1A1dw?oc=5",
+          "publisher": "인더스트리뉴스",
           "date": "Wed, 02 Sep 2026",
-          "summary": "신한운용 \"SOL 화장품TOP3플러스 1개월 수익률 전체 1위…47.3%\"",
+          "summary": "신한운용 ‘SOL 화장품TOP3플러스’, 한 달 수익률 47%…국내 ETF 중 1위",
           "is_report": false
         },
         {
-          "title": "K뷰티에 화색…SOL 화장품TOP3플러스, ETF 수익률 전체 1위",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YVnc5UUhISTFfR2ZJU1hRd1FWY0lfZEZ4SlJpdjdvc1h6V18xVHY3Zk5xWVpaekl2dXJ6OVI1SGVmTDlCNEtsdUtWaW1VTXR6QjVUdkpzY1NKOU1ZNi03bzZSZVBpMlJpZlotRUgyd9IBc0FVX3lxTE1DSWVwOGdFSHZsOEZWVl9IOFU1d0JuTWhUTmtSTVF1ZkpjSGoxNHNkZTh4SkFsMEhGVjFES0hENGR2SzN4MjRqQ0k4aUNVRmwtTy1tdTFtZGNoNzNYWHI1cFJPWllYckRTNzVjWVlkdUxVWFE?oc=5",
-          "publisher": "시사저널",
-          "date": "Thu, 03 Sep 2026",
-          "summary": "K뷰티에 화색…SOL 화장품TOP3플러스, ETF 수익률 전체 1위",
+          "title": "반도체 주춤하자 ‘K뷰티’ 날았다…화장품 ETF 한달 새 40%↑",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00R0dkVF9uYjF3M0IxVUNZdUhmbUtlZERWSER3S09jYU5xZ1BoU1BQSmpQNG9nS3BsSnVkUWx1aG1hUzJXMDVUOS1LMTBsT2FEa056cTltNXJLb3A0NDF1bk1FZw?oc=5",
+          "publisher": "쿠키뉴스",
+          "date": "Tue, 24 Nov 2026",
+          "summary": "반도체 주춤하자 ‘K뷰티’ 날았다…화장품 ETF 한달 새 40%↑",
           "is_report": false
         }
       ]
@@ -4121,27 +4007,27 @@ window.BRIEFING_DATA = {
         "name": "KODEX 미국휴머노이드로봇",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 13040,
-        "change_val": -55,
-        "change_rate": -0.42,
-        "display_price": "13,040원",
-        "display_change": "▼ 55 (-0.42%)",
+        "current_price": 12780,
+        "change_val": -260,
+        "change_rate": -1.99,
+        "display_price": "12,780원",
+        "display_change": "▼ 260 (-1.99%)",
         "status": "down",
         "high_52w": 19355,
-        "low_52w": 0,
-        "volume": 1513425,
-        "display_volume": "1,513,425주",
-        "avg_volume_20d": 182526,
+        "low_52w": 11885,
+        "volume": 235421,
+        "display_volume": "235,421주",
+        "avg_volume_20d": 183542,
         "volume_surge": {
-          "ratio": 829.2,
-          "status": "surge_extreme",
-          "badge": "🚨 역대급 거래량 폭증 (829.2%)",
-          "desc": "20일 평균 대비 8.3배 대량 거래 터짐"
+          "ratio": 128.3,
+          "status": "normal",
+          "badge": "거래량 평이 (128.3%)",
+          "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+155만",
-          "institutional": "-8.4억",
-          "retail": "+6.6억",
+          "foreign": "+124만",
+          "institutional": "+6.8억",
+          "retail": "-5.0억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -4160,14 +4046,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 13048.0,
-          "nav_str": "13,048.0원",
-          "disparity_rate": -0.06,
-          "disparity_badge": "적정 수준 (-0.06%)",
-          "disparity_status": "good",
-          "three_month_return": -9.06,
-          "three_month_str": "-9.06%",
-          "market_cap_str": "2,386억원",
+          "nav": 13198.0,
+          "nav_str": "13,198.0원",
+          "disparity_rate": -3.17,
+          "disparity_badge": "저평가 기회 (-3.17%)",
+          "disparity_status": "low",
+          "three_month_return": -10.1,
+          "three_month_str": "-10.10%",
+          "market_cap_str": "2,339억원",
           "distribution_cycle": "분기/결산",
           "last_dps": "분배금 재투자",
           "dps_str": "지난 분배금: 분배금 재투자 / 1주당 (분기/결산)",
@@ -4198,25 +4084,17 @@ window.BRIEFING_DATA = {
         "sector": "글로벌 로봇·AI ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '미국 휴머노이드 로봇 투자, 자산운용사 ETF로' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '같은 피지컬AI ETF인데… 삼성 코덱스 수익률 들쭉날쭉, 왜?' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 55 (-0.42%) [🚨 역대급 거래량 폭증 (829.2%)] 흐름을 기록했습니다. 수급은 외국인(+155만), 기관(-8.4억, 연기금(장기 스마트머니)), 개인(+6.6억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "fact": "최근 주요 소식으로 '같은 피지컬AI ETF인데… 삼성 코덱스 수익률 들쭉날쭉, 왜?' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '사람처럼 걷네…휴머노이드 로봇 본 투심, ETF에 주목' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 260 (-1.99%) 흐름을 기록했습니다. 수급은 외국인(+124만), 기관(+6.8억, 연기금(장기 스마트머니)), 개인(-5.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
         "sentiment_label": "중립·관망",
-        "sentiment_score": -10,
-        "one_line_summary": "미국 휴머노이드 로봇 투자, 자산운용사 ETF로",
+        "sentiment_score": 5,
+        "one_line_summary": "같은 피지컬AI ETF인데… 삼성 코덱스 수익률 들쭉날쭉, 왜?",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
-        {
-          "title": "미국 휴머노이드 로봇 투자, 자산운용사 ETF로",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9adEVzSGNURURQQzBTUU9TRmd6NWtQZHRoYm1naTVCMlRjVDFSbFNMY1VKZGt1WDVKZnhrZTVkMDdFZGxjNGt0WmZhM3FHdmpNYjBkY0tQcjBuN2paOFMzREFHaU1SeHBGU3ZSREU0VkJ6RlJFYWh3?oc=5",
-          "publisher": "thecommoditiesnews.com",
-          "date": "Fri, 09 Jan 2026",
-          "summary": "미국 휴머노이드 로봇 투자, 자산운용사 ETF로",
-          "is_report": false
-        },
         {
           "title": "같은 피지컬AI ETF인데… 삼성 코덱스 수익률 들쭉날쭉, 왜?",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kRlZpcTlzTldzQTZlTDFkejlXdkJ4WDN2cFd2Y0RRdmNYMFRPbkZWVU12Z1dTRVhTMGdMZ2xVbzg4d3h0aHVlSy1zWTRmbWJZUlFUY21CSl9CeFJKTGluMUxGSHFqSzF6UnFsNk1iaHHSAXRBVV95cUxOcUlPUnkwLXlEdGdxWUhiOEhqV1RqTEtxZjFZNmQxWlQxckJ0NkJ2em5wRV9TeUJmYnV2cjZoMHhmQ24tMlp5S2pTenNtN3FpeWdGU21jbHo2SG5NZXdlVS1raGhoT09wbHN4angxNURNZkZKTw?oc=5",
@@ -4234,11 +4112,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "휴머노이드 기대에 로봇 ETF ‘질주’…KODEX 로봇액티브 순자산 5000억 돌파",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qdDU2Z1Y2czQ5aVd6NlpXaXA5NzlKYkdLM0ZpSWFOaGtiV3dSUURybk1RQnBZcE04bzdqRk9QTUNZZ01ONXZIZU40bnJXMTNUZ1R4aDN1VG91S09Qc09IUWtNb3htSHQzMWk0ZDVwNFVSWjg?oc=5",
-          "publisher": "마켓인",
-          "date": "Tue, 06 Jan 2026",
-          "summary": "휴머노이드 기대에 로봇 ETF ‘질주’…KODEX 로봇액티브 순자산 5000억 돌파",
+          "title": "미국 휴머노이드 로봇 투자, 자산운용사 ETF로",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9adEVzSGNURURQQzBTUU9TRmd6NWtQZHRoYm1naTVCMlRjVDFSbFNMY1VKZGt1WDVKZnhrZTVkMDdFZGxjNGt0WmZhM3FHdmpNYjBkY0tQcjBuN2paOFMzREFHaU1SeHBGU3ZSREU0VkJ6RlJFYWh3?oc=5",
+          "publisher": "CNews",
+          "date": "Fri, 09 Jan 2026",
+          "summary": "미국 휴머노이드 로봇 투자, 자산운용사 ETF로",
           "is_report": false
         },
         {
@@ -4250,6 +4128,14 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
+          "title": "휴머노이드 기대에 로봇 ETF ‘질주’…KODEX 로봇액티브 순자산 5000억 돌파",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qdDU2Z1Y2czQ5aVd6NlpXaXA5NzlKYkdLM0ZpSWFOaGtiV3dSUURybk1RQnBZcE04bzdqRk9QTUNZZ01ONXZIZU40bnJXMTNUZ1R4aDN1VG91S09Qc09IUWtNb3htSHQzMWk0ZDVwNFVSWjg?oc=5",
+          "publisher": "마켓인",
+          "date": "Tue, 06 Jan 2026",
+          "summary": "휴머노이드 기대에 로봇 ETF ‘질주’…KODEX 로봇액티브 순자산 5000억 돌파",
+          "is_report": false
+        },
+        {
           "title": "휴머노이드 ETF 수익률 1위는? [ETF 디코드]",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2LURtelZiQVNWSTduSEFJWERBZlVfT0VTUXp4aXhHeHpySkJGZXdKcTJmRzJHNC1Nc2I3dFRmSU5SUzFpNVdITG5KR2ZmRUlsczI1Um5DYnNNNk94ZFE?oc=5",
           "publisher": "스마트투데이",
@@ -4258,11 +4144,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "달아오른 로봇주, '경쟁 구도'는 심화...美 '정책수혜' vs 中 '보안우려'",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLWVaTjhiRnRKSW5TemR3a25uS1BJNlpVSmkyVC1FLWFaRDhpbXdZXzRNYURKMlFCSmFGdFEzMlRMQmVSV2YxNHQ1MHJza3dNYzlaTDE0NXVLZjZqWHFvcmhDMktYSjc0NzQ1RHRWWlRXMERBdFJKb0JGaVJHVlMtUkZBRQ?oc=5",
-          "publisher": "인베스트조선",
-          "date": "Tue, 16 Dec 2025",
-          "summary": "달아오른 로봇주, '경쟁 구도'는 심화...美 '정책수혜' vs 中 '보안우려'",
+          "title": "AI 반도체에 자금 집중… 수익률 톱10 중 9개 싹쓸이 [ETF 스퀘어]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10WlJiQUE0YmNGWHlhU09ldlVyREJlRnR2YjBDc2lQTF9vWUtDdWt3U2xKWEpRWDlXb1RxYXdUMTRkZzgwb2hNNnhOZm9LR2VZMVdUSzI3NmtUdw?oc=5",
+          "publisher": "파이낸셜뉴스",
+          "date": "Sun, 14 Jun 2026",
+          "summary": "AI 반도체에 자금 집중… 수익률 톱10 중 9개 싹쓸이 [ETF 스퀘어]",
           "is_report": false
         }
       ]
@@ -4280,27 +4166,27 @@ window.BRIEFING_DATA = {
         "name": "TIGER 미국초단기(3개월이하)국채",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 9130,
-        "change_val": -35,
-        "change_rate": -0.38,
-        "display_price": "9,130원",
-        "display_change": "▼ 35 (-0.38%)",
-        "status": "down",
+        "current_price": 9135,
+        "change_val": 5,
+        "change_rate": 0.05,
+        "display_price": "9,135원",
+        "display_change": "▲ 5 (+0.05%)",
+        "status": "up",
         "high_52w": 10770,
-        "low_52w": 0,
-        "volume": 631537,
-        "display_volume": "631,537주",
-        "avg_volume_20d": 627098,
+        "low_52w": 9085,
+        "volume": 718319,
+        "display_volume": "718,319주",
+        "avg_volume_20d": 604913,
         "volume_surge": {
-          "ratio": 100.7,
+          "ratio": 118.7,
           "status": "normal",
-          "badge": "거래량 평이 (100.7%)",
+          "badge": "거래량 평이 (118.7%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-753만",
-          "institutional": "+3.5억",
-          "retail": "-2.5억",
+          "foreign": "+815만",
+          "institutional": "+11.4억",
+          "retail": "-12.6억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -4319,14 +4205,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 9149.0,
-          "nav_str": "9,149.0원",
-          "disparity_rate": -0.21,
-          "disparity_badge": "적정 수준 (-0.21%)",
+          "nav": 9158.0,
+          "nav_str": "9,158.0원",
+          "disparity_rate": -0.25,
+          "disparity_badge": "적정 수준 (-0.25%)",
           "disparity_status": "good",
-          "three_month_return": -2.29,
-          "three_month_str": "-2.29%",
-          "market_cap_str": "4,569억원",
+          "three_month_return": -2.14,
+          "three_month_str": "-2.14%",
+          "market_cap_str": "4,571억원",
           "distribution_cycle": "월분배",
           "last_dps": "32원",
           "dps_str": "지난 분배금: 32원 / 1주당 (월분배)",
@@ -4357,25 +4243,17 @@ window.BRIEFING_DATA = {
         "sector": "미국 단기채권·달러 ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '미래에셋, 'TIGER 달러 단기자산 ETF 2종' 합산 순자산 1조원 돌파' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[머니플로우] 고금리 우려 속 미 단기국채 ETF에 한주간 1천억 몰려' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 35 (-0.38%) 흐름을 기록했습니다. 수급은 외국인(-753만), 기관(+3.5억, 연기금(장기 스마트머니)), 개인(-2.5억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
-        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
-        "sentiment": "neutral",
-        "sentiment_label": "중립·관망",
-        "sentiment_score": -10,
-        "one_line_summary": "미래에셋, 'TIGER 달러 단기자산 ETF 2종' 합산 순자산 1조원 돌파",
+        "fact": "최근 주요 소식으로 '[머니플로우] 고금리 우려 속 미 단기국채 ETF에 한주간 1천억 몰려' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '‘한국판 SGOV’ 미래에셋, ‘TIGER 미국초단기(3개월이하)국채 ETF’ 개인 누적 순매수 1000억원 돌파' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▲ 5 (+0.05%) 흐름을 기록했습니다. 수급은 외국인(+815만), 기관(+11.4억, 연기금(장기 스마트머니)), 개인(-12.6억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "TIGER 미국초단기(3개월이하)국채의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
+        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
+        "sentiment": "bull",
+        "sentiment_label": "호재 우세",
+        "sentiment_score": 50,
+        "one_line_summary": "[머니플로우] 고금리 우려 속 미 단기국채 ETF에 한주간 1천억 몰려",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
-        {
-          "title": "미래에셋, 'TIGER 달러 단기자산 ETF 2종' 합산 순자산 1조원 돌파",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00ZEpueHNVem1ISlRYU2pDWldBVjAxUVEwNzRNWWdiN2VIc19UVTBkMjEyN2JRSF80S2wzWTFTN1JWSkZwVUp6RHN6ZE9ZNHBwWS1JcXRHdGVFdElteng2cHhHSEFKMGlUQU4wNFpsYlBjWjhIVFE?oc=5",
-          "publisher": "인포스탁데일리",
-          "date": "Thu, 08 Oct 2026",
-          "summary": "미래에셋, 'TIGER 달러 단기자산 ETF 2종' 합산 순자산 1조원 돌파",
-          "is_report": false
-        },
         {
           "title": "[머니플로우] 고금리 우려 속 미 단기국채 ETF에 한주간 1천억 몰려",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4Y2ZDS0lKZWdqZHhrVF9ucjA1ZTc2R2ZsMk9zYWV6NzJaelhXY0V4c1dhX19mQTRHRDdpQjhRaGJOTDY5eDhGZHV4RTFjbWQyMm81ZTFicHN2dnPSAWBBVV95cUxNei1yVERVQ0hwYjg5UVdxSzJkVUhRUFg1TEhNQXpBbFlncGpka2NJOE9Jd1MwVzBJSTd5aVJtVVZxVEFUakE3ZmdBQlZpX09ndXBLTWZqZkF3SHpLOFNXRzg?oc=5",
@@ -4385,43 +4263,51 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "미래에셋운용, TIGER 달러 단기자산 ETF 2종 합산 순자산 1조 돌파",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoc1NlX1IyMWtlZEpuZ3Iza05jUnhaRTROZzBDdnYzTnB3VmNZdG5yVW9rd3JzX1JOSE9iOF9OWWd4SVljaUdwc2RSc3R4eTZNelBqLS12YzVvNTh5VmtzQlV3?oc=5",
-          "publisher": "아시아경제",
-          "date": "Thu, 08 Oct 2026",
-          "summary": "미래에셋운용, TIGER 달러 단기자산 ETF 2종 합산 순자산 1조 돌파",
+          "title": "‘한국판 SGOV’ 미래에셋, ‘TIGER 미국초단기(3개월이하)국채 ETF’ 개인 누적 순매수 1000억원 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WT2hqMnZYRV9UUWgtcExVV1VOYlVSQzB3Z2xXekZxUVpoU21JT2Z2T0NZdThEVFZNSkt6dDROc3pEN3p6RFhzU2ZlOGdvUDBt?oc=5",
+          "publisher": "매일경제 마켓",
+          "date": "Wed, 10 Dec 2025",
+          "summary": "‘한국판 SGOV’ 미래에셋, ‘TIGER 미국초단기(3개월이하)국채 ETF’ 개인 누적 순매수 1000억원 돌파",
           "is_report": false
         },
         {
-          "title": "미래에셋, ‘TIGER 달러 단기자산 ETF’ 2종 합산 순자산 1조원 돌파",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hcC1ZYTdiRFJsU3ZyUC1kY2xSb0U4UDR5REdpcXdJaGJTcXdBRXdXNF80aU5hT3BsNkFlcEtOSXlvQ1piaGdJX1RuVmFPa0VRSjFrSnFfNTlvQk9iQmJwR2RuRHk?oc=5",
-          "publisher": "매일일보",
-          "date": "Thu, 08 Oct 2026",
-          "summary": "미래에셋, ‘TIGER 달러 단기자산 ETF’ 2종 합산 순자산 1조원 돌파",
+          "title": "파킹형인데 한 달 새 -4%…잘못 고르면 손실[ETFvsETF]",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wQjhCSWNxeUVXMnF6NkxRSF9aV0wzS1NZUHNvX1UwVG5fTG90M3FNa1pDU3dROGJiWExJMWRxYi1jbHRrak9TTktLaEZNSW40bEFoNjExS2hfdzZxeWFxRy03ZDJYRmxJ0gFuQVVfeXFMUGVtWDc3enFUQWRVQVRobkNkaEFnUjRLMjR3Nm5yMzJaT1RrYmk5WkRYNmtVbGtOa1V0dWhDcnhKa1BXMVZSd0RYVDhubW1ndHJUUFZic05LS0hLeWxPZVBUQWFOZnV6UUtTYmJHVWc?oc=5",
+          "publisher": "머니투데이",
+          "date": "Thu, 22 Oct 2026",
+          "summary": "파킹형인데 한 달 새 -4%…잘못 고르면 손실[ETFvsETF]",
           "is_report": false
         },
         {
-          "title": "고금리 장기화 우려에 미 단기국채 ETF에 1000억 뭉칫돈",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90bkhGWVRuWkNib2I5UmJZZzd4VzVlRTdwZ2tIS1BFWlNTSTBsWlNnTTE0bmdsTzNIVlRDRjRiclViUHVqcmltNWxYUFdYaktWOEVNSldGSFdqUVVMb2hXS3VoWUlJb3cwRWpSbXdHQV9LbWs?oc=5",
-          "publisher": "마켓인",
+          "title": "미래에셋자산운용, 달러 단기채·커버드콜 ETF 동반 성장",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92aENkbmlERmpYb20zVy1ZZ2cyd0VHSnJfZmlkOGx2VndfLUNRSzhiYVV4cW9WTnJhT2xTSWNVWWRzOTJ3Rl9BYWVZUThkbmRhM0JUZXplcEdRajAtRGdVT09jRnl4RTJxRHB4TFNMWnU?oc=5",
+          "publisher": "비즈트리뷴",
+          "date": "Thu, 08 Oct 2026",
+          "summary": "미래에셋자산운용, 달러 단기채·커버드콜 ETF 동반 성장",
+          "is_report": false
+        },
+        {
+          "title": "싸다고 샀다간 '피' 본다…미국 국채 ETF '숨은 비용'",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ySmJZdEgwZUpVZTF0UE1BUHZuYW4tcWYybkZZaW1zV2JUWHIxem8yaExOLWZFSFFMc21VcWVBNWh1SHo4UVdlUU15OUNmb21NdVBMNXh3?oc=5",
+          "publisher": "중앙일보",
+          "date": "Thu, 11 Apr 2024",
+          "summary": "싸다고 샀다간 '피' 본다…미국 국채 ETF '숨은 비용'",
+          "is_report": false
+        },
+        {
+          "title": "“고금리 더 간다” 베팅한 서학개미…일주일 새 ‘이곳’에 1250억 ‘뭉칫돈’",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lVk1QR0Q3U2wxcnYxQzJxd0RrbFlFZUJtMWZfZS1pakt6R3ljWVBVc2l0SDlvVWZlT2NERDB5STF2c3VGQktwajdBQ2ZmVnFYdHlmeg?oc=5",
+          "publisher": "매일경제",
           "date": "Sat, 05 Sep 2026",
-          "summary": "고금리 장기화 우려에 미 단기국채 ETF에 1000억 뭉칫돈",
+          "summary": "“고금리 더 간다” 베팅한 서학개미…일주일 새 ‘이곳’에 1250억 ‘뭉칫돈’",
           "is_report": false
         },
         {
-          "title": "美 초단기 국채 ETF에 서학개미 뭉칫돈 몰려",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkd2WldhSFoxU0tHSHVLSU9qeW9NVGJMRngwbGZnRzNNa190emZ5cjRocGctSVY5SWJ5QmhtTUdWVnlybk5BUUlGakhsc3FBZWpPOUVqZHRTby1hSWVPMVZlblF1WDhYeDN5UkdrdnZQc25CNlg2WlAwaWx1UGUtSw?oc=5",
-          "publisher": "조선일보",
-          "date": "Fri, 11 Sep 2026",
-          "summary": "美 초단기 국채 ETF에 서학개미 뭉칫돈 몰려",
-          "is_report": false
-        },
-        {
-          "title": "미래에셋운용, '파킹형' 달러 단기채 ETF 2종에 1조 자금 유입",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNllwcFJvbDRvdDEzZ2I4WjJkMzdVc3BRS3M4NlpobGxQazRVZTlfUkp6MlZrLTZPaG1ndzdJQXRoNkt6UjZOd2hncFNuTDludHV2OHVnV3dwZlBDbFU2VTI4WFV5Z1dIZEdTVl8yYnZYQ1NOUzJQaVoxZ1NUb1NncVF6TmYwSVMz?oc=5",
-          "publisher": "글로벌이코노믹",
-          "date": "Thu, 08 Oct 2026",
-          "summary": "미래에셋운용, '파킹형' 달러 단기채 ETF 2종에 1조 자금 유입",
+          "title": "MMF 이어 초단기채까지…단기파킹형 ETF 주목도↑",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HY19iNFZWbHlJMnRtMnJuQ3BVdm1HSFhIaEpzN3YyWUFHTjVyYWpQeTVkS1FhUGxuejVSWUtEVDZoTW1JQnpmS1Q4cjFyQUZTVms5eVMxZjNlamljTlM4QzctUy1hWXF20gFuQVVfeXFMTjVwNE9qYUtFTG4yOEE3cmpnZmRUSXZQUVBVYTJrbGZON0ZVUVFVbG5GcGU1bmk2VTRGekltNUJpOUNsQWtveVRHQXZEYjZkaDdhSmE3M1NyOHJoeWJtSTJsRkJYTjg4bEliMlBrN3c?oc=5",
+          "publisher": "머니투데이",
+          "date": "Tue, 29 Apr 2025",
+          "summary": "MMF 이어 초단기채까지…단기파킹형 ETF 주목도↑",
           "is_report": false
         }
       ]
@@ -4439,27 +4325,27 @@ window.BRIEFING_DATA = {
         "name": "TIGER 차이나휴머노이드로봇",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 8245,
-        "change_val": -125,
-        "change_rate": -1.49,
-        "display_price": "8,245원",
-        "display_change": "▼ 125 (-1.49%)",
+        "current_price": 8025,
+        "change_val": -220,
+        "change_rate": -2.67,
+        "display_price": "8,025원",
+        "display_change": "▼ 220 (-2.67%)",
         "status": "down",
         "high_52w": 15035,
-        "low_52w": 0,
-        "volume": 493061,
-        "display_volume": "493,061주",
-        "avg_volume_20d": 552336,
+        "low_52w": 7335,
+        "volume": 684435,
+        "display_volume": "684,435주",
+        "avg_volume_20d": 522178,
         "volume_surge": {
-          "ratio": 89.3,
+          "ratio": 131.1,
           "status": "normal",
-          "badge": "거래량 평이 (89.3%)",
+          "badge": "거래량 평이 (131.1%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+4.6억",
-          "institutional": "-6.8억",
-          "retail": "+2.1억",
+          "foreign": "-2.6억",
+          "institutional": "+4.3억",
+          "retail": "-1.9억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -4478,14 +4364,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 8227.0,
-          "nav_str": "8,227.0원",
-          "disparity_rate": 0.22,
-          "disparity_badge": "적정 수준 (+0.22%)",
+          "nav": 8035.0,
+          "nav_str": "8,035.0원",
+          "disparity_rate": -0.12,
+          "disparity_badge": "적정 수준 (-0.12%)",
           "disparity_status": "good",
-          "three_month_return": -10.76,
-          "three_month_str": "-10.76%",
-          "market_cap_str": "2,189억원",
+          "three_month_return": -11.91,
+          "three_month_str": "-11.91%",
+          "market_cap_str": "2,131억원",
           "distribution_cycle": "분기/결산",
           "last_dps": "분배금 재투자",
           "dps_str": "지난 분배금: 분배금 재투자 / 1주당 (분기/결산)",
@@ -4516,74 +4402,17 @@ window.BRIEFING_DATA = {
         "sector": "중국 로봇·AI ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '주도주 사라진 증시 … 휴머노이드 로봇에 올라타볼까' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '-30% 찍던 '中 휴머노이드 로봇 ETF', 최근 1주일 수익률 12% 급반전' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 125 (-1.49%) 흐름을 기록했습니다. 수급은 외국인(+4.6억), 기관(-6.8억, 연기금(장기 스마트머니)), 개인(+2.1억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
-        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
-        "sentiment": "neutral",
-        "sentiment_label": "중립·관망",
-        "sentiment_score": 0,
-        "one_line_summary": "주도주 사라진 증시 … 휴머노이드 로봇에 올라타볼까",
+        "fact": "최근 주요 소식으로 'TIGER 차이나휴머노이드로봇 주가 및 시장 동향 점검' 등이 보도되며 시장의 이목이 집중되었습니다.",
+        "reaction": "금일 주가는 ▼ 220 (-2.67%) 흐름을 기록했습니다. 수급은 외국인(-2.6억), 기관(+4.3억, 연기금(장기 스마트머니)), 개인(-1.9억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -25,
+        "one_line_summary": "TIGER 차이나휴머노이드로봇 주가 및 시장 동향 점검",
         "ai_engine": "Quantitative NLP Fallback"
       },
-      "news": [
-        {
-          "title": "주도주 사라진 증시 … 휴머노이드 로봇에 올라타볼까",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KeEgxR3dOOXpmZjVySFBzMGNhd01ZUWRMTFdVQTVqR0Q2bVBYYTNMdFo4ckJ1S3ZqR2I0QjVlQXZJVkVMRlEzNnAxMVl3eU1IMGc?oc=5",
-          "publisher": "매일경제",
-          "date": "Sun, 19 Jul 2026",
-          "summary": "주도주 사라진 증시 … 휴머노이드 로봇에 올라타볼까",
-          "is_report": false
-        },
-        {
-          "title": "-30% 찍던 '中 휴머노이드 로봇 ETF', 최근 1주일 수익률 12% 급반전",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04bjZ5MURfNDlMUDhEM3R5ZXFYVTh6ZGNrTkxlNG5qNVlhN2FuTDJrYmM2R3ZyOWdzejVJV3hrVk9rNW5sNEtnRk1JakkybWl6bjVUOHhUeHJXc2pMS0tVeXFzampTZm93Vzc1eGFJUzg?oc=5",
-          "publisher": "시장경제신문",
-          "date": "Sun, 25 Oct 2026",
-          "summary": "-30% 찍던 '中 휴머노이드 로봇 ETF', 최근 1주일 수익률 12% 급반전",
-          "is_report": false
-        },
-        {
-          "title": "中 로봇 ETF '들썩'…국내 건설주도 선전",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02YzhzZDVJbERkTkxJeWZYOXNwdlpXcWF3aHRWZXdUWmpnd0IxOVBUYTBURTNCMm1udFRCUkwzUzVIWjl4LXp0cFpuUmQ3UjJYemtMU2RnX05qZw?oc=5",
-          "publisher": "한국경제",
-          "date": "Sun, 25 Oct 2026",
-          "summary": "中 로봇 ETF '들썩'…국내 건설주도 선전",
-          "is_report": false
-        },
-        {
-          "title": "[ETF 열전] 수익률은 中로봇, 거래는 인버스…엇갈린 ETF 시장",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DaHFWZ3FhNHBVc0MyajRHUEdlbG5vUUppckl1TFhwcUV1cXJkS2FLcWozcENzRFpLdFZQUHNsMTRUNmxSdTBQYm9wVVVSb1k5MGs0YjFsaTVkQUJibGhwOTN0T3NnOHNsSXpqQWxGMA?oc=5",
-          "publisher": "뉴스웍스",
-          "date": "Mon, 26 Oct 2026",
-          "summary": "[ETF 열전] 수익률은 中로봇, 거래는 인버스…엇갈린 ETF 시장",
-          "is_report": false
-        },
-        {
-          "title": "로봇ETF, 단기·중장기 수익률 이것따라 갈렸다[ETFvsETF]",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1POW93VmIzM2QwT180R010WTNqQlVQSnpQajliS0ZGZXNsa0RMMWhPRXc2T19OekVSdk90Nk5JXzF1ZUNsQTFRWEx2dU9sMUFvVlBYOUJWa1l1RFBjTjVPdzMzb1BDNUZT0gFuQVVfeXFMTmE2X2dDcVN1b0hvcGlwYUdnbU5hT1VVVnRneU5BcWhBWTZtTUhKc3hhOGtILXdMY09abHgyUVJ0aGp4N2p4aWdORHlpQlhRc0Z2X3VuWV9yS1luYVl0UndVRTBjM1RFTE5lN29ocmc?oc=5",
-          "publisher": "머니투데이",
-          "date": "Thu, 14 May 2026",
-          "summary": "로봇ETF, 단기·중장기 수익률 이것따라 갈렸다[ETFvsETF]",
-          "is_report": false
-        },
-        {
-          "title": "사람처럼 걷네…휴머노이드 로봇 본 투심, ETF에 주목",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BeVRQX0VGUTF3dlpEeC1NVHVJbGxRS1hJWlpfZ3BGZW5FSnFBbG9uaEN5bkZFUEVxMkdvUmx3RUo0eG93TmFiUVdMajNLR0hHNnl4bEplSVV0bVloZDlSOFZ6ZXlKLTZ3dW9ja1RR0gFzQVVfeXFMTm4zcnV0emN0U1k5dW04MEpLQVR5WDE4MS1DcnpsblBFTGRYNWNGbkh4TjJZUTZYR0kyY09sZ2hOY1JwWnY1QW0yVDRJYnl5MktaUFRGSHM5dUJJSEg2UFhZdkxEQzR0QkVLV3lzWVRfYTk2TQ?oc=5",
-          "publisher": "한국일보",
-          "date": "Fri, 09 Jan 2026",
-          "summary": "사람처럼 걷네…휴머노이드 로봇 본 투심, ETF에 주목",
-          "is_report": false
-        },
-        {
-          "title": "피지컬 AI 시대…‘TIGER 휴머노이드로봇 ETF’ 순자산 9000억 돌파",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91ektoaXJ2ZExHV3h2cTAzLVpGbm9Salg0dm9HU25rbXlqVV9sa3JPSm5BeHl4ZHJLZjVDUFRsXzVZMnlXZjZyOWloNlBQTVBYOVZYbnI0dExvcHhUTEdpWTVpaUlyX0RHdkZWS1ZGRy1VczZNdXdZ?oc=5",
-          "publisher": "한국경제TV",
-          "date": "Thu, 22 Jan 2026",
-          "summary": "피지컬 AI 시대…‘TIGER 휴머노이드로봇 ETF’ 순자산 9000억 돌파",
-          "is_report": false
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "137610",
@@ -4598,27 +4427,27 @@ window.BRIEFING_DATA = {
         "name": "TIGER 농산물선물Enhanced(H)",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 5280,
-        "change_val": 0,
-        "change_rate": 0.0,
-        "display_price": "5,280원",
-        "display_change": "0 (0.00%)",
-        "status": "same",
+        "current_price": 5230,
+        "change_val": -50,
+        "change_rate": -0.95,
+        "display_price": "5,230원",
+        "display_change": "▼ 50 (-0.95%)",
+        "status": "down",
         "high_52w": 6120,
-        "low_52w": 0,
-        "volume": 3467,
-        "display_volume": "3,467주",
-        "avg_volume_20d": 6010,
+        "low_52w": 4920,
+        "volume": 2966,
+        "display_volume": "2,966주",
+        "avg_volume_20d": 5961,
         "volume_surge": {
-          "ratio": 57.7,
-          "status": "normal",
-          "badge": "거래량 평이 (57.7%)",
-          "desc": "평균 수준 유지"
+          "ratio": 49.8,
+          "status": "low",
+          "badge": "거래량 한산 (49.8%)",
+          "desc": "평균 대비 거래량 감소"
         },
         "investor_flow": {
           "foreign": "0",
-          "institutional": "+491만",
-          "retail": "-491만",
+          "institutional": "+111만",
+          "retail": "-111만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -4637,14 +4466,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 5303.0,
-          "nav_str": "5,303.0원",
-          "disparity_rate": -0.43,
-          "disparity_badge": "적정 수준 (-0.43%)",
+          "nav": 5245.0,
+          "nav_str": "5,245.0원",
+          "disparity_rate": -0.29,
+          "disparity_badge": "적정 수준 (-0.29%)",
           "disparity_status": "good",
-          "three_month_return": -12.15,
-          "three_month_str": "-12.15%",
-          "market_cap_str": "116억원",
+          "three_month_return": -12.44,
+          "three_month_str": "-12.44%",
+          "market_cap_str": "115억원",
           "distribution_cycle": "결산",
           "last_dps": "분배금 없음",
           "dps_str": "지난 분배금: 분배금 없음 / 1주당 (결산)",
@@ -4675,8 +4504,8 @@ window.BRIEFING_DATA = {
         "sector": "원자재·농산물 ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '“호르무즈 막히자 수익률 치솟았다”…요즘 ETF 시장은 원유·농산물이 접수 [원자재로 살아남기]' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '이란전·고유가 겹쳐 곡물값 치솟자, 농산물 선물 ETF 강세' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 0 (0.00%) 흐름을 기록했습니다. 수급은 외국인(0), 기관(+491만, 연기금(장기 스마트머니)), 개인(-491만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "fact": "최근 주요 소식으로 '“호르무즈 막히자 수익률 치솟았다”…요즘 ETF 시장은 원유·농산물이 접수 [원자재로 살아남기]' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '전쟁에 희비 엇갈린 원자재 ETF…원유·농산물 ‘급등’ vs 금·은 ‘약세’' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 50 (-0.95%) 흐름을 기록했습니다. 수급은 외국인(0), 기관(+111만, 연기금(장기 스마트머니)), 개인(-111만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
         "upside": "TIGER 농산물선물Enhanced(H)의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
         "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
         "sentiment": "bull",
@@ -4695,14 +4524,6 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "이란전·고유가 겹쳐 곡물값 치솟자, 농산물 선물 ETF 강세",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmlBSEZkSVM3RVV6SUp6czZjNk81VFpZdzhXSlNabjlmZkVSN1BsRXJ4dW9aTG9ObkZxaS13RmtLNlFBSXN3R2dqVHBCQktOM204dDg2TmwyQ3dtNmZXeUNPMmdFUmxseGhZT3EzQ1Y4RklNLUtsekFPOEwzTG1LTw?oc=5",
-          "publisher": "조선일보",
-          "date": "Tue, 08 Sep 2026",
-          "summary": "이란전·고유가 겹쳐 곡물값 치솟자, 농산물 선물 ETF 강세",
-          "is_report": false
-        },
-        {
           "title": "전쟁에 희비 엇갈린 원자재 ETF…원유·농산물 ‘급등’ vs 금·은 ‘약세’",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOOWZjYzVXT0Y0ZFZmTllINEVqZWRBc18ybFZXNlpWaVVwcVNSc2xZTl9tbk5aRTV0OERkQTVXb0JSa2FhTGRQaHNKV21JX25hNldrcVpzMkxRR05pU2UtNlRZbGRDZzVQbXZrUGRlak56TVU?oc=5",
           "publisher": "마켓인",
@@ -4711,19 +4532,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "원유·농산물↑ 금·은 ↓…전쟁에 희비 갈린 원자재 ETF - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wVDlQNkNLaW9Wd0lEdTd4ZC1LQS1oOVdWRUZNUGZ3bFBxRDNlandISWtYYm10UlhhdENlVFc4NlI3a21uWkUtYU9QX2VOMHVtSVVKaUNFMFo5eTN6WkdNd29PN0JwRkdw0gFuQVVfeXFMUFg2SGVWekFBUnI2MXl5XzE2elQ4Z2pXeXhST0szcXVoekctNGlKMmd3UnF6UFIwd21ndURLbXlScjYxeVd6a052NS1tZFByaGtkQldIeDVzam5nOGMxN2RzOGRCcFZ3UGNLbXg3c0E?oc=5",
-          "publisher": "머니투데이",
-          "date": "Thu, 26 Mar 2026",
-          "summary": "원유·농산물↑ 금·은 ↓…전쟁에 희비 갈린 원자재 ETF - 머니투데이",
-          "is_report": false
-        },
-        {
-          "title": "중동 리스크에 '원자재 슈퍼사이클'…원유·곡물 ETF 질주",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyMEs0UG1pejRsSGFRZkRFSzJrNGpqdW9vVnQtUWdmMk95eWtMYm1zOTRndjFESlNFX0tzcDVEbEJ1azMtX1JYdkVvMjgzUGxrdXlCcW5jQW5KU2d1R3JFTdIBeEFVX3lxTFA2T25sN1REdnlPQmx4NERyTTRaZ3pyajl2dF8zcnJET2ZjMGZrYVhkZ1ZTajJubXZpNXExWkNMTXdpbDdCUTd3cElOdDQ5aXJRNWc4aXBuWmQ5azdsOGFNampqdTlVVzJZWWZYNzAwQWtNZ0FkcnFJdw?oc=5",
-          "publisher": "뉴시스",
-          "date": "Mon, 21 Sep 2026",
-          "summary": "중동 리스크에 '원자재 슈퍼사이클'…원유·곡물 ETF 질주",
+          "title": "[ETF 리그테이블] [2026년 3분기] 미-이란 긴장에 유가 급등…삼성·미래 원유 ETF 30%대",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XRFNjLXV1ZDJ2VWdGMU5FYnFpRGVXaF9xcFFJZnhjR3M4RFlmYmlETEMzbmdCNC0ybFhBcXNLazB4NFFqRExnTkZXdWFWNTQ?oc=5",
+          "publisher": "딜사이트",
+          "date": "Mon, 12 Oct 2026",
+          "summary": "[ETF 리그테이블] [2026년 3분기] 미-이란 긴장에 유가 급등…삼성·미래 원유 ETF 30%대",
           "is_report": false
         },
         {
@@ -4735,11 +4548,27 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "ETF 한달 수익률 원자재·중국 강세…원유 15% 1위",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FS2ZYSlFhcktDcXptb3d6dGotcXg0RlB0QjNOX0VlTGpWZlU3QnlpSGFTdkE5VnIyb3N0OXdTRWxHa1ZkUkFFNi1iS3dmdmk3cHhMMno4dmRwdUhLLW4xdG9aTzhnWWgydE5uaXN3MNIBc0FVX3lxTFBoOTFzVGRyMndjQmhra1VaNDJyd3IzLTJVcTAwUngtQXg3Sk1aNVQ3YzdkTkJjbnQ4QVhOeVBRTUJpWjVpXzFXQ3E4MEhuTjktRTg0SVlBR19RZ2JzR2VMZkx2U3Noa3g2TGxNbVNGQ19hSlU?oc=5",
-          "publisher": "화이트페이퍼",
-          "date": "Tue, 04 Aug 2026",
-          "summary": "ETF 한달 수익률 원자재·중국 강세…원유 15% 1위",
+          "title": "[ETF 리그테이블][2026년 3분기] 미-이란 긴장에 유가 급등…삼성·미래 원유 ETF 30%대↑",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0RHdMSXJHUm5FY0dlS3dPYUxTbjVHeWppaEJRZzJYY203LUFIb1FfMEoyWERjN291dWdwSnJkSTIxcHhkaUx4eEp4QlRkS3pDYThpZ2Y4QTh3QQ?oc=5",
+          "publisher": "블로그",
+          "date": "Mon, 12 Oct 2026",
+          "summary": "[ETF 리그테이블][2026년 3분기] 미-이란 긴장에 유가 급등…삼성·미래 원유 ETF 30%대↑",
+          "is_report": false
+        },
+        {
+          "title": "[7월 ETF 결산] ㊤ 곱버스가 휩쓴 한 달···일반형은 원자재·배당 웃었다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4b1Zaa0FzNDRIQXRSNW1tRk5iaEFCaXRsdUozc1ZBcllPZlRCeE5Yam1pZEV2LXd3RW9ScDlqR1VfMklPSmthSktKMnQ4Yi1zejk4LWU4RzBHbklaaWszQWNVdVZxTml5dFJZWDRudVZKN3PSAXdBVV95cUxPQmcxal9LR1JBTTJTMFdodVJ5dlh2R0JTVjUwMVJqVjhRTUlXSkFaWkx3Vml5V3YwcW56QXd1R3BoTGVlUlNWNFFMVmRRczBqZWctdmlsWC1VT1l5b3UwUzZ1UmoxeExsUFlvckVpV1dhcF9HRGpVOA?oc=5",
+          "publisher": "여성경제신문",
+          "date": "Mon, 03 Aug 2026",
+          "summary": "[7월 ETF 결산] ㊤ 곱버스가 휩쓴 한 달···일반형은 원자재·배당 웃었다",
+          "is_report": false
+        },
+        {
+          "title": "기후 관련 투자상품에 ‘뭉칫돈’…투자 난도 높고 예측 불허",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01UE5Za3I2OHFTdHN4OVR6YmZhVWlldkhnWldQaHlDdFVjelVsN2dGVjQtT1ljZHJ5V2RRMldrd05KUHVJckVBc0oyc1pvRmw1b0l3Zk16eVBVdw?oc=5",
+          "publisher": "한국경제",
+          "date": "Sun, 05 May 2024",
+          "summary": "기후 관련 투자상품에 ‘뭉칫돈’…투자 난도 높고 예측 불허",
           "is_report": false
         }
       ]
@@ -4757,27 +4586,27 @@ window.BRIEFING_DATA = {
         "name": "TIGER 구리실물",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 13370,
-        "change_val": -10,
-        "change_rate": -0.07,
-        "display_price": "13,370원",
-        "display_change": "▼ 10 (-0.07%)",
+        "current_price": 13050,
+        "change_val": -320,
+        "change_rate": -2.39,
+        "display_price": "13,050원",
+        "display_change": "▼ 320 (-2.39%)",
         "status": "down",
         "high_52w": 17930,
-        "low_52w": 0,
-        "volume": 45102,
-        "display_volume": "45,102주",
-        "avg_volume_20d": 56621,
+        "low_52w": 12985,
+        "volume": 29590,
+        "display_volume": "29,590주",
+        "avg_volume_20d": 53496,
         "volume_surge": {
-          "ratio": 79.7,
+          "ratio": 55.3,
           "status": "normal",
-          "badge": "거래량 평이 (79.7%)",
+          "badge": "거래량 평이 (55.3%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-1,792만",
-          "institutional": "-1.0억",
-          "retail": "+1.2억",
+          "foreign": "-1,124만",
+          "institutional": "+2,172만",
+          "retail": "-1,048만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -4796,14 +4625,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 13339.0,
-          "nav_str": "13,339.0원",
-          "disparity_rate": 0.23,
-          "disparity_badge": "적정 수준 (+0.23%)",
-          "disparity_status": "good",
-          "three_month_return": -16.4,
-          "three_month_str": "-16.40%",
-          "market_cap_str": "1,213억원",
+          "nav": 13326.0,
+          "nav_str": "13,326.0원",
+          "disparity_rate": -2.07,
+          "disparity_badge": "저평가 기회 (-2.07%)",
+          "disparity_status": "low",
+          "three_month_return": -16.54,
+          "three_month_str": "-16.54%",
+          "market_cap_str": "1,184억원",
           "distribution_cycle": "결산",
           "last_dps": "분배금 없음",
           "dps_str": "지난 분배금: 분배금 없음 / 1주당 (결산)",
@@ -4834,17 +4663,33 @@ window.BRIEFING_DATA = {
         "sector": "원자재·구리실물 ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '“금·은·동 현물 ETF 다 갖췄다”…미래에셋, ‘은액티브 ETF’ 상장' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '같은 구리 ETF인데 1개월 수익률 3%대0%… 격차 벌어진 이유는?' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 10 (-0.07%) 흐름을 기록했습니다. 수급은 외국인(-1,792만), 기관(-1.0억, 연기금(장기 스마트머니)), 개인(+1.2억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "fact": "최근 주요 소식으로 '50% 급등한 구리값, 나도 전선주 사볼까?' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '같은 구리 ETF인데 1개월 수익률 3%대0%… 격차 벌어진 이유는?' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 320 (-2.39%) 흐름을 기록했습니다. 수급은 외국인(-1,124만), 기관(+2,172만, 연기금(장기 스마트머니)), 개인(-1,048만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
         "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
         "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
         "sentiment": "bear",
         "sentiment_label": "리스크 주의",
-        "sentiment_score": -60,
-        "one_line_summary": "“금·은·동 현물 ETF 다 갖췄다”…미래에셋, ‘은액티브 ETF’ 상장",
+        "sentiment_score": -25,
+        "one_line_summary": "50% 급등한 구리값, 나도 전선주 사볼까?",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
+        {
+          "title": "50% 급등한 구리값, 나도 전선주 사볼까?",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6bGxlN1NIdUV1Ty1aLVRvTFZrb3RuOFFCa1dxZm5DaC1yS3JmdXdJbVlvMERpRnM0QlhLNGY0dktZRVpsQl9iVTMxYW1HNTN0YU91eWJZaDA?oc=5",
+          "publisher": "네이버페이 머니스토리",
+          "date": "Mon, 24 Aug 2026",
+          "summary": "50% 급등한 구리값, 나도 전선주 사볼까?",
+          "is_report": false
+        },
+        {
+          "title": "같은 구리 ETF인데 1개월 수익률 3%대0%… 격차 벌어진 이유는?",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3N3RCNFhlM2ZYcFQxLUVSeWZlWXNaTmRzb0p1LUdhTmF4SENRY1RsNGNnMjkxZGZuWm5hWFl4ZFRYT2dUVzA0TGN2eEpxTHF5MXVKZW5vU2d1VXE4YkhhMFFjUjhfanp1?oc=5",
+          "publisher": "머니투데이",
+          "date": "Mon, 17 Aug 2026",
+          "summary": "같은 구리 ETF인데 1개월 수익률 3%대0%… 격차 벌어진 이유는?",
+          "is_report": false
+        },
         {
           "title": "“금·은·동 현물 ETF 다 갖췄다”…미래에셋, ‘은액티브 ETF’ 상장",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UcXlOZUlIVl9JRmtsRjNIX2Fqang0azgyWnVJOG56MVhnSm1HeDgyOEhydk5Kc0RJTUNyYVZoS01FSGREVk1UeFd5Wkp5cjhPYlE?oc=5",
@@ -4854,51 +4699,35 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "같은 구리 ETF인데 1개월 수익률 3%대0%… 격차 벌어진 이유는?",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3N3RCNFhlM2ZYcFQxLUVSeWZlWXNaTmRzb0p1LUdhTmF4SENRY1RsNGNnMjkxZGZuWm5hWFl4ZFRYT2dUVzA0TGN2eEpxTHF5MXVKZW5vU2d1VXE4YkhhMFFjUjhfanp10gFuQVVfeXFMTjZyVnhTa1lQYWh6elVNT0Y4QU9rOE1WbzVRN2RoNXh6OWQySXRkUng4QVluMVBhR0pfVk4tQTFLLTBJdEhBczluVUFha01hMkhWNUJWd1FjVExfaFQ2aGR0S2VrQWRuTUFWYVZLbGc?oc=5",
-          "publisher": "머니투데이",
-          "date": "Mon, 17 Aug 2026",
-          "summary": "같은 구리 ETF인데 1개월 수익률 3%대0%… 격차 벌어진 이유는?",
-          "is_report": false
-        },
-        {
-          "title": "AI시대 구리 몸값 폭등…ETF 괴리율 10% 육박 “투자주의보”",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1namIxSW5tQjRkSFpwczd1aVdLblYyTklheGVFZjNvdTIzbVFMdkNoNEtTdHpPRWpMWnQ5andHY3d2MFp2NWhSbFJZSTQ0dTlnYUJuMV9R?oc=5",
-          "publisher": "중앙일보",
-          "date": "Wed, 29 May 2024",
-          "summary": "AI시대 구리 몸값 폭등…ETF 괴리율 10% 육박 “투자주의보”",
-          "is_report": false
-        },
-        {
-          "title": "'블루 웨이브'로 AI인프라 우려 커지자 '닥터 코퍼' 구리주 하락",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10NWhCelRuN2JNTG1ET1F3TWU4cUJ3eFB5bmRPNVpQUUFiT01hMGRXekZER1VJWEp4clI3cEh0dGpScW8xWHE0TkQwdmtieEZZaFRjS1dBcEFGNVnSAWBBVV95cUxQVlJxLVo1eVdKV2xpTVVETGdDUWdHNWprZWRKTTZMX0hTRUxLUHlkMVJDb0lFSkpKeFo4UEpoNVdqbnZzUDB4cjFXaHFDWENPQUNtaTEyQVFwQUxyVzNDN2I?oc=5",
-          "publisher": "연합뉴스",
-          "date": "Sun, 22 Nov 2026",
-          "summary": "'블루 웨이브'로 AI인프라 우려 커지자 '닥터 코퍼' 구리주 하락",
-          "is_report": false
-        },
-        {
-          "title": "동반 급락한 원자재 ETF…“금, 조정 때마다 사 모아라” [S머니+]",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtcXFXRkoxa2ZWNTNFdFk0TndEUGpvNkxDZHdsVF9QN2U2U1diN3VES1hENGN0N3JzeTJFbjN3NkUxRWx2T0xWcWs0eUY1UUpIaXfSAVNBVV95cUxQN0FwWWtxUE5tOWpJM3FXQXRRVDJvU3pUWWxqdzNsUU5qUWZqLWpudjBuUnYtdHptaUl2dlFPWXlFb2tjbERaTEFYNXNPUkpIR1dsNA?oc=5",
+          "title": "출렁이는 구리 가격…변동성 경고음 커진다",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KbHlaaVljOXo4bjlJaWk1NnpxV1JSRGFqNkxwdXBiTTZSbEVldFVHd1UxZ3IxMndfbDV3OFFub2RPSVhZOUFEa3RBa2ktbDJqOVHSAVNBVV95cUxQZWEzWlFhLWVNaXVSdWc4Vl9tdGZYQXllOXFxWnZCUlZKVFdsblJOUzdlbjJUYUlnN05YaldwVENBWEQ5RUVfOTM5Ym1LQnZob3o4cw?oc=5",
           "publisher": "서울경제",
-          "date": "Fri, 20 Nov 2026",
-          "summary": "동반 급락한 원자재 ETF…“금, 조정 때마다 사 모아라” [S머니+]",
+          "date": "Wed, 04 Feb 2026",
+          "summary": "출렁이는 구리 가격…변동성 경고음 커진다",
           "is_report": false
         },
         {
-          "title": "“투자자만 울컥하겠네”…역대 최다 기록한 ETF 괴리율, 무슨 일?",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PRWlGU0ZQbjNOa2tOM3djQmpuS0doSmd4RWUtYndYdVpWb1VVOU5raWcyYXZiYzBpdGJhbFd2Mk94R01OWXN1Q1d6NE5GOXptX3c?oc=5",
-          "publisher": "매일경제 마켓",
-          "date": "Thu, 08 Oct 2026",
-          "summary": "“투자자만 울컥하겠네”…역대 최다 기록한 ETF 괴리율, 무슨 일?",
+          "title": "美사재기·칠레광산 파업에 구리 가격 치솟자 ETF 수익률도 점프",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SQmhrRjNwc2w0YVRHUElQRlhuUlNIT3VhbEVRSDhPUmcyb2ZuclJKSnRmcmdzOEZXc3lMTzZJaWNlSXBBd3p1NkRTaFdSV2huWXFTWkxpVm9INzDSAWBBVV95cUxNUHFzTWc0UGRLdS1pa09IUkRKa0pfbVRrNmx2V3NWVjlyMDdJek8xcGRoU2tTRXVmMXl4Ujh3cGc5OTIxQUk2dDVweEhiaXBiYlo3d2Z6a3kyX2FLZlV5MlI?oc=5",
+          "publisher": "연합뉴스",
+          "date": "Thu, 08 Jan 2026",
+          "summary": "美사재기·칠레광산 파업에 구리 가격 치솟자 ETF 수익률도 점프",
           "is_report": false
         },
         {
-          "title": "금 '사자'·구리 '팔자'… 똑같이 -20%인데 엇갈린 ETF",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tVlBYeHRSVjdzRUpReU9NRkNUeWNod1NfMWdITzh6ZFE3R3A3U0FldEdQV2FKSUVNZURjZmZmZXUzYVR5alQ4OWdyeTYzUS1hTFoxOHV2LXBMazRsX1dNNHRaMWswaEhq0gFuQVVfeXFMT1o2X3pTeXhTbUFSZWpqODdIdjZmZnlOUXlIZmJUMHpvNW1JVUJVRlU4ZDhwaVpVeHFrTGhvNnYtZWdpVWJQNWd6NVFFbnByWXlPRm1lNkVoYlB1TGhtQUV6NzZzR3NWaTQwQ3N3d1E?oc=5",
-          "publisher": "머니투데이",
-          "date": "Thu, 26 Nov 2026",
-          "summary": "금 '사자'·구리 '팔자'… 똑같이 -20%인데 엇갈린 ETF",
+          "title": "구릿값 한 달 새 40% 뛰자…전선·비철금속株 줄줄이 강세",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHTllPNTNMelAzQ0VCOTZyN3NLX3ZJNzdZekN2RnNSR1V6STFXLXY1MXF0U0I1MGVzelRhczg0ZHJtZFZmVzJCR1dUMnh0bm8xZTNpdkk2N25Lem8?oc=5",
+          "publisher": "에너지경제신문",
+          "date": "Tue, 30 Dec 2025",
+          "summary": "구릿값 한 달 새 40% 뛰자…전선·비철금속株 줄줄이 강세",
+          "is_report": false
+        },
+        {
+          "title": "경기 안 좋아도 오른다…‘닥터 코퍼’ 구리, 가격 급등 이유는",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk1QbWNVcFYwUWRfVGoycm9kbUhsUGo1RGRwTlZYWno4b0FSbWFhUVM1Y3MtUW5CS0JIbzREc01ubFBIbTJRcXlpNU5KWFZFRmR2QnhSaFlnY25oMnRXcEIweVZFbUhSZE9xSk9uOEMzNWFlWTB5M2lpNDhkNDVKSA?oc=5",
+          "publisher": "조선일보",
+          "date": "Mon, 22 Dec 2025",
+          "summary": "경기 안 좋아도 오른다…‘닥터 코퍼’ 구리, 가격 급등 이유는",
           "is_report": false
         }
       ]
@@ -4916,27 +4745,27 @@ window.BRIEFING_DATA = {
         "name": "TIGER 코스닥150",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 12775,
-        "change_val": 425,
-        "change_rate": 3.44,
-        "display_price": "12,775원",
-        "display_change": "▲ 425 (+3.44%)",
-        "status": "up",
+        "current_price": 11850,
+        "change_val": -925,
+        "change_rate": -7.24,
+        "display_price": "11,850원",
+        "display_change": "▼ 925 (-7.24%)",
+        "status": "down",
         "high_52w": 22130,
-        "low_52w": 0,
-        "volume": 6570284,
-        "display_volume": "6,570,284주",
-        "avg_volume_20d": 10164724,
+        "low_52w": 10310,
+        "volume": 11062742,
+        "display_volume": "11,062,742주",
+        "avg_volume_20d": 9933114,
         "volume_surge": {
-          "ratio": 64.6,
+          "ratio": 111.4,
           "status": "normal",
-          "badge": "거래량 평이 (64.6%)",
+          "badge": "거래량 평이 (111.4%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-26.1억",
-          "institutional": "+23.6억",
-          "retail": "-5.5억",
+          "foreign": "+16.5억",
+          "institutional": "-6.0억",
+          "retail": "-3.7억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -4955,14 +4784,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 12772.0,
-          "nav_str": "12,772.0원",
-          "disparity_rate": 0.02,
-          "disparity_badge": "적정 수준 (+0.02%)",
+          "nav": 11864.0,
+          "nav_str": "11,864.0원",
+          "disparity_rate": -0.12,
+          "disparity_badge": "적정 수준 (-0.12%)",
           "disparity_status": "good",
-          "three_month_return": -11.18,
-          "three_month_str": "-11.18%",
-          "market_cap_str": "13,393억원",
+          "three_month_return": -5.93,
+          "three_month_str": "-5.93%",
+          "market_cap_str": "12,416억원",
           "distribution_cycle": "분기분배",
           "last_dps": "25원",
           "dps_str": "지난 분배금: 25원 / 1주당 (분기분배)",
@@ -4994,12 +4823,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '[위클리 ETF] 10月 1주차, ‘TIGER 코스닥150 레버리지’ 수익률 톱 15.72%...코스닥·2차전지 강세' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '바닥인 줄 알고 3000억 줍줍했더니…돈 번 ETF 0개 '쇼크'' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 425 (+3.44%) 흐름을 기록했습니다. 수급은 외국인(-26.1억), 기관(+23.6억, 연기금(장기 스마트머니)), 개인(-5.5억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "TIGER 코스닥150의 실적 개선 기대감 및 주요 수급 주체의 순매수 유입이 추가 상승 모멘텀을 지지하고 있습니다.",
-        "downside": "단기 주가 반등에 따른 차익 실현 매물 출회 및 글로벌 거시경제 변동성을 점검할 필요가 있습니다.",
-        "sentiment": "bull",
-        "sentiment_label": "호재 우세",
-        "sentiment_score": 25,
+        "reaction": "금일 주가는 ▼ 925 (-7.24%) 흐름을 기록했습니다. 수급은 외국인(+16.5억), 기관(-6.0억, 연기금(장기 스마트머니)), 개인(-3.7억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -25,
         "one_line_summary": "[위클리 ETF] 10月 1주차, ‘TIGER 코스닥150 레버리지’ 수익률 톱 ...",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -5075,27 +4904,27 @@ window.BRIEFING_DATA = {
         "name": "TIGER 2차전지테마",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 16085,
-        "change_val": 510,
-        "change_rate": 3.27,
-        "display_price": "16,085원",
-        "display_change": "▲ 510 (+3.27%)",
-        "status": "up",
+        "current_price": 15305,
+        "change_val": -780,
+        "change_rate": -4.85,
+        "display_price": "15,305원",
+        "display_change": "▼ 780 (-4.85%)",
+        "status": "down",
         "high_52w": 28500,
-        "low_52w": 0,
-        "volume": 336888,
-        "display_volume": "336,888주",
-        "avg_volume_20d": 447279,
+        "low_52w": 13525,
+        "volume": 1618904,
+        "display_volume": "1,618,904주",
+        "avg_volume_20d": 489883,
         "volume_surge": {
-          "ratio": 75.3,
-          "status": "normal",
-          "badge": "거래량 평이 (75.3%)",
-          "desc": "평균 수준 유지"
+          "ratio": 330.5,
+          "status": "surge",
+          "badge": "💥 거래량 급증 (330.5%)",
+          "desc": "20일 평균 대비 3.3배 유입"
         },
         "investor_flow": {
-          "foreign": "+4,393만",
-          "institutional": "-5.6억",
-          "retail": "+1.2억",
+          "foreign": "+38.4억",
+          "institutional": "-37.1억",
+          "retail": "-1.2억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -5114,14 +4943,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 16156.0,
-          "nav_str": "16,156.0원",
-          "disparity_rate": -0.44,
-          "disparity_badge": "적정 수준 (-0.44%)",
+          "nav": 15339.0,
+          "nav_str": "15,339.0원",
+          "disparity_rate": -0.22,
+          "disparity_badge": "적정 수준 (-0.22%)",
           "disparity_status": "good",
-          "three_month_return": -15.47,
-          "three_month_str": "-15.47%",
-          "market_cap_str": "8,123억원",
+          "three_month_return": -15.07,
+          "three_month_str": "-15.07%",
+          "market_cap_str": "7,714억원",
           "distribution_cycle": "결산",
           "last_dps": "분배금 재투자",
           "dps_str": "지난 분배금: 분배금 재투자 / 1주당 (결산)",
@@ -5153,12 +4982,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '[ETF 시황] 우주항공·양자 ETF 날았다…2차전지 레버리지는 12% 급락' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[월간 ETF] 8月, 반도체 쏠림 완화되나 ‘TIGER 2차전지TOP10레버리지’ 월간 수익률 톱...화장품 ETF도 강세 보여' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 510 (+3.27%) 흐름을 기록했습니다. 수급은 외국인(+4,393만), 기관(-5.6억, 연기금(장기 스마트머니)), 개인(+1.2억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
-        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
-        "sentiment": "neutral",
-        "sentiment_label": "중립·관망",
-        "sentiment_score": 15,
+        "reaction": "금일 주가는 ▼ 780 (-4.85%) [💥 거래량 급증 (330.5%)] 흐름을 기록했습니다. 수급은 외국인(+38.4억), 기관(-37.1억, 연기금(장기 스마트머니)), 개인(-1.2억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -35,
         "one_line_summary": "[ETF 시황] 우주항공·양자 ETF 날았다…2차전지 레버리지는 12% 급락",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -5180,11 +5009,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "ETF 수익률 상위권 파고든 이차전지…반등 이끈 핵심 동력은",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53TVJsaDBjV3poSmJnVU9XaXUxOV8yTno3bV9qMlJuc05BczB3Nkp0c2lEUXMxYTFVM0gyVGdoUXFfanRrRFJac3JBclhlRnZRTWpaVjVhYkZNR3VYMHJDdUpn?oc=5",
+          "title": "급락장 속 더 크게 꺾인 2차전지株…반등 열쇠는 `이것`",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ITUtGa3R0RzF4S2dtWEhHNHJRMFhCZ3JYcXhoZWRjeHJMWEZYd2dZa05ZNURkZDNvQlJiRE0tazZCak9STE1nRDQ0Z0VyeWtZeEhpdFpDelpTMjB0c0E2LUhR?oc=5",
           "publisher": "매일신문",
-          "date": "Wed, 14 Oct 2026",
-          "summary": "ETF 수익률 상위권 파고든 이차전지…반등 이끈 핵심 동력은",
+          "date": "Mon, 26 Oct 2026",
+          "summary": "급락장 속 더 크게 꺾인 2차전지株…반등 열쇠는 `이것`",
           "is_report": false
         },
         {
@@ -5212,11 +5041,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "한달새 수익률 11%대 ↑… 재충전 시작하는 이차전지 ETF",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44X2JSVGJId1FKUE9DbHEwZVVHS3Fmdmt1aFhuME5DdjBCUlNmNnlxUGxZT1U1N1R0ejZlMTBQMUlhSmkzRnJLZFIwRFY5TzNyVWR2cy0yNUtieV9CaXVaaVpxdlViWTZN0gFuQVVfeXFMUFBYWldsUVZ3dmppckdNZXRSUlNRMzVud2hVMlh5bHlfcUlKbGFvSDl5NUgtQnRjRGtrSUszVFFCLU45TzlxV0d6cmFteVdlQjI5M2NZUUdQWW4tNjRGVDg1cjloZlB3YlAyeVRrSHc?oc=5",
-          "publisher": "머니투데이",
-          "date": "Tue, 14 Apr 2026",
-          "summary": "한달새 수익률 11%대 ↑… 재충전 시작하는 이차전지 ETF",
+          "title": "'잊혀진 테마' 2차전지의 귀환…ESS 타고 투자심리 회복",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAycjdGcnNmR21DWjVBT1hyNTZvQURnS2wwaDFvZHFoekVzRFdNZGRzYV9SM2k1MkRoWEk2U0w3bXhvVDlJYjZ1X0FzMzdIYW5QZmc1VFZCbWc5Y1dDOXFJbVNOa0lZd3hp?oc=5",
+          "publisher": "www.ebn.co.kr",
+          "date": "Mon, 07 Sep 2026",
+          "summary": "'잊혀진 테마' 2차전지의 귀환…ESS 타고 투자심리 회복",
           "is_report": false
         }
       ]
@@ -5234,27 +5063,27 @@ window.BRIEFING_DATA = {
         "name": "KODEX 미국S&P500",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 21975,
-        "change_val": -15,
-        "change_rate": -0.07,
-        "display_price": "21,975원",
-        "display_change": "▼ 15 (-0.07%)",
+        "current_price": 21750,
+        "change_val": -225,
+        "change_rate": -1.02,
+        "display_price": "21,750원",
+        "display_change": "▼ 225 (-1.02%)",
         "status": "down",
         "high_52w": 26440,
-        "low_52w": 0,
-        "volume": 19883035,
-        "display_volume": "19,883,035주",
-        "avg_volume_20d": 23182733,
+        "low_52w": 21205,
+        "volume": 19639666,
+        "display_volume": "19,639,666주",
+        "avg_volume_20d": 23370892,
         "volume_surge": {
-          "ratio": 85.8,
+          "ratio": 84.0,
           "status": "normal",
-          "badge": "거래량 평이 (85.8%)",
+          "badge": "거래량 평이 (84.0%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-9.9억",
-          "institutional": "-78.2억",
-          "retail": "+87.4억",
+          "foreign": "+16.3억",
+          "institutional": "-128.9억",
+          "retail": "+109.4억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -5273,14 +5102,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 22010.0,
-          "nav_str": "22,010.0원",
-          "disparity_rate": -0.16,
-          "disparity_badge": "적정 수준 (-0.16%)",
-          "disparity_status": "good",
-          "three_month_return": -5.96,
-          "three_month_str": "-5.96%",
-          "market_cap_str": "103,480억원",
+          "nav": 22042.0,
+          "nav_str": "22,042.0원",
+          "disparity_rate": -1.32,
+          "disparity_badge": "저평가 기회 (-1.32%)",
+          "disparity_status": "low",
+          "three_month_return": -5.97,
+          "three_month_str": "-5.97%",
+          "market_cap_str": "102,769억원",
           "distribution_cycle": "분기분배",
           "last_dps": "65원",
           "dps_str": "지난 분배금: 65원 / 1주당 (분기분배)",
@@ -5311,13 +5140,13 @@ window.BRIEFING_DATA = {
         "sector": "미국 대형주·S&P500 ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 'KODEX 미국S&P500 ETF, 올 들어 개인순매수 3조 원 돌파' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '삼성자산운용, 'KODEX 미국S&P500' 연초 이후 개인순매수 3조 유입' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 15 (-0.07%) 흐름을 기록했습니다. 수급은 외국인(-9.9억), 기관(-78.2억, 연기금(장기 스마트머니)), 개인(+87.4억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "fact": "최근 주요 소식으로 'KODEX 미국S&P500 ETF, 올 들어 개인순매수 3조 원 돌파' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '\"美 증시 흔들려도 S&P500은 산다\"…TIGER·KODEX에 8.5조 몰린 개인 By EBN' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 225 (-1.02%) 흐름을 기록했습니다. 수급은 외국인(+16.3억), 기관(-128.9억, 연기금(장기 스마트머니)), 개인(+109.4억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
         "sentiment_label": "중립·관망",
-        "sentiment_score": -10,
+        "sentiment_score": 20,
         "one_line_summary": "KODEX 미국S&P500 ETF, 올 들어 개인순매수 3조 원 돌파",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -5331,19 +5160,19 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "삼성자산운용, 'KODEX 미국S&P500' 연초 이후 개인순매수 3조 유입",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55cTV2ckU1eENITzZheUphOGZnR2ZjV0c2a2wxMXNnOWFkS0t6R0EtaDNfTWQteDF0M2d2NGxNZExLQ0RYNmk4Rk1WemNTS3lhTDJhVmQyWDNTazkt?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Thu, 19 Nov 2026",
-          "summary": "삼성자산운용, 'KODEX 미국S&P500' 연초 이후 개인순매수 3조 유입",
-          "is_report": false
-        },
-        {
           "title": "\"美 증시 흔들려도 S&P500은 산다\"…TIGER·KODEX에 8.5조 몰린 개인 By EBN",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FU29ISVdrdzRMcndKY2VBRTZYa181dDRyUW00QmJQMXozbDliVVkzS1c3V19oY3h6YlptNUI4WGZIc1NqWHNtRlRRN1h6RVdPYTdGcUI5eER4WjFCTlRXRXBzMGkzc2FISFpoMW1QbEo?oc=5",
           "publisher": "Investing.com 한국어",
           "date": "Thu, 19 Nov 2026",
           "summary": "\"美 증시 흔들려도 S&P500은 산다\"…TIGER·KODEX에 8.5조 몰린 개인 By EBN",
+          "is_report": false
+        },
+        {
+          "title": "삼성자산운용, 'KODEX 미국S&P500' 연초 이후 개인순매수 3조 유입",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55cTV2ckU1eENITzZheUphOGZnR2ZjV0c2a2wxMXNnOWFkS0t6R0EtaDNfTWQteDF0M2d2NGxNZExLQ0RYNmk4Rk1WemNTS3lhTDJhVmQyWDNTazkt?oc=5",
+          "publisher": "뉴스핌",
+          "date": "Thu, 19 Nov 2026",
+          "summary": "삼성자산운용, 'KODEX 미국S&P500' 연초 이후 개인순매수 3조 유입",
           "is_report": false
         },
         {
@@ -5393,27 +5222,27 @@ window.BRIEFING_DATA = {
         "name": "KODEX 미국나스닥100",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 24000,
-        "change_val": 110,
-        "change_rate": 0.46,
-        "display_price": "24,000원",
-        "display_change": "▲ 110 (+0.46%)",
-        "status": "up",
+        "current_price": 23560,
+        "change_val": -440,
+        "change_rate": -1.83,
+        "display_price": "23,560원",
+        "display_change": "▼ 440 (-1.83%)",
+        "status": "down",
         "high_52w": 31275,
-        "low_52w": 0,
-        "volume": 21733697,
-        "display_volume": "21,733,697주",
-        "avg_volume_20d": 20389204,
+        "low_52w": 22735,
+        "volume": 20358529,
+        "display_volume": "20,358,529주",
+        "avg_volume_20d": 20589261,
         "volume_surge": {
-          "ratio": 106.6,
+          "ratio": 98.9,
           "status": "normal",
-          "badge": "거래량 평이 (106.6%)",
+          "badge": "거래량 평이 (98.9%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+13.5억",
-          "institutional": "-96.4억",
-          "retail": "+81.2억",
+          "foreign": "+17.1억",
+          "institutional": "-100.7억",
+          "retail": "+83.0억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -5432,14 +5261,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 23926.0,
-          "nav_str": "23,926.0원",
-          "disparity_rate": 0.31,
-          "disparity_badge": "적정 수준 (+0.31%)",
-          "disparity_status": "good",
-          "three_month_return": -8.7,
-          "three_month_str": "-8.70%",
-          "market_cap_str": "94,296억원",
+          "nav": 24157.0,
+          "nav_str": "24,157.0원",
+          "disparity_rate": -2.47,
+          "disparity_badge": "저평가 기회 (-2.47%)",
+          "disparity_status": "low",
+          "three_month_return": -8.17,
+          "three_month_str": "-8.17%",
+          "market_cap_str": "92,709억원",
           "distribution_cycle": "분기분배",
           "last_dps": "40원",
           "dps_str": "지난 분배금: 40원 / 1주당 (분기분배)",
@@ -5470,25 +5299,17 @@ window.BRIEFING_DATA = {
         "sector": "미국 빅테크·나스닥 ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 'KODEX 미국나스닥100 2.56% 하락…빅테크 변동성과 환율 동시 반영' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 ''KODEX 미국나스닥100미국채혼합50' ETF, 10일 상장' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 110 (+0.46%) 흐름을 기록했습니다. 수급은 외국인(+13.5억), 기관(-96.4억, 연기금(장기 스마트머니)), 개인(+81.2억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
-        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
-        "sentiment": "neutral",
-        "sentiment_label": "중립·관망",
-        "sentiment_score": -10,
-        "one_line_summary": "KODEX 미국나스닥100 2.56% 하락…빅테크 변동성과 환율 동시 반영",
+        "fact": "최근 주요 소식으로 ''KODEX 미국나스닥100미국채혼합50' ETF, 10일 상장' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '\"美기술주·단기채권 절반씩\"…'KODEX 미국나스닥100미국채혼합50' 상장' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 440 (-1.83%) 흐름을 기록했습니다. 수급은 외국인(+17.1억), 기관(-100.7억, 연기금(장기 스마트머니)), 개인(+83.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
+        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
+        "sentiment": "bear",
+        "sentiment_label": "리스크 주의",
+        "sentiment_score": -25,
+        "one_line_summary": "'KODEX 미국나스닥100미국채혼합50' ETF, 10일 상장",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
-        {
-          "title": "KODEX 미국나스닥100 2.56% 하락…빅테크 변동성과 환율 동시 반영",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE81WnJubGdIQmtiZXA0b0xJSEpPbW1UX2d3SFdwZlhsNUM4NTdta0pOcDRzalZRUzNKalJabVg1LVVUVV9KdnhzbG95UlJYSDhLU0hPdnYxUERUWnp4SUV1MXV0cVNtX1ViM3MtSGt4Tkt4d9IBckFVX3lxTE81WnJubGdIQmtiZXA0b0xJSEpPbW1UX2d3SFdwZlhsNUM4NTdta0pOcDRzalZRUzNKalJabVg1LVVUVV9KdnhzbG95UlJYSDhLU0hPdnYxUERUWnp4SUV1MXV0cVNtX1ViM3MtSGt4Tkt4dw?oc=5",
-          "publisher": "잡포스트",
-          "date": "Wed, 02 Dec 2026",
-          "summary": "KODEX 미국나스닥100 2.56% 하락…빅테크 변동성과 환율 동시 반영",
-          "is_report": false
-        },
         {
           "title": "'KODEX 미국나스닥100미국채혼합50' ETF, 10일 상장",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qYkhGcjVFNXBPOXhieWZWc0JpQld2eUxZNFhWZTJOcDJhZ0c2eDVoQmx2emhGY1lFQTRmbm9sXzZvbno3Sjk2eHdDYzB1YkpZbEp3aG5BUHhUVEpTMkVPMlZNZ0p5ell30gFuQVVfeXFMTVFlRUpUTUhEWl9wN250bDlHRHhXcUxTX2xsdkpnWVhSeWttOEZLcFFzTy00aU5jNS01VFdrUnh0RHd0V2JHV05mMUdYSmxTNFVzMmMzVEN1M2dVWVBDX1V3UEVnQnBnRW9uaHJOY2c?oc=5",
@@ -5522,19 +5343,27 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "삼성운용, KODEX미국나스닥100미국채혼합50 ETF 출시",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KR0ltcnpOd21yT2NXMWdzSHg5aThjNk1tTlZlei1CUkZHbmJTSkc0MkRxOGtETVVrdE1XTER0OThHZzhqWnlqMDl4R2JkN2hIdWREbkJOTV9FREo4VmNV?oc=5",
+          "title": "삼성운용, KODEX미국나스닥100 10조원 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5id0RkdEVzdG5FQ1NBTlRpbGlFZk54d0lmdVNkT0lGcjZJd3pQN1VBbUdCOXBmRTZaR2dLSnZSMHpHOV8waDd6RmVWMl9PdzBmT1pvbkgwOXdEZHFEbkxV?oc=5",
           "publisher": "스마트투데이",
-          "date": "Mon, 09 Nov 2026",
-          "summary": "삼성운용, KODEX미국나스닥100미국채혼합50 ETF 출시",
+          "date": "Thu, 15 Oct 2026",
+          "summary": "삼성운용, KODEX미국나스닥100 10조원 돌파",
           "is_report": false
         },
         {
-          "title": "삼성운용, 'KODEX 미국나스닥100미국채혼합50' ETF 내일 상장",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55SjkxbTFFb09fSXpvYmRWMG1jZlNyVUpYRXphbHZ1ZTdSdzZoRTdzQmdkc0RGb0lFTk5xaFlaOVBkbW0xeXloMHZCRXN2T0VqTEE1ZF9JT0xQOW1TcTJOMtIBeEFVX3lxTE1Nb05nUG9MYVdsZWF3MmFsaEpsTFV2bWNzUk1FZWZSZ3k5alpfVW1wYndZS2pvSWhYM25YckFkMzd1dWpZZGc5YWkyY3VJZ002RFg0ZnFjZUFqUmZtOWgtM0lBV1Bkemo0U1NtaFQyZ21nTE85M2lGZA?oc=5",
-          "publisher": "뉴시스",
-          "date": "Mon, 09 Nov 2026",
-          "summary": "삼성운용, 'KODEX 미국나스닥100미국채혼합50' ETF 내일 상장",
+          "title": "KODEX 미국나스닥100, 순자산 10조원 돌파…상장 ETF 중 최단기",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xZGdHZnZYaFBUbEZDQjl6V2ZvNTIwQ3dUeXZMZ21Hc25FTnZOMTJqMm50U0Uxak4waTZJOGhnRnJjSXJyRmNoeFZlRUROSlZKaUhtc1B6WFRkTGRITUdicm5TSHpRczJKbGRDNzVMbGx2Zw?oc=5",
+          "publisher": "인더스트리뉴스",
+          "date": "Thu, 15 Oct 2026",
+          "summary": "KODEX 미국나스닥100, 순자산 10조원 돌파…상장 ETF 중 최단기",
+          "is_report": false
+        },
+        {
+          "title": "삼성자산운용, KODEX 미국나스닥100 순자산 10조 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MWlNxVXgtVEJHU3RWRHgzTkRJQlRTZ3RYVXVGU0lWeXJKNkVZWkdOWTJoNEJCWkI3MUNRY0VVaS1JV1pfWVZ2Y3JfcDJ1SGdINHJ2SldWMDFXN1gz?oc=5",
+          "publisher": "뉴스핌",
+          "date": "Thu, 15 Oct 2026",
+          "summary": "삼성자산운용, KODEX 미국나스닥100 순자산 10조 돌파",
           "is_report": false
         }
       ]
@@ -5552,27 +5381,27 @@ window.BRIEFING_DATA = {
         "name": "SK리츠",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 4795,
-        "change_val": 5,
-        "change_rate": 0.1,
-        "display_price": "4,795원",
-        "display_change": "▲ 5 (+0.10%)",
+        "current_price": 4870,
+        "change_val": 55,
+        "change_rate": 1.14,
+        "display_price": "4,870원",
+        "display_change": "▲ 55 (+1.14%)",
         "status": "up",
         "high_52w": 7200,
-        "low_52w": 0,
-        "volume": 189578,
-        "display_volume": "189,578주",
-        "avg_volume_20d": 169021,
+        "low_52w": 4490,
+        "volume": 172465,
+        "display_volume": "172,465주",
+        "avg_volume_20d": 170276,
         "volume_surge": {
-          "ratio": 112.2,
+          "ratio": 101.3,
           "status": "normal",
-          "badge": "거래량 평이 (112.2%)",
+          "badge": "거래량 평이 (101.3%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+5,665만",
-          "institutional": "-1.3억",
-          "retail": "+742만",
+          "foreign": "+2.1억",
+          "institutional": "-1.8억",
+          "retail": "-1.3억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -5586,7 +5415,7 @@ window.BRIEFING_DATA = {
           "opinion": "투자의견 매수 (4.00)",
           "target_price": 6933,
           "display_target_price": "6,933원",
-          "upside_potential": 44.6,
+          "upside_potential": 42.4,
           "analyst_count": 0
         },
         "earnings_history": [],
@@ -5594,7 +5423,7 @@ window.BRIEFING_DATA = {
         "dividend_info": {
           "has_dividend": true,
           "dps_str": "274원 / 1주당",
-          "yield_rate": "5.72%",
+          "yield_rate": "5.69%",
           "desc": "2026.06. 결산 배당"
         },
         "upcoming_events": [
@@ -5617,7 +5446,7 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '[리츠 실적 모니터] [SK리츠] 내년 1.2조 차환 대기…금리 방어 시험대' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '[리츠 실적 모니터] [SK리츠] 서린빌딩 임대료 인상…분기 배당 72원 추진 : 네이버 블로그' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 5 (+0.10%) 흐름을 기록했습니다. 수급은 외국인(+5,665만), 기관(-1.3억, 연기금(장기 스마트머니)), 개인(+742만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 6,933원) 흐름입니다.",
+        "reaction": "금일 주가는 ▲ 55 (+1.14%) 흐름을 기록했습니다. 수급은 외국인(+2.1억), 기관(-1.8억, 연기금(장기 스마트머니)), 개인(-1.3억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (4.00) (목표주가: 6,933원) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
@@ -5652,12 +5481,12 @@ window.BRIEFING_DATA = {
           "is_report": true
         },
         {
-          "title": "[리츠 실적 모니터] [SK리츠] 내년 1.2조 차환 대기…금리 방어 시험대 : 네이버 블로그",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeGt2aUhEdDdIc2NhaU5DdHRQZFhya2lVTFQ5c0ZGUlItTWVmMFI0V3VMV2hIYXdvS0lTMnRxSkNMdjdYWkNjZDZoVGwtcWZxT0JuQmJ0cHU1U0NtZUY1ZHg4NVVLRlg1NzFHdDJ1UjhMaWVzYkJzVjFjdTN0SlB1U0tJVnkyUTJwRWNhdW1lSQ?oc=5",
-          "publisher": "Naver Blog",
-          "date": "Sat, 14 Nov 2026",
-          "summary": "[리츠 실적 모니터] [SK리츠] 내년 1.2조 차환 대기…금리 방어 시험대 : 네이버 블로그",
-          "is_report": true
+          "title": "SK리츠, 주유소 매각률 13%…내년 담보대출 3938억 만기",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9teHJMbV96Uk8yaFBKS1JzaDFvX2U5REJkT2FxbnF3NGZmblR3ajF3TFAwU1UySjBhSHM5bkNwU1lYbmdMN0VYVW5tVWNGOTBLYjZ5SDV0SlV6U04zWHNzSVQ3NTZhT1FGbEYtSQ?oc=5",
+          "publisher": "스페셜경제",
+          "date": "Mon, 30 Nov 2026",
+          "summary": "SK리츠, 주유소 매각률 13%…내년 담보대출 3938억 만기",
+          "is_report": false
         },
         {
           "title": "5조 몸집 SK리츠, 공모채 시장 복귀…1000억 조달 나선다 [fn마켓워치]",
@@ -5668,11 +5497,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "SK리츠, 오버행 부담 해소…자산 편입·배당 매력 부각-NH",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xNHRvZDA0SXdxUmJ5SHVFQlRZN25iaXFjcjlkTTVYS0p3Z1NhY2I5U1BMSl8tZ3VGRDFUTHU3ZXliSVJVSENHUmt5OV9JV1RZMFFxdHh5SmJKQVl4S3N1NThpSzFxLWk3cVVFcmp1Y1A2M3c?oc=5",
-          "publisher": "마켓인",
-          "date": "Thu, 26 Feb 2026",
-          "summary": "SK리츠, 오버행 부담 해소…자산 편입·배당 매력 부각-NH",
+          "title": "금리 인하 기대에 리츠株 들썩…SK리츠 오르고 롯데리츠 내렸다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HMzl6NHRQR05qRnNLUy0tLUQ5aVowdzgtSGJlaGhLUGstSGxrZTNWcHZ6d0xNdkhJeWZEekVadnJVaXN5U2lFcXRwWGhCSFNUMHFIaWxTa2FQNHZxRkJaUHAtM0xLakpQa0d2OUlOYTBuUDDSAXdBVV95cUxQdEJtZlJvZ1NyUU5QaFJaeGJXVlluYnBmRjJSdWg5aGNsbFZfM0lkSkloZ0JQeDNBb21jdkl1ck5uVV8tbTUxeG9PQjNlZ2ZvQ0Fxb0piUG9lN1l0bWN4YW5lc2hsR1ZNb0VVdDBScTZwMUltcFVJTQ?oc=5",
+          "publisher": "핀포인트뉴스",
+          "date": "Mon, 09 Nov 2026",
+          "summary": "금리 인하 기대에 리츠株 들썩…SK리츠 오르고 롯데리츠 내렸다",
           "is_report": false
         },
         {
@@ -5698,27 +5527,27 @@ window.BRIEFING_DATA = {
         "name": "ACE KRX금현물",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 21725,
-        "change_val": 325,
-        "change_rate": 1.52,
-        "display_price": "21,725원",
-        "display_change": "▲ 325 (+1.52%)",
-        "status": "up",
+        "current_price": 21565,
+        "change_val": -160,
+        "change_rate": -0.74,
+        "display_price": "21,565원",
+        "display_change": "▼ 160 (-0.74%)",
+        "status": "down",
         "high_52w": 37890,
-        "low_52w": 0,
-        "volume": 805980,
-        "display_volume": "805,980주",
-        "avg_volume_20d": 1073930,
+        "low_52w": 20980,
+        "volume": 902428,
+        "display_volume": "902,428주",
+        "avg_volume_20d": 1077281,
         "volume_surge": {
-          "ratio": 75.0,
+          "ratio": 83.8,
           "status": "normal",
-          "badge": "거래량 평이 (75.0%)",
+          "badge": "거래량 평이 (83.8%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-7.5억",
-          "institutional": "-11.6억",
-          "retail": "+18.4억",
+          "foreign": "+2.7억",
+          "institutional": "-28.4억",
+          "retail": "+13.0억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -5737,14 +5566,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 21714.0,
-          "nav_str": "21,714.0원",
-          "disparity_rate": 0.05,
-          "disparity_badge": "적정 수준 (+0.05%)",
+          "nav": 21628.0,
+          "nav_str": "21,628.0원",
+          "disparity_rate": -0.29,
+          "disparity_badge": "적정 수준 (-0.29%)",
           "disparity_status": "good",
-          "three_month_return": -19.65,
-          "three_month_str": "-19.65%",
-          "market_cap_str": "32,457억원",
+          "three_month_return": -20.0,
+          "three_month_str": "-20.00%",
+          "market_cap_str": "32,153억원",
           "distribution_cycle": "결산",
           "last_dps": "분배금 없음",
           "dps_str": "지난 분배금: 분배금 없음 / 1주당 (결산)",
@@ -5776,12 +5605,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '물가 불안에도 금값 하락…ACE KRX금현물 석 달 새 27% 빠져' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '금 ETF, 올 고점 대비 42.5% 뚝…“바닥론에도 금리·유동성 더 지켜봐야”' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 325 (+1.52%) 흐름을 기록했습니다. 수급은 외국인(-7.5억), 기관(-11.6억, 연기금(장기 스마트머니)), 개인(+18.4억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "reaction": "금일 주가는 ▼ 160 (-0.74%) 흐름을 기록했습니다. 수급은 외국인(+2.7억), 기관(-28.4억, 연기금(장기 스마트머니)), 개인(+13.0억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
         "sentiment_label": "중립·관망",
-        "sentiment_score": 5,
+        "sentiment_score": 10,
         "one_line_summary": "물가 불안에도 금값 하락…ACE KRX금현물 석 달 새 27% 빠져",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -5827,19 +5656,19 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "ACE KRX금현물 ETF, 연초 이후 개인순매수 2000억 돌파",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51clFteDRrcGFUWUhTZXBaenlCX09hYk1jYmQtN1NOOUduMndqWnFOTWttRmlocHJnUWRLMV9ld3N2ZENIbS1WTVJMaWlXWHlhN092RlN1dDJvdm9JWTZCc9IBeEFVX3lxTE5USTB6MkFJMWNxN3VRSjRKSDUwRlQ3cG84UHhQMHR0YnhyZkpucEl6VjNvbkQyOVJMa1NHbXA3WlRQV2pWanU0VFZlVGdFcEdFOGVXMFJGWloyNENiY2dBSzRqdUJjZkhWRFZtZkpZTVU3RC05UkVVcw?oc=5",
-          "publisher": "뉴시스",
+          "title": "한투운용, 'ACE KRX금현물' ETF 연초 이후 개인 순매수 2000억 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jQjdOSjd2R18yblVXNmVRS0dGVktoSW1sWURxLUlkUjBialQzNjlYaTlIbjNWZ1NEQXBjNzlqdUM0bktlRWtLems0emx2OGxZcTdJdkk4WjEtZw?oc=5",
+          "publisher": "한국경제",
           "date": "Tue, 25 Aug 2026",
-          "summary": "ACE KRX금현물 ETF, 연초 이후 개인순매수 2000억 돌파",
+          "summary": "한투운용, 'ACE KRX금현물' ETF 연초 이후 개인 순매수 2000억 돌파",
           "is_report": false
         },
         {
-          "title": "한투운용, ‘ACE KRX금현물 ETF’ 연초 이후 개인 순매수 2000억원 돌파",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xOXZkMUFyZGRvNG9ENUZOUEtIMDh6Z1ZxNzRzbjhGenJTeTRIOUdzM0lCME1vSldEeGNwbkVVSlROd0o3dGhfMG5PMVN0WkZWUnB3bW9HRGRwWjZGREI4eVUySFM?oc=5",
-          "publisher": "매일일보",
+          "title": "한투운용, ACE KRX금현물 ETF 연초 이후 개인순매수 2천억 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvUFp1bzlyeHlsMWtvdm5WeXdIZEp4d3RlNXpUMXl3em5vWHNPWTJzdVFfN09UR2FTbWp1V21Ma1RlWmVqeVB2NDliQ0RIRjZmZEpRSVdFN3ZHYTU2NEV6RQ?oc=5",
+          "publisher": "아시아경제",
           "date": "Tue, 25 Aug 2026",
-          "summary": "한투운용, ‘ACE KRX금현물 ETF’ 연초 이후 개인 순매수 2000억원 돌파",
+          "summary": "한투운용, ACE KRX금현물 ETF 연초 이후 개인순매수 2천억 돌파",
           "is_report": false
         }
       ]
@@ -5857,27 +5686,27 @@ window.BRIEFING_DATA = {
         "name": "ACE 글로벌자율주행액티브",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 9595,
-        "change_val": -30,
-        "change_rate": -0.31,
-        "display_price": "9,595원",
-        "display_change": "▼ 30 (-0.31%)",
+        "current_price": 9425,
+        "change_val": -170,
+        "change_rate": -1.77,
+        "display_price": "9,425원",
+        "display_change": "▼ 170 (-1.77%)",
         "status": "down",
         "high_52w": 15375,
-        "low_52w": 0,
-        "volume": 33241,
-        "display_volume": "33,241주",
-        "avg_volume_20d": 152791,
+        "low_52w": 8775,
+        "volume": 39892,
+        "display_volume": "39,892주",
+        "avg_volume_20d": 149380,
         "volume_surge": {
-          "ratio": 21.8,
+          "ratio": 26.7,
           "status": "low",
-          "badge": "거래량 한산 (21.8%)",
+          "badge": "거래량 한산 (26.7%)",
           "desc": "평균 대비 거래량 감소"
         },
         "investor_flow": {
-          "foreign": "-102만",
-          "institutional": "-2.4억",
-          "retail": "+2.4억",
+          "foreign": "-37만",
+          "institutional": "+2.3억",
+          "retail": "-2.3억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -5896,14 +5725,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 9575.0,
-          "nav_str": "9,575.0원",
-          "disparity_rate": 0.21,
-          "disparity_badge": "적정 수준 (+0.21%)",
-          "disparity_status": "good",
-          "three_month_return": -15.79,
-          "three_month_str": "-15.79%",
-          "market_cap_str": "216억원",
+          "nav": 9484.0,
+          "nav_str": "9,484.0원",
+          "disparity_rate": -0.62,
+          "disparity_badge": "저평가 기회 (-0.62%)",
+          "disparity_status": "low",
+          "three_month_return": -16.49,
+          "three_month_str": "-16.49%",
+          "market_cap_str": "212억원",
           "distribution_cycle": "분기분배",
           "last_dps": "20원",
           "dps_str": "지난 분배금: 20원 / 1주당 (분기분배)",
@@ -5934,13 +5763,13 @@ window.BRIEFING_DATA = {
         "sector": "자율주행·모빌리티 ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 ''피지컬 AI', 자율주행서 로봇·밸류체인으로…ETF경쟁 2라운드 돌입' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '한투운용, ‘G2전기차&자율주행’→‘글로벌자율주행’ ETF명 변경' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 30 (-0.31%) 흐름을 기록했습니다. 수급은 외국인(-102만), 기관(-2.4억, 연기금(장기 스마트머니)), 개인(+2.4억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "fact": "최근 주요 소식으로 ''피지컬 AI', 자율주행서 로봇·밸류체인으로…ETF경쟁 2라운드 돌입' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 ''ACE 글로벌자율주행액티브 ETF' 새 이름 달고 자율주행 집중투자' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▼ 170 (-1.77%) 흐름을 기록했습니다. 수급은 외국인(-37만), 기관(+2.3억, 연기금(장기 스마트머니)), 개인(-2.3억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
         "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
         "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
         "sentiment": "bear",
         "sentiment_label": "리스크 주의",
-        "sentiment_score": -30,
+        "sentiment_score": -25,
         "one_line_summary": "'피지컬 AI', 자율주행서 로봇·밸류체인으로…ETF경쟁 2라운드 돌입",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -5954,27 +5783,19 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "한투운용, ‘G2전기차&자율주행’→‘글로벌자율주행’ ETF명 변경",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UREJGQmRNcjZrSjJYaS1zWm9pVnEzajlUZFBqME1Gd0VnWUVfdHBya3N5Y1FTN0RYZHJ1RW5NZE1GZU5fVWlYRnR6aG5HR2lOWlZSUXFHaWlQNGNMSXRDd0s3X2ZzZw?oc=5",
-          "publisher": "CEO스코어데일리",
-          "date": "Thu, 19 Dec 2024",
-          "summary": "한투운용, ‘G2전기차&자율주행’→‘글로벌자율주행’ ETF명 변경",
-          "is_report": false
-        },
-        {
-          "title": "[표] 한국투신운용 ACE 월배당 ETF 12월 분배금 내역",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56Rkd2R3lTcW51RG5BZnM3VmZ5dXAyOV85ZlVfdDRJNjNoQ01iUTFhYnRoamhlaTNxZHBCbXhMcVBaUXRVQlNsc05hR0JVTThWWFhFTl8yRmR0V0JjNXc?oc=5",
+          "title": "'ACE 글로벌자율주행액티브 ETF' 새 이름 달고 자율주행 집중투자",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95c1FWRUJDX1Vrbk9tUFJHVFB4OHhKOFNEdjNEYnZRb3pXNVpWOEQzQzJRZUoySkxhdWtYbE1JMzI5clBRTjhxUVVDSE9QajVaWm9LRU41ZVZVR05DNHc?oc=5",
           "publisher": "스마트투데이",
-          "date": "Sun, 28 Dec 2025",
-          "summary": "[표] 한국투신운용 ACE 월배당 ETF 12월 분배금 내역",
+          "date": "Thu, 19 Dec 2024",
+          "summary": "'ACE 글로벌자율주행액티브 ETF' 새 이름 달고 자율주행 집중투자",
           "is_report": false
         },
         {
-          "title": "ACE 글로벌자율주행액티브(414270) : 씽크풀",
+          "title": "ACE 글로벌자율주행액티브 (414270)",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1USmkzMzdVQ3AyQzF2ME1oZGZwRjhLeEY1Ym9fOTdta2pSVjZ6LWpWc1V5TkJlVGtMWjBNRWNRczc0SDdjZGRRYVpJaw?oc=5",
           "publisher": "ThinkPool",
           "date": "Mon, 15 Aug 2022",
-          "summary": "ACE 글로벌자율주행액티브(414270) : 씽크풀",
+          "summary": "ACE 글로벌자율주행액티브 (414270)",
           "is_report": false
         },
         {
@@ -5986,17 +5807,25 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "국내 피지컬 AI ETF도 수익률 제각각…어떤 종목 담았길래",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZRUV5QmhnTE5fRWQ3TlRNaGFENXdjZ0lBaWRUVDdOLUlxT0xfYkM3OTBXZmNYMUcxbmtSS0N0MHZkMHpxTnNfUGZYYktvcnQ5V2dxT19XUVBRZ0dFUlRDRmJ1MHZOSWlj0gFuQVVfeXFMT1NkY2lBT2xtbHZFc0VwaUZIYjBVYlRMSzFBeTFZcTFKMmREdEI2dDJfdi15ZUk3YWZsU1k0SkhBZXc3b05JTUM1ZzIySFBTOXVyR1RiaWVjSEllcFJjMTZObzRSMDJvU0tWUlhIRGc?oc=5",
-          "publisher": "머니투데이",
-          "date": "Thu, 15 Jan 2026",
-          "summary": "국내 피지컬 AI ETF도 수익률 제각각…어떤 종목 담았길래",
+          "title": "[표] 한국투신운용 ACE 월배당 ETF 12월 분배금 내역",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56Rkd2R3lTcW51RG5BZnM3VmZ5dXAyOV85ZlVfdDRJNjNoQ01iUTFhYnRoamhlaTNxZHBCbXhMcVBaUXRVQlNsc05hR0JVTThWWFhFTl8yRmR0V0JjNXc?oc=5",
+          "publisher": "스마트투데이",
+          "date": "Sun, 28 Dec 2025",
+          "summary": "[표] 한국투신운용 ACE 월배당 ETF 12월 분배금 내역",
+          "is_report": false
+        },
+        {
+          "title": "[ETP 스타] 셀→바이 '자율주행차 전기차 전문' 김원재 한투운용 책임",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYak9JYlFKanpla0lTNE05WG1NRkpDdnNDaEdjVXQ4TFJNeWRqb3dBblh5dUJPVTNJRTFFR255UUJzWjJ1NlNFc0NPZ0thaEtrN0VLMWFSRTZpYjVUeDN2Z0p3eUFHWkhwSGhlRFBsSUM?oc=5",
+          "publisher": "연합인포맥스",
+          "date": "Thu, 31 Jul 2025",
+          "summary": "[ETP 스타] 셀→바이 '자율주행차 전기차 전문' 김원재 한투운용 책임",
           "is_report": false
         },
         {
           "title": "한투운용, ACE 밸류체인액티브 ETF 시리즈 5종 리밸런싱",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81R3RVRHlfd2MyWUVVMXdCcEJYbFRYYUlRVnVJWEIwTHFqY0NqQ1lNc1Z1aXZ0cFhuazh5TS1sRFlqTHQxNm5QZmRGb1BCX0FhTDY1LVFNV0hHcnd3NWQ2bEVLaHhIdw?oc=5",
-          "publisher": "CEO스코어데일리",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZE1vYmZmcHRrZmFPbkU1U1JMNTVwcWg0OGxoNWFfVXY0eFE0cmVRcFZmWFYyOWdxTHg2Sm1Ec2RyTzFRTVlicHJmZ0VRME1ORjIzcURjcnFQUnRyU3Z1bk8zenA4MU1Eb2U0NWF5Vi1KcVZqY1pKbmh2MVJHVlhTdFh4QkNlT2pBcWlfX2pfVXFQdU5jU3J1MHI0M2Vnd3ZTVkNzV2ZUQmJBdDY2N25LWWVSa2RuclBJVzJaNXJKVHNXWHl5WFNnVTFweFJnYTRxaXhNbUJQbEl6aFhnU3FpYWNoQWVjc1RnUUdlOHN3?oc=5",
+          "publisher": "데일리안",
           "date": "Fri, 10 Jan 2025",
           "summary": "한투운용, ACE 밸류체인액티브 ETF 시리즈 5종 리밸런싱",
           "is_report": false
@@ -6016,27 +5845,27 @@ window.BRIEFING_DATA = {
         "name": "TIGER 종합채권(AA-이상)액티브",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 52780,
-        "change_val": -155,
-        "change_rate": -0.29,
-        "display_price": "52,780원",
-        "display_change": "▼ 155 (-0.29%)",
-        "status": "down",
+        "current_price": 52885,
+        "change_val": 105,
+        "change_rate": 0.2,
+        "display_price": "52,885원",
+        "display_change": "▲ 105 (+0.20%)",
+        "status": "up",
         "high_52w": 57400,
-        "low_52w": 0,
-        "volume": 51777,
-        "display_volume": "51,777주",
-        "avg_volume_20d": 10556,
+        "low_52w": 49635,
+        "volume": 55159,
+        "display_volume": "55,159주",
+        "avg_volume_20d": 12716,
         "volume_surge": {
-          "ratio": 490.5,
+          "ratio": 433.8,
           "status": "surge_extreme",
-          "badge": "🚨 역대급 거래량 폭증 (490.5%)",
-          "desc": "20일 평균 대비 4.9배 대량 거래 터짐"
+          "badge": "🚨 역대급 거래량 폭증 (433.8%)",
+          "desc": "20일 평균 대비 4.3배 대량 거래 터짐"
         },
         "investor_flow": {
-          "foreign": "+639만",
-          "institutional": "-4,054만",
-          "retail": "+3,415만",
+          "foreign": "-709만",
+          "institutional": "+1.4억",
+          "retail": "-1.3억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -6055,14 +5884,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 52836.0,
-          "nav_str": "52,836.0원",
-          "disparity_rate": -0.11,
-          "disparity_badge": "적정 수준 (-0.11%)",
+          "nav": 52940.0,
+          "nav_str": "52,940.0원",
+          "disparity_rate": -0.1,
+          "disparity_badge": "적정 수준 (-0.10%)",
           "disparity_status": "good",
-          "three_month_return": 3.75,
-          "three_month_str": "+3.75%",
-          "market_cap_str": "10,361억원",
+          "three_month_return": 3.2,
+          "three_month_str": "+3.20%",
+          "market_cap_str": "10,381억원",
           "distribution_cycle": "월분배",
           "last_dps": "145원",
           "dps_str": "지난 분배금: 145원 / 1주당 (월분배)",
@@ -6093,23 +5922,39 @@ window.BRIEFING_DATA = {
         "sector": "국내 우량채권 ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '고금리에 채권형 ETF 인기…상위 10종에 한달새 1.3조 몰려' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '12월 신규ETF 16개…카카오·조선기자재·드론 [ETF 리그테이블]' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 155 (-0.29%) [🚨 역대급 거래량 폭증 (490.5%)] 흐름을 기록했습니다. 수급은 외국인(+639만), 기관(-4,054만, 연기금(장기 스마트머니)), 개인(+3,415만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "fact": "최근 주요 소식으로 '악재 속 출발한 중기채 ETF…액티브 운용으로 손실 최소화' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '고금리에 채권형 ETF 인기…상위 10종에 한달새 1.3조 몰려' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▲ 105 (+0.20%) [🚨 역대급 거래량 폭증 (433.8%)] 흐름을 기록했습니다. 수급은 외국인(-709만), 기관(+1.4억, 연기금(장기 스마트머니)), 개인(-1.3억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
         "sentiment_label": "중립·관망",
-        "sentiment_score": 0,
-        "one_line_summary": "고금리에 채권형 ETF 인기…상위 10종에 한달새 1.3조 몰려",
+        "sentiment_score": -10,
+        "one_line_summary": "악재 속 출발한 중기채 ETF…액티브 운용으로 손실 최소화",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
+        {
+          "title": "악재 속 출발한 중기채 ETF…액티브 운용으로 손실 최소화",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVT3dicWR2dDBCcXdxdklCMmtyT2w3NWxfZEV2RkV1Ty1aSWFoNmF4clNpNVNQQ0pUckZrblRmMUxLVUFsbDBQanIybVhxZ3M?oc=5",
+          "publisher": "딜사이트",
+          "date": "Wed, 05 Aug 2026",
+          "summary": "악재 속 출발한 중기채 ETF…액티브 운용으로 손실 최소화",
+          "is_report": false
+        },
         {
           "title": "고금리에 채권형 ETF 인기…상위 10종에 한달새 1.3조 몰려",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UdzJaajZEcE1XQlZiVnJGNFJGUmZYVW9meEN4UlgxNE10XzlHUkVuS2Q0RnBfc1FuRGZ0UHJ1ekNWRGhqSUN4eTM0LVZ1bjFHbTd5eDVQVlozTXVBYzV3a9IBeEFVX3lxTFAxaG5vN2xMSWdlY2NpRjlIVU55ekJ0MnRmNXFPbTYwOFBtd1VaX3RBNnR0VU1RTVgxd1ZqU09xVllBY19iSmxGcGdmX0U2VkltTkR1SkQwYWFabExnbEl5QWdQVXhsNjFxMnZTRmZkOWhhN2h0N0d1UQ?oc=5",
           "publisher": "뉴시스",
           "date": "Fri, 02 Oct 2026",
           "summary": "고금리에 채권형 ETF 인기…상위 10종에 한달새 1.3조 몰려",
+          "is_report": false
+        },
+        {
+          "title": "국고채 금리 4%대, 채권 ETF로 뭉칫돈…이자수익·자본차익 기대",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNUXR4ZFdoNlYxNlFra0dUYm9MS1BBWG9pOVhtU21pZWlHSU9QSHFMaXRKMjlpeGhPTVVIMDJMUUhrN1JSQ1pkSDgyZzZOYWI0ZHhnc0huV1libTU0QVpZM293N2dad1V0MHfSAW5BVV95cUxOZjQzb19qaDhIVHVzMkhpMi1ucjhlUHhCdW40c3B3VEhTSUFXR21TWlA5V3NPd1JUS1ZYSlRnZmpBTUI4WHIzZ0hkWjV6cTN6dHpCd0RSZnpVcjlnY1hCZWU5OEVyamZpeHA1MUJPQQ?oc=5",
+          "publisher": "파이낸셜투데이",
+          "date": "Tue, 29 Sep 2026",
+          "summary": "국고채 금리 4%대, 채권 ETF로 뭉칫돈…이자수익·자본차익 기대",
           "is_report": false
         },
         {
@@ -6121,19 +5966,11 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "악재 속 출발한 중기채 ETF…액티브 운용으로 손실 최소화",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVT3dicWR2dDBCcXdxdklCMmtyT2w3NWxfZEV2RkV1Ty1aSWFoNmF4clNpNVNQQ0pUckZrblRmMUxLVUFsbDBQanIybVhxZ3M?oc=5",
-          "publisher": "딜사이트",
-          "date": "Wed, 05 Aug 2026",
-          "summary": "악재 속 출발한 중기채 ETF…액티브 운용으로 손실 최소화",
-          "is_report": false
-        },
-        {
-          "title": "미래에셋운용, ‘국내 채권형 ETF’ 순자산 총 10조원 돌파",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rbURjaFBDVnlMejFtbERJMzNJWVo4NXpORW10dDFVYUZWRVpBZG5JTlRnWmg3YnRCM1FOMHk1LUFabENFOWFBRXZEeWNaTVFfVkJhN0tQWl9sckJ0ZXRKVi1yZVBZcUgxRW1r?oc=5",
-          "publisher": "CEO스코어데일리",
+          "title": "‘국내 채권형 TIGER ETF’ 순자산 10조 돌파…연초 이후 2배↑",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoX3FRVTVFbXRVcmR6amhaNlV1dmhiUjU0ajZzSDFRQ256MWNqVkVKSnlqd1hTR0JiWlZMNGh5cUJqN2g5UFNac0FLdDc4TUhhSjdaa1JwdjVwZzlqakxldlUyQ2wtTmxoWHF6Q2dERWZHSU0?oc=5",
+          "publisher": "마켓인",
           "date": "Fri, 10 Oct 2025",
-          "summary": "미래에셋운용, ‘국내 채권형 ETF’ 순자산 총 10조원 돌파",
+          "summary": "‘국내 채권형 TIGER ETF’ 순자산 10조 돌파…연초 이후 2배↑",
           "is_report": false
         },
         {
@@ -6151,14 +5988,6 @@ window.BRIEFING_DATA = {
           "date": "Wed, 19 Nov 2025",
           "summary": "채권형 ETF도 분배금 지급… 분배락·종합과세 ‘주의보’",
           "is_report": false
-        },
-        {
-          "title": "국내 채권형 TIGER ETF 순자산 10조 원 돌파…머니마켓·회사채 ETF 성장 주도",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lU3dxMzZVRmNNNW56SGpWSEdkSDhyLWdPLTVBR3Ytd2RldkhlUmw4UlBZTloxY3I4TjVwbzFDekotNHl0ZHJVRm05SFpyRzB6OWhmcF9EWElLMEJiRmUzdGlIWXpCbHdSUWVRdW1CaktKQdIBdkFVX3lxTE5pYkxBZm9MU09CSkR0Y1puOXJhV3hpRkRTQjJoTWt6VG5BMmxzMXFOTDB3cHhhZmhBSkQyb1ZzZXU5aTdYUDJ0dXZTbjdtVTc0YkJCeGxUOG9DQlpHRTFJTlp5dWdsdnR5TWlPWDdnQWs2Y1h2SkE?oc=5",
-          "publisher": "포춘코리아",
-          "date": "Fri, 10 Oct 2025",
-          "summary": "국내 채권형 TIGER ETF 순자산 10조 원 돌파…머니마켓·회사채 ETF 성장 주도",
-          "is_report": false
         }
       ]
     },
@@ -6175,27 +6004,27 @@ window.BRIEFING_DATA = {
         "name": "ACE 미국30년국채액티브(H)",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 6985,
-        "change_val": 0,
-        "change_rate": 0.0,
-        "display_price": "6,985원",
-        "display_change": "0 (0.00%)",
-        "status": "same",
+        "current_price": 7010,
+        "change_val": 25,
+        "change_rate": 0.36,
+        "display_price": "7,010원",
+        "display_change": "▲ 25 (+0.36%)",
+        "status": "up",
         "high_52w": 7850,
-        "low_52w": 0,
-        "volume": 626821,
-        "display_volume": "626,821주",
-        "avg_volume_20d": 819176,
+        "low_52w": 6685,
+        "volume": 562437,
+        "display_volume": "562,437주",
+        "avg_volume_20d": 787026,
         "volume_surge": {
-          "ratio": 76.5,
+          "ratio": 71.5,
           "status": "normal",
-          "badge": "거래량 평이 (76.5%)",
+          "badge": "거래량 평이 (71.5%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-42만",
-          "institutional": "-2,238만",
-          "retail": "+2,067만",
+          "foreign": "-62만",
+          "institutional": "+1.6억",
+          "retail": "-1.6억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -6214,14 +6043,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 6985.0,
-          "nav_str": "6,985.0원",
-          "disparity_rate": 0.0,
-          "disparity_badge": "적정 수준 (+0.00%)",
+          "nav": 6981.0,
+          "nav_str": "6,981.0원",
+          "disparity_rate": 0.42,
+          "disparity_badge": "적정 수준 (+0.42%)",
           "disparity_status": "good",
-          "three_month_return": -0.64,
-          "three_month_str": "-0.64%",
-          "market_cap_str": "14,368억원",
+          "three_month_return": -1.26,
+          "three_month_str": "-1.26%",
+          "market_cap_str": "14,363억원",
           "distribution_cycle": "월분배",
           "last_dps": "28원",
           "dps_str": "지난 분배금: 28원 / 1주당 (월분배)",
@@ -6252,74 +6081,17 @@ window.BRIEFING_DATA = {
         "sector": "미국 초장기채권 ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '美장기채 금리 치솟았는데 … 채권개미 '아찔한 베팅'' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '“금리 정점” 미 국채 사들이는 서학개미…치솟는 미 장기국채 금리, 국내 파장은' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 0 (0.00%) 흐름을 기록했습니다. 수급은 외국인(-42만), 기관(-2,238만, 연기금(장기 스마트머니)), 개인(+2,067만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
-        "upside": "과도한 낙폭에 따른 기술적 저가 매수세 유입 및 밸류에이션 매력 부각 가능성이 있습니다.",
-        "downside": "외국인/기관의 매도 압력 및 단기 악재성 이슈로 인한 투자 심리 위축이 하방 압력으로 작용하고 있습니다.",
-        "sentiment": "bear",
-        "sentiment_label": "리스크 주의",
-        "sentiment_score": -30,
-        "one_line_summary": "美장기채 금리 치솟았는데 … 채권개미 '아찔한 베팅'",
+        "fact": "최근 주요 소식으로 'ACE 미국30년국채액티브(H) 주가 및 시장 동향 점검' 등이 보도되며 시장의 이목이 집중되었습니다.",
+        "reaction": "금일 주가는 ▲ 25 (+0.36%) 흐름을 기록했습니다. 수급은 외국인(-62만), 기관(+1.6억, 연기금(장기 스마트머니)), 개인(-1.6억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
+        "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
+        "sentiment": "neutral",
+        "sentiment_label": "중립·관망",
+        "sentiment_score": 0,
+        "one_line_summary": "ACE 미국30년국채액티브(H) 주가 및 시장 동향 점검",
         "ai_engine": "Quantitative NLP Fallback"
       },
-      "news": [
-        {
-          "title": "美장기채 금리 치솟았는데 … 채권개미 '아찔한 베팅'",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnamlDZHBkNlVDZkFnOWVRMy1qY1FfLVVMaVZqOVVNUjVQc2lIZWxSNjl3dEszZ1FYc3RGTDlDemd6cXJqNzl6Z1p2UFllS21aWVE?oc=5",
-          "publisher": "매일경제 마켓",
-          "date": "Wed, 19 Aug 2026",
-          "summary": "美장기채 금리 치솟았는데 … 채권개미 '아찔한 베팅'",
-          "is_report": false
-        },
-        {
-          "title": "“금리 정점” 미 국채 사들이는 서학개미…치솟는 미 장기국채 금리, 국내 파장은",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ydVREQkxXaGZoTlNyY1FmOEJoajVrZHVVeXlwTGYxSG9JTEwxQXYyQ3FXN2pOSkF6dUU1U2JDLXY1eVJKQloyMW15RkRsUGdTa2hMdzMycEVDd9IBX0FVX3lxTFBEYTRpQm9ac2x2aXVTcWRldkRfZDBoMzREZ0ViaERxN19CT01xc2tUYUQ1N21pTjdOcVEzS0FoU1JCSnVqek1GTzdsU0hERF80OHFwUmE0OEF4R2pZYlJZ?oc=5",
-          "publisher": "경향신문",
-          "date": "Wed, 30 Sep 2026",
-          "summary": "“금리 정점” 미 국채 사들이는 서학개미…치솟는 미 장기국채 금리, 국내 파장은",
-          "is_report": false
-        },
-        {
-          "title": "매크로 악재에 치인 엔화노출 美국채 ETF…반등 기회올까",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94OXJSYkJoZElkZkNZRDVvWTNiYjAzbXdiNWJhWUxyRDBZUmItOXZva0dlcnR4aUt4MG56SGY4RF9pSWVMdVdLdm5YTGlnRUhvUVVUanRvclRHR2pnakgzc3lzZ2Z4SWJtTlNRU0FURERkQQ?oc=5",
-          "publisher": "KB Think",
-          "date": "Thu, 03 Sep 2026",
-          "summary": "매크로 악재에 치인 엔화노출 美국채 ETF…반등 기회올까",
-          "is_report": false
-        },
-        {
-          "title": "5% 넘어간 美금리…개미들 금리 하락 ETF 베팅 10배로 '쑥'",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40OU52bUlEVENmSUo0YmJZeXFwSU9xelBpdkxtOXFvQ0lhMFpMZDR0dk9XejhjS2hYTktEcUxPTzcwRjJ2OEs0QUp0SDEyQ2t5dUQteURVTW9yZk1MVjNiU1BrTm5SVXdPbkNDQzdtVV8?oc=5",
-          "publisher": "연합인포맥스",
-          "date": "Tue, 29 Sep 2026",
-          "summary": "5% 넘어간 美금리…개미들 금리 하락 ETF 베팅 10배로 '쑥'",
-          "is_report": false
-        },
-        {
-          "title": "흔들리는 글로벌 안전자산...美 채권 금리 급등에 장기채 ETF도 줄줄이 하락",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeWkyTmF0aExhWEFRTkJVZ3NCdE1RTnJwUnpHTEl2ckVzeTY1WlN1THZtbmYwd2FXRFVMVXo0LVRiZE0tbUZSZGtUZFdsbjFwMHhtVG90bXlvamVPUmZ1UmZheEVnR1cxbUJLaWEyUHZqWl9rOUpjQ1JWeHV3RU9lbg?oc=5",
-          "publisher": "조선일보",
-          "date": "Wed, 02 Sep 2026",
-          "summary": "흔들리는 글로벌 안전자산...美 채권 금리 급등에 장기채 ETF도 줄줄이 하락",
-          "is_report": false
-        },
-        {
-          "title": "[ETF 레드플래그] 점유율 확대 '1등 공신' ACE 미국30년국채액티브(H), 지금은 '계륵'",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PdHduOGdJeU0zYzBnTXBzVFNoUFBHM29nZkFmQ2xMSWRSbGVmQmM0Y3lyY1NxSzA0OGR4TjlPb2NYSUhRSkZUbTlqeUtMcE1VS2p1QWppWEF5bzhQdk1z?oc=5",
-          "publisher": "스마트투데이",
-          "date": "Mon, 09 Mar 2026",
-          "summary": "[ETF 레드플래그] 점유율 확대 '1등 공신' ACE 미국30년국채액티브(H), 지금은 '계륵'",
-          "is_report": false
-        },
-        {
-          "title": "채권 ETF 60조 돌파…미 30년 국채 금리 주식 앞서",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LaUhxTFdpVjFIOU5RS0c1QTRMT1E5cElVYVNtbDdETlhkS2Y3VmVEa0NoenJydVptampUYktvWXBWU1R0S1JHVWZBWEFtSGxEaWRmRlpqcFh5RVhGNEx3VWxYMndES2c?oc=5",
-          "publisher": "자본시장뉴스",
-          "date": "Mon, 05 Oct 2026",
-          "summary": "채권 ETF 60조 돌파…미 30년 국채 금리 주식 앞서",
-          "is_report": false
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "457480",
@@ -6334,27 +6106,27 @@ window.BRIEFING_DATA = {
         "name": "ACE 테슬라밸류체인액티브",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 17130,
-        "change_val": 330,
-        "change_rate": 1.96,
-        "display_price": "17,130원",
-        "display_change": "▲ 330 (+1.96%)",
-        "status": "up",
+        "current_price": 16490,
+        "change_val": -640,
+        "change_rate": -3.74,
+        "display_price": "16,490원",
+        "display_change": "▼ 640 (-3.74%)",
+        "status": "down",
         "high_52w": 25895,
-        "low_52w": 0,
-        "volume": 181294,
-        "display_volume": "181,294주",
-        "avg_volume_20d": 311965,
+        "low_52w": 14840,
+        "volume": 300650,
+        "display_volume": "300,650주",
+        "avg_volume_20d": 294465,
         "volume_surge": {
-          "ratio": 58.1,
+          "ratio": 102.1,
           "status": "normal",
-          "badge": "거래량 평이 (58.1%)",
+          "badge": "거래량 평이 (102.1%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-1.9억",
-          "institutional": "-1.7억",
-          "retail": "+3.5억",
+          "foreign": "+4.2억",
+          "institutional": "+4.5억",
+          "retail": "-8.6억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -6373,14 +6145,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 17046.0,
-          "nav_str": "17,046.0원",
-          "disparity_rate": 0.49,
-          "disparity_badge": "적정 수준 (+0.49%)",
-          "disparity_status": "good",
-          "three_month_return": -7.64,
-          "three_month_str": "-7.64%",
-          "market_cap_str": "7,032억원",
+          "nav": 17045.0,
+          "nav_str": "17,045.0원",
+          "disparity_rate": -3.26,
+          "disparity_badge": "저평가 기회 (-3.26%)",
+          "disparity_status": "low",
+          "three_month_return": -5.96,
+          "three_month_str": "-5.96%",
+          "market_cap_str": "6,744억원",
           "distribution_cycle": "분기분배",
           "last_dps": "30원",
           "dps_str": "지난 분배금: 30원 / 1주당 (분기분배)",
@@ -6412,12 +6184,12 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '테슬라 ETF에도 앤트로픽 231억원…얽히고설킨 AI 밸류체인' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '한국투자신탁운용, ‘밸류체인 ETF’으로 글로벌 빅테크 투자 새 길' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▲ 330 (+1.96%) 흐름을 기록했습니다. 수급은 외국인(-1.9억), 기관(-1.7억, 연기금(장기 스마트머니)), 개인(+3.5억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "reaction": "금일 주가는 ▼ 640 (-3.74%) 흐름을 기록했습니다. 수급은 외국인(+4.2억), 기관(+4.5억, 연기금(장기 스마트머니)), 개인(-8.6억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
         "sentiment_label": "중립·관망",
-        "sentiment_score": -5,
+        "sentiment_score": 5,
         "one_line_summary": "테슬라 ETF에도 앤트로픽 231억원…얽히고설킨 AI 밸류체인",
         "ai_engine": "Quantitative NLP Fallback"
       },
@@ -6493,27 +6265,27 @@ window.BRIEFING_DATA = {
         "name": "TIGER 미국배당다우존스",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 14815,
-        "change_val": -25,
-        "change_rate": -0.17,
-        "display_price": "14,815원",
-        "display_change": "▼ 25 (-0.17%)",
-        "status": "down",
+        "current_price": 14830,
+        "change_val": 15,
+        "change_rate": 0.1,
+        "display_price": "14,830원",
+        "display_change": "▲ 15 (+0.10%)",
+        "status": "up",
         "high_52w": 15975,
-        "low_52w": 0,
-        "volume": 1689446,
-        "display_volume": "1,689,446주",
-        "avg_volume_20d": 2074099,
+        "low_52w": 12620,
+        "volume": 1721536,
+        "display_volume": "1,721,536주",
+        "avg_volume_20d": 1949176,
         "volume_surge": {
-          "ratio": 81.5,
+          "ratio": 88.3,
           "status": "normal",
-          "badge": "거래량 평이 (81.5%)",
+          "badge": "거래량 평이 (88.3%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "+15.1억",
-          "institutional": "-34.0억",
-          "retail": "+21.1억",
+          "foreign": "+26.3억",
+          "institutional": "-25.3억",
+          "retail": "+1.9억",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -6532,14 +6304,14 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 14877.0,
-          "nav_str": "14,877.0원",
-          "disparity_rate": -0.42,
-          "disparity_badge": "적정 수준 (-0.42%)",
+          "nav": 14873.0,
+          "nav_str": "14,873.0원",
+          "disparity_rate": -0.29,
+          "disparity_badge": "적정 수준 (-0.29%)",
           "disparity_status": "good",
-          "three_month_return": -0.76,
-          "three_month_str": "-0.76%",
-          "market_cap_str": "46,349억원",
+          "three_month_return": -0.83,
+          "three_month_str": "-0.83%",
+          "market_cap_str": "46,373억원",
           "distribution_cycle": "월분배",
           "last_dps": "38원",
           "dps_str": "지난 분배금: 38원 / 1주당 (월분배)",
@@ -6570,39 +6342,31 @@ window.BRIEFING_DATA = {
         "sector": "미국 고배당·배당성장 ETF"
       },
       "ai_brief": {
-        "fact": "최근 주요 소식으로 '변동성 장세 속 'TIGER 미국배당다우존스 시리즈' 적립식 투자로 다시 주목' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '미래에셋자산운용, 'TIGER 미국3개지수액티브 ETF' 장기 적립식 투자 수요 공략' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 25 (-0.17%) 흐름을 기록했습니다. 수급은 외국인(+15.1억), 기관(-34.0억, 연기금(장기 스마트머니)), 개인(+21.1억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "fact": "최근 주요 소식으로 '1만원에 美 대표지수 3종 담았다…AI·반도체 ETF 동반 출격' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '변동성 장세 속 'TIGER 미국배당다우존스 시리즈' 적립식 투자로 다시 주목' 관련 이슈가 함께 거론되고 있습니다.",
+        "reaction": "금일 주가는 ▲ 15 (+0.10%) 흐름을 기록했습니다. 수급은 외국인(+26.3억), 기관(-25.3억, 연기금(장기 스마트머니)), 개인(+1.9억), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
         "sentiment_label": "중립·관망",
         "sentiment_score": 0,
-        "one_line_summary": "변동성 장세 속 'TIGER 미국배당다우존스 시리즈' 적립식 투자로 다시 주목",
+        "one_line_summary": "1만원에 美 대표지수 3종 담았다…AI·반도체 ETF 동반 출격",
         "ai_engine": "Quantitative NLP Fallback"
       },
       "news": [
+        {
+          "title": "1만원에 美 대표지수 3종 담았다…AI·반도체 ETF 동반 출격",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PQ2Q2bWxVcVgwdHZEVGZoM1huemNvd3c3OWFHR1J4ZU0tV281N2pEdU4xbmJWX0Q3SjFOS2hFcklXRjFtRnlydzFQaThLYndNYmNKazg3bl9BeXhGemZlWEQzcw?oc=5",
+          "publisher": "더구루",
+          "date": "Fri, 04 Dec 2026",
+          "summary": "1만원에 美 대표지수 3종 담았다…AI·반도체 ETF 동반 출격",
+          "is_report": false
+        },
         {
           "title": "변동성 장세 속 'TIGER 미국배당다우존스 시리즈' 적립식 투자로 다시 주목",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUeGlrS3ZnZ3hETDlnaXgtMnRpTG1zeWx2blpnNlljTHZHRk02X2YzcUJWa3RZazdxdU1MR0c4QjdLTF9MaEJEeFd3XzZEWDlvcmMxX1g0R01lWmRvSmFvMk13LXpVcW9jeWVqVjhMMVh2UQ?oc=5",
           "publisher": "오피니언뉴스",
           "date": "Mon, 30 Nov 2026",
           "summary": "변동성 장세 속 'TIGER 미국배당다우존스 시리즈' 적립식 투자로 다시 주목",
-          "is_report": false
-        },
-        {
-          "title": "미래에셋자산운용, 'TIGER 미국3개지수액티브 ETF' 장기 적립식 투자 수요 공략",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84LXZhMDBha093QmROX25iVy1xRUdrbkh6YlJOei00MUd0aHhVazhBTFA1NFBxNU5aVGRKRnY5Sm1uNGF4bGR0a3l5MWFFTmhLVEVlZzhHUGVzdTJk?oc=5",
-          "publisher": "뉴스핌",
-          "date": "Thu, 03 Dec 2026",
-          "summary": "미래에셋자산운용, 'TIGER 미국3개지수액티브 ETF' 장기 적립식 투자 수요 공략",
-          "is_report": false
-        },
-        {
-          "title": "미래에셋, TIGER 美 3대 지수 액티브 ETF로 장기투자 공략",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iSERzOHNzQVYyM05HTjNnd0c4VjNMX19BQXZUTEVtam5rREU3TzdMSjFqOXJWSEJsYkJNWkV0Wi0tUm1CTndlNHd1M1E3a3BsbVBRRkdsMUd6eVYwb1NIX2hZUFg0UHhjeWF6RXMyRzFEckQ00gF0QVVfeXFMT2JIRHM4c3NBVjIzTkdOM2d3RzhWM0xfX0FBdlRMRW1qbmtERTdPN0xKMWo5clZIQmxiQk1aRXRaLS1SbUJOd2U0d3UzUTdrcGxtUFFGR2wxR3p5VjBvU0hfaFlQWDRQeGN5YXpFczJHMURyRDQ?oc=5",
-          "publisher": "IT조선",
-          "date": "Thu, 03 Dec 2026",
-          "summary": "미래에셋, TIGER 美 3대 지수 액티브 ETF로 장기투자 공략",
           "is_report": false
         },
         {
@@ -6614,6 +6378,14 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
+          "title": "미래에셋, TIGER 美 3대 지수 액티브 ETF로 장기투자 공략",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iSERzOHNzQVYyM05HTjNnd0c4VjNMX19BQXZUTEVtam5rREU3TzdMSjFqOXJWSEJsYkJNWkV0Wi0tUm1CTndlNHd1M1E3a3BsbVBRRkdsMUd6eVYwb1NIX2hZUFg0UHhjeWF6RXMyRzFEckQ00gF0QVVfeXFMT2JIRHM4c3NBVjIzTkdOM2d3RzhWM0xfX0FBdlRMRW1qbmtERTdPN0xKMWo5clZIQmxiQk1aRXRaLS1SbUJOd2U0d3UzUTdrcGxtUFFGR2wxR3p5VjBvU0hfaFlQWDRQeGN5YXpFczJHMURyRDQ?oc=5",
+          "publisher": "IT조선",
+          "date": "Thu, 03 Dec 2026",
+          "summary": "미래에셋, TIGER 美 3대 지수 액티브 ETF로 장기투자 공략",
+          "is_report": false
+        },
+        {
           "title": "[현장] 이준용 미래에셋운용 부회장 “원조의 맛 보여줄 것”…1만원대 美 3대 지수 ETF 출격",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rUUNJeVdrdFVKaVVjaHlrQUlaUF9UMHZSeWpna0d0OVl5a01kVUt2S3ZZd3A2SDFISHFVVkhGUVdvbWNrV1NJTFc3ZG84bU9xYVRsdExvM05rbGtEajZuMVBtX09TdDZx?oc=5",
           "publisher": "CEO스코어데일리",
@@ -6622,19 +6394,19 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "미래에셋운용, 미국 대표지수 3종 담은 ETF 상장",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOUG5JdHB0S1JRd19PNGhhYnFJT21FdXdMQWxDaWhmUGNvVW1ZTDNSRnNMNlluVXdvQ0ZyU0NIVk42ZnlFUTJMTGFUVE4tNGw5bUJzYjlOejBnRndqamRjMzNyZ2lTLTAtTkRz?oc=5",
-          "publisher": "매일경제TV",
+          "title": "미래에셋자산운용, 'TIGER 미국3개지수액티브 ETF' 장기 적립식 투자 수요 공략",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84LXZhMDBha093QmROX25iVy1xRUdrbkh6YlJOei00MUd0aHhVazhBTFA1NFBxNU5aVGRKRnY5Sm1uNGF4bGR0a3l5MWFFTmhLVEVlZzhHUGVzdTJk?oc=5",
+          "publisher": "뉴스핌",
           "date": "Thu, 03 Dec 2026",
-          "summary": "미래에셋운용, 미국 대표지수 3종 담은 ETF 상장",
+          "summary": "미래에셋자산운용, 'TIGER 미국3개지수액티브 ETF' 장기 적립식 투자 수요 공략",
           "is_report": false
         },
         {
-          "title": "미래운용, '미국3개지수액티브 ETF' 출격···흔들리는 미국 증시 해법될까",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TOWwyY3pQa3Ryckhvbk53UHJscFoyNGVacURuekljMW92RGdhdXpXbVZSX0xyckRBTmJ4RzFYLUE4dFppRGVsUFF1VGVwQWdk?oc=5",
-          "publisher": "톱데일리",
-          "date": "Mon, 30 Nov 2026",
-          "summary": "미래운용, '미국3개지수액티브 ETF' 출격···흔들리는 미국 증시 해법될까",
+          "title": "미래에셋, 'TIGER 미국3개지수액티브 ETF' 신규 상장",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jdnJqQXZxTE5EYmE0bEpKZDBSaGxHeVluUWRNMHItUll4N3dBa3hHdXViWS0xS2t5U25aZjZnV3hWaHhIVmRJVlV6WENkcjJ1di1kWGRiQU9HR0pjX2RhdHg4cTZtOVIydWRLbjRHdjRFU293a2c?oc=5",
+          "publisher": "인포스탁데일리",
+          "date": "Tue, 01 Dec 2026",
+          "summary": "미래에셋, 'TIGER 미국3개지수액티브 ETF' 신규 상장",
           "is_report": false
         }
       ]
@@ -6652,27 +6424,27 @@ window.BRIEFING_DATA = {
         "name": "PLUS 일본엔화초단기국채(합성)",
         "market": "KR",
         "currency": "KRW",
-        "current_price": 8705,
-        "change_val": -40,
-        "change_rate": -0.46,
-        "display_price": "8,705원",
-        "display_change": "▼ 40 (-0.46%)",
-        "status": "down",
+        "current_price": 8715,
+        "change_val": 10,
+        "change_rate": 0.11,
+        "display_price": "8,715원",
+        "display_change": "▲ 10 (+0.11%)",
+        "status": "up",
         "high_52w": 10245,
-        "low_52w": 0,
-        "volume": 98716,
-        "display_volume": "98,716주",
-        "avg_volume_20d": 81778,
+        "low_52w": 8670,
+        "volume": 68097,
+        "display_volume": "68,097주",
+        "avg_volume_20d": 76875,
         "volume_surge": {
-          "ratio": 120.7,
+          "ratio": 88.6,
           "status": "normal",
-          "badge": "거래량 평이 (120.7%)",
+          "badge": "거래량 평이 (88.6%)",
           "desc": "평균 수준 유지"
         },
         "investor_flow": {
-          "foreign": "-3,015만",
-          "institutional": "+4,084만",
-          "retail": "-1,118만",
+          "foreign": "+3,982만",
+          "institutional": "-427만",
+          "retail": "-3,655만",
           "program": "0",
           "institution_detail": {
             "pension": "장기 스마트머니",
@@ -6691,13 +6463,13 @@ window.BRIEFING_DATA = {
         },
         "earnings_history": [],
         "etf_metrics": {
-          "nav": 8743.0,
-          "nav_str": "8,743.0원",
-          "disparity_rate": -0.43,
-          "disparity_badge": "적정 수준 (-0.43%)",
+          "nav": 8746.0,
+          "nav_str": "8,746.0원",
+          "disparity_rate": -0.35,
+          "disparity_badge": "적정 수준 (-0.35%)",
           "disparity_status": "good",
-          "three_month_return": -3.69,
-          "three_month_str": "-3.69%",
+          "three_month_return": -4.86,
+          "three_month_str": "-4.86%",
           "market_cap_str": "192억원",
           "distribution_cycle": "월분배",
           "last_dps": "25원",
@@ -6730,7 +6502,7 @@ window.BRIEFING_DATA = {
       },
       "ai_brief": {
         "fact": "최근 주요 소식으로 '18년 만의 '엔저'에 직격탄 맞았다…엔테크 ETF 투자자 손실 눈덩이' 등이 보도되며 시장의 이목이 집중되었습니다. 또한 '엔화 18년 만에 최저⋯ETF 손실에도 개미는 ‘저점매수’' 관련 이슈가 함께 거론되고 있습니다.",
-        "reaction": "금일 주가는 ▼ 40 (-0.46%) 흐름을 기록했습니다. 수급은 외국인(-3,015만), 기관(+4,084만, 연기금(장기 스마트머니)), 개인(-1,118만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
+        "reaction": "금일 주가는 ▲ 10 (+0.11%) 흐름을 기록했습니다. 수급은 외국인(+3,982만), 기관(-427만, 연기금(장기 스마트머니)), 개인(-3,655만), 프로그램(0) 동향을 보였으며, 투자의견 매수 (Buy) 흐름입니다.",
         "upside": "향후 실적 가시성 확보 및 신규 사업 모멘텀 구체화 시 재평가 가능성이 열려 있습니다.",
         "downside": "뚜렷한 추가 상승 동력 부재 시 박스권 횡보 및 거시 변동성에 따른 등락 가능성이 있습니다.",
         "sentiment": "neutral",
@@ -6757,19 +6529,19 @@ window.BRIEFING_DATA = {
           "is_report": false
         },
         {
-          "title": "줄줄이 마이너스인데…\"거꾸로 넣었더니\" 나홀로 웃은 정체 [투자톡]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByVVFGVjA2ckF1U1hFWDk1cDNLeWlkX1FESTlCakpudEw2WDVtZlhVZl94T0V3OXZuNHBpN2c4YjR0WHlWTHpwT19qMzBrOXRBaUY5Rjctc1RhUQ?oc=5",
-          "publisher": "한국경제",
-          "date": "Sat, 15 Aug 2026",
-          "summary": "줄줄이 마이너스인데…\"거꾸로 넣었더니\" 나홀로 웃은 정체 [투자톡]",
-          "is_report": false
-        },
-        {
           "title": "40년 만에 최저치 찍은 엔화…ETF 수익률도 뚝뚝",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SaVh2ejkybXpzaXl4M3VBXzM3OFFteDMyWnh3Vll2Ri1XNU05VHhqYlJXYnhkU3BvNkNrR0FMZTNyVW9BcUZMNmFIQ3NNcHZTQWVOM1FxRWVLLWVncE1SVEQ4Ny1GTGtJ0gFuQVVfeXFMTXJvYmcyWi1tUGFVUUdHQWpxTEN1Z1hkbFhBS0hILWMxQ3NVYWlXczBnZDhwWUVxbzZxUElMbjJUaFVPSmhBUDVFd1AtWTdIZUFFcFRkYnlrSlBjdmxrZmFGNEkyNzdTNUlGbG94RUE?oc=5",
           "publisher": "머니투데이",
           "date": "Mon, 27 Jul 2026",
           "summary": "40년 만에 최저치 찍은 엔화…ETF 수익률도 뚝뚝",
+          "is_report": false
+        },
+        {
+          "title": "줄줄이 마이너스인데…\"거꾸로 넣었더니\" 나홀로 웃은 정체 [투자톡]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByVVFGVjA2ckF1U1hFWDk1cDNLeWlkX1FESTlCakpudEw2WDVtZlhVZl94T0V3OXZuNHBpN2c4YjR0WHlWTHpwT19qMzBrOXRBaUY5Rjctc1RhUQ?oc=5",
+          "publisher": "한국경제",
+          "date": "Sat, 15 Aug 2026",
+          "summary": "줄줄이 마이너스인데…\"거꾸로 넣었더니\" 나홀로 웃은 정체 [투자톡]",
           "is_report": false
         },
         {
